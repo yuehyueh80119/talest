@@ -1,7 +1,8 @@
 import { motion, useReducedMotion, type Variants } from 'framer-motion'
-import { RotateCw, Swords, Trophy, UserRound } from 'lucide-react'
+import { RotateCw, Swords, TrendingUp, Trophy, UserRound } from 'lucide-react'
 import { useState } from 'react'
 import type { Player } from '../types'
+import { playerSummary } from '../utils/results'
 import { ArtWindow, CardFrame, CornerBadge, NamePlate, TypeLine } from './CardParts'
 import { elementThemes } from './elementThemes'
 
@@ -19,6 +20,9 @@ function RosterCard({ player, number }: RosterCardProps) {
   const reduceMotion = useReducedMotion()
   const [isFlipped, setIsFlipped] = useState(false)
   const theme = elementThemes[player.element]
+  const summary = playerSummary(player.omnidexId)
+  const winRate = summary?.winRate ?? player.winRate
+  const matches = summary?.matches ?? player.matches
   const badge = <CornerBadge top="No." bottom={String(number).padStart(2, '0')} />
 
   const cardVariants: Variants = {
@@ -109,27 +113,36 @@ function RosterCard({ player, number }: RosterCardProps) {
           <CardFrame>
             <NamePlate badge={badge} name={player.handle} element={player.element} />
 
-            {/* Record */}
-            <div className="grid grid-cols-2 gap-1.5">
-              <div className="rounded-sm border border-frame-dark bg-[#1e2129] px-2 py-1.5 text-center">
-                <p className="flex items-center justify-center gap-1 text-[10px] text-text-muted">
-                  <Trophy className="size-3" />
-                  勝率
-                </p>
-                <p className={`font-display text-xl font-bold leading-tight ${theme.text} brightness-125`}>
-                  {formatStat(player.winRate, '%')}
-                </p>
-              </div>
-              <div className="rounded-sm border border-frame-dark bg-[#1e2129] px-2 py-1.5 text-center">
-                <p className="flex items-center justify-center gap-1 text-[10px] text-text-muted">
-                  <Swords className="size-3" />
-                  出賽場次
-                </p>
-                <p className="font-display text-xl font-bold leading-tight text-text-main">
-                  {formatStat(player.matches)}
-                </p>
-              </div>
+            {/* Record: from the Omnidex sync when the player has an omnidexId, else the roster fields */}
+            <div className="grid grid-cols-3 gap-1.5">
+              {[
+                { label: '勝率', icon: Trophy, value: formatStat(winRate, '%'), accent: true },
+                { label: '對戰場次', icon: Swords, value: formatStat(matches), accent: false },
+                { label: 'Elo', icon: TrendingUp, value: formatStat(summary?.elo ?? null), accent: false },
+              ].map((stat) => (
+                <div
+                  key={stat.label}
+                  className="rounded-sm border border-frame-dark bg-[#1e2129] px-1 py-1.5 text-center"
+                >
+                  <p className="flex items-center justify-center gap-1 text-[10px] text-text-muted">
+                    <stat.icon className="size-3" />
+                    {stat.label}
+                  </p>
+                  <p
+                    className={`font-display text-lg font-bold leading-tight ${
+                      stat.accent ? `${theme.text} brightness-125` : 'text-text-main'
+                    }`}
+                  >
+                    {stat.value}
+                  </p>
+                </div>
+              ))}
             </div>
+            {summary && (
+              <p className="text-center font-display text-[10px] tracking-wide text-text-muted">
+                {summary.wins} 勝 {summary.losses} 敗 {summary.ties} 和 · {summary.events} 場賽事
+              </p>
+            )}
 
             {/* Bio */}
             <div className="min-h-0 flex-1 overflow-hidden rounded-sm border border-frame-dark bg-parchment px-2.5 py-2 text-parchment-ink shadow-[inset_0_0_12px_rgb(120_100_70/0.18)]">

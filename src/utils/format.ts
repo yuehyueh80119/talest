@@ -44,10 +44,12 @@ export const placementLabel = (placement: number) => {
 }
 
 export const tierLabels: Record<EventTier, string> = {
+  worlds: '世界賽',
+  nationals: '全國賽',
   ascent: 'Ascent',
-  regional: '地區賽',
-  store: '店家賽',
-  online: '線上賽',
+  regionals: '地區賽',
+  'store-championships': '店家冠軍賽',
+  regular: '一般賽',
 }
 
 export const eventTypeLabels: Record<TeamEventType, string> = {

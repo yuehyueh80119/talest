@@ -1,19 +1,20 @@
 import { motion, useScroll } from 'framer-motion'
-import { Crown, Medal, Trophy, Users, type LucideIcon } from 'lucide-react'
-import { useRef } from 'react'
-import { achievements } from '../data/achievements'
+import { ChevronDown, Crown, Medal, RefreshCw, Swords, Trophy, Users, type LucideIcon } from 'lucide-react'
+import { useRef, useState } from 'react'
 import type { Achievement } from '../types'
 import { formatDate, parseDate, placementLabel, tierLabels } from '../utils/format'
+import { allAchievements, resultsUpdatedAt } from '../utils/results'
 import CountUp from './CountUp'
 import SectionHeading from './SectionHeading'
 
+const achievements = allAchievements()
 const sorted = [...achievements].sort(
   (a, b) => parseDate(b.date).getTime() - parseDate(a.date).getTime(),
 )
 
 const stats: { label: string; value: number; icon: LucideIcon }[] = [
   { label: '冠軍', value: achievements.filter((a) => a.placement === 1).length, icon: Crown },
-  { label: '前三名', value: achievements.filter((a) => a.placement <= 3).length, icon: Medal },
+  { label: '進入決賽', value: achievements.filter((a) => a.madeCut).length, icon: Swords },
   { label: '入賞紀錄', value: achievements.length, icon: Trophy },
   {
     label: '入賞選手',
@@ -27,6 +28,13 @@ interface MedalStyle {
   text: string
   glow: string
 }
+
+/** How many timeline entries show before "顯示全部". */
+const INITIAL_COUNT = 8
+
+const updatedLabel = resultsUpdatedAt
+  ? new Date(resultsUpdatedAt).toLocaleDateString('zh-TW', { year: 'numeric', month: 'long', day: 'numeric' })
+  : null
 
 const medalStyle = (placement: number): MedalStyle => {
   if (placement === 1)
@@ -79,11 +87,16 @@ function AchievementCard({ item }: { item: Achievement }) {
           <div className="min-w-0 flex-1">
             <div className="flex flex-wrap items-center gap-2">
               <span className={`font-serif text-lg font-bold ${style.text}`}>
-                {placementLabel(item.placement)}
+                {item.placement > 16 ? `第 ${item.placement} 名` : placementLabel(item.placement)}
               </span>
               <span className="rounded-sm border border-gilt/40 px-1.5 py-0.5 font-serif text-[10px] tracking-wider text-gilt">
                 {tierLabels[item.tier]}
               </span>
+              {item.madeCut && item.placement !== 1 && (
+                <span className="rounded-sm bg-accent-fire/15 px-1.5 py-0.5 font-serif text-[10px] font-semibold tracking-wider text-accent-fire">
+                  進入決賽
+                </span>
+              )}
             </div>
             <h3 className="mt-0.5 truncate font-serif text-base font-semibold text-text-main">
               {item.event}
@@ -111,6 +124,8 @@ function AchievementCard({ item }: { item: Achievement }) {
 }
 
 function Achievements() {
+  const [showAll, setShowAll] = useState(false)
+  const visible = showAll ? sorted : sorted.slice(0, INITIAL_COUNT)
   const timelineRef = useRef<HTMLOListElement>(null)
   const { scrollYProgress } = useScroll({
     target: timelineRef,
@@ -144,6 +159,16 @@ function Achievements() {
             </motion.li>
           ))}
         </ul>
+        <p className="mt-4 flex items-center justify-center gap-1.5 text-xs text-text-muted">
+          <RefreshCw className="size-3" />
+          {updatedLabel
+            ? `賽事結果來自 Grand Archive Omnidex，每日自動更新（最後更新：${updatedLabel}）`
+            : '賽事結果來自 Grand Archive Omnidex，每日自動更新'}
+        </p>
+
+        {sorted.length === 0 && (
+          <p className="mt-16 text-center font-serif text-text-muted">尚無入賞紀錄。</p>
+        )}
 
         {/* Timeline: line on the left on phones, centred with alternating cards on desktop */}
         <ol ref={timelineRef} className="relative mt-16">
@@ -157,7 +182,7 @@ function Achievements() {
             className="absolute bottom-0 left-6 top-0 w-px origin-top bg-linear-to-b from-accent-fire via-gilt to-accent-ice shadow-[0_0_8px_rgb(201_168_106/0.6)] md:left-1/2 md:-translate-x-1/2"
           />
 
-          {sorted.map((item, index) => {
+          {visible.map((item, index) => {
             const onLeft = index % 2 === 0
             return (
               // The row decides when it is on screen (the node starts at scale 0, so it
@@ -195,6 +220,19 @@ function Achievements() {
             )
           })}
         </ol>
+
+        {sorted.length > INITIAL_COUNT && (
+          <div className="mt-10 text-center">
+            <button
+              type="button"
+              onClick={() => setShowAll((value) => !value)}
+              className="inline-flex items-center gap-1.5 rounded-sm border border-frame/40 bg-linear-to-b from-[#3a3d46] to-[#23252c] px-5 py-2 font-serif text-sm font-semibold text-text-main transition hover:border-frame"
+            >
+              {showAll ? '收合' : `顯示全部 ${sorted.length} 筆`}
+              <ChevronDown className={`size-4 transition-transform ${showAll ? 'rotate-180' : ''}`} />
+            </button>
+          </div>
+        )}
       </div>
     </section>
   )

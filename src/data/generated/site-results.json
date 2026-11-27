@@ -1,0 +1,2686 @@
+{
+  "updatedAt": "2026-11-27T19:27:37.795Z",
+  "players": {
+    "839": {
+      "omnidexId": 839,
+      "username": "Tora",
+      "events": 74,
+      "wins": 228,
+      "losses": 169,
+      "ties": 49,
+      "elo": 1412
+    },
+    "1058": {
+      "omnidexId": 1058,
+      "username": "Bob",
+      "events": 44,
+      "wins": 166,
+      "losses": 108,
+      "ties": 27,
+      "elo": 1375
+    },
+    "1226": {
+      "omnidexId": 1226,
+      "username": "Egg",
+      "events": 85,
+      "wins": 359,
+      "losses": 155,
+      "ties": 54,
+      "elo": 1524
+    },
+    "2455": {
+      "omnidexId": 2455,
+      "username": "Yhj0127",
+      "events": 77,
+      "wins": 335,
+      "losses": 140,
+      "ties": 52,
+      "elo": 1423
+    },
+    "4101": {
+      "omnidexId": 4101,
+      "username": "Tetsu",
+      "events": 45,
+      "wins": 136,
+      "losses": 129,
+      "ties": 17,
+      "elo": 1327
+    },
+    "7086": {
+      "omnidexId": 7086,
+      "username": "Dennisyao",
+      "events": 75,
+      "wins": 325,
+      "losses": 144,
+      "ties": 71,
+      "elo": 1469
+    },
+    "7352": {
+      "omnidexId": 7352,
+      "username": "MOB",
+      "events": 35,
+      "wins": 127,
+      "losses": 73,
+      "ties": 27,
+      "elo": 1451
+    },
+    "8054": {
+      "omnidexId": 8054,
+      "username": "Enki",
+      "events": 61,
+      "wins": 231,
+      "losses": 126,
+      "ties": 43,
+      "elo": 1422
+    },
+    "9134": {
+      "omnidexId": 9134,
+      "username": "Yueh",
+      "events": 51,
+      "wins": 172,
+      "losses": 118,
+      "ties": 33,
+      "elo": 1471
+    },
+    "9669": {
+      "omnidexId": 9669,
+      "username": "AMAO",
+      "events": 39,
+      "wins": 157,
+      "losses": 91,
+      "ties": 23,
+      "elo": 1514
+    },
+    "12302": {
+      "omnidexId": 12302,
+      "username": "Apaul",
+      "events": 64,
+      "wins": 244,
+      "losses": 133,
+      "ties": 47,
+      "elo": 1474
+    },
+    "13534": {
+      "omnidexId": 13534,
+      "username": "JimmyHuang",
+      "events": 66,
+      "wins": 257,
+      "losses": 118,
+      "ties": 49,
+      "elo": 1452
+    },
+    "15191": {
+      "omnidexId": 15191,
+      "username": "Kafit5566",
+      "events": 58,
+      "wins": 239,
+      "losses": 113,
+      "ties": 36,
+      "elo": 1440
+    }
+  },
+  "notable": [
+    {
+      "eventId": 69571,
+      "name": "放課交流賽",
+      "date": "2026-11-22",
+      "category": "regular",
+      "online": false,
+      "host": "放課桌遊社AfterSchoolBoardGameClub",
+      "entrants": 8,
+      "cutSize": 0,
+      "placement": 4,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 68718,
+      "name": "放課後店冠賽",
+      "date": "2026-11-22",
+      "category": "store-championships",
+      "online": false,
+      "host": "放課桌遊社AfterSchoolBoardGameClub",
+      "entrants": 13,
+      "cutSize": 4,
+      "placement": 1,
+      "members": [
+        9134,
+        13534
+      ]
+    },
+    {
+      "eventId": 68488,
+      "name": "星空街PRD店冠賽",
+      "date": "2026-11-15",
+      "category": "store-championships",
+      "online": false,
+      "host": "星空街Hoshimachi",
+      "entrants": 16,
+      "cutSize": 4,
+      "placement": 1,
+      "members": [
+        839
+      ]
+    },
+    {
+      "eventId": 67691,
+      "name": "20261114 貓腳印-桃園店 店家冠軍賽",
+      "date": "2026-11-14",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Amusement Park",
+      "entrants": 29,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        15191
+      ]
+    },
+    {
+      "eventId": 68887,
+      "name": "8號積分",
+      "date": "2026-11-13",
+      "category": "regular",
+      "online": false,
+      "host": "Card House No. 8",
+      "entrants": 6,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        9134
+      ]
+    },
+    {
+      "eventId": 68573,
+      "name": "輕鬆挑戰賽( ・・)つ―{}@{}@{}-",
+      "date": "2026-11-09",
+      "category": "regular",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 8,
+      "cutSize": 0,
+      "placement": 4,
+      "members": [
+        15191
+      ]
+    },
+    {
+      "eventId": 67278,
+      "name": "牌塔PRD店冠賽",
+      "date": "2026-11-07",
+      "category": "store-championships",
+      "online": false,
+      "host": "Tower of TCG 牌塔",
+      "entrants": 34,
+      "cutSize": 8,
+      "placement": 8,
+      "members": [
+        12302
+      ]
+    },
+    {
+      "eventId": 67176,
+      "name": "Ascent Osaka",
+      "date": "2026-10-31",
+      "category": "ascent",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 618,
+      "cutSize": 8,
+      "placement": 45,
+      "members": [
+        15191
+      ]
+    },
+    {
+      "eventId": 66319,
+      "name": "10/25(日)永和豬豬玩具_下午1點_店冠賽",
+      "date": "2026-10-25",
+      "category": "store-championships",
+      "online": false,
+      "host": "PiggyLand",
+      "entrants": 23,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        9669,
+        13534
+      ]
+    },
+    {
+      "eventId": 66618,
+      "name": "S8 店冠賽",
+      "date": "2026-10-24",
+      "category": "store-championships",
+      "online": false,
+      "host": "恩嘉數位娛樂NPlus",
+      "entrants": 9,
+      "cutSize": 4,
+      "placement": 1,
+      "members": [
+        1226,
+        9134
+      ]
+    },
+    {
+      "eventId": 63878,
+      "name": "PRD Taipei Regional",
+      "date": "2026-10-17",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 228,
+      "cutSize": 0,
+      "placement": 13,
+      "members": [
+        1226,
+        9134
+      ]
+    },
+    {
+      "eventId": 65033,
+      "name": "貓腳印東門店 10/11 PRD店家冠軍賽",
+      "date": "2026-10-11",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印-東門店 CFP Dongmen",
+      "entrants": 41,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        839
+      ]
+    },
+    {
+      "eventId": 63304,
+      "name": "MAGICSTAR店冠賽",
+      "date": "2026-10-09",
+      "category": "store-championships",
+      "online": false,
+      "host": "MAGICSTAR",
+      "entrants": 41,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        1226,
+        15191
+      ]
+    },
+    {
+      "eventId": 64770,
+      "name": "10/03 店冠",
+      "date": "2026-10-03",
+      "category": "store-championships",
+      "online": false,
+      "host": "卡之洞 Cardscave",
+      "entrants": 17,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        1058
+      ]
+    },
+    {
+      "eventId": 63274,
+      "name": "PRD Taichung Regional",
+      "date": "2026-10-03",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 158,
+      "cutSize": 0,
+      "placement": 8,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 64622,
+      "name": "GA RDO 拉比店冠賽",
+      "date": "2026-09-26",
+      "category": "store-championships",
+      "online": false,
+      "host": "LabyTCG",
+      "entrants": 18,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        2455
+      ]
+    },
+    {
+      "eventId": 63897,
+      "name": "KYD store champion",
+      "date": "2026-09-26",
+      "category": "store-championships",
+      "online": false,
+      "host": "KYD遊樂園",
+      "entrants": 28,
+      "cutSize": 8,
+      "placement": 4,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 64530,
+      "name": "8號店冠",
+      "date": "2026-09-25",
+      "category": "store-championships",
+      "online": false,
+      "host": "Card House No. 8",
+      "entrants": 41,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        839,
+        12302,
+        13534
+      ]
+    },
+    {
+      "eventId": 59730,
+      "name": "Ascent Worlds Singapore Team Standard 3v3",
+      "date": "2026-08-15",
+      "category": "ascent",
+      "online": false,
+      "host": "AK Games Centre",
+      "entrants": 237,
+      "cutSize": 4,
+      "placement": 3,
+      "members": [
+        1226,
+        2455,
+        7086,
+        12302
+      ]
+    },
+    {
+      "eventId": 60363,
+      "name": "Grand Archive Gauntlet 2026",
+      "date": "2026-08-13",
+      "category": "nationals",
+      "online": false,
+      "host": "Weebs of the Shore Events",
+      "entrants": 43,
+      "cutSize": 0,
+      "placement": 5,
+      "members": [
+        12302
+      ]
+    },
+    {
+      "eventId": 58125,
+      "name": "店冠賽",
+      "date": "2026-07-19",
+      "category": "store-championships",
+      "online": false,
+      "host": "奇幻桌遊FantasyBG",
+      "entrants": 22,
+      "cutSize": 8,
+      "placement": 8,
+      "members": [
+        12302
+      ]
+    },
+    {
+      "eventId": 57964,
+      "name": "放課桌遊社 店冠",
+      "date": "2026-07-11",
+      "category": "store-championships",
+      "online": false,
+      "host": "放課桌遊社AfterSchoolBoardGameClub",
+      "entrants": 10,
+      "cutSize": 4,
+      "placement": 3,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 56266,
+      "name": "Grand Archive Taipei Regional",
+      "date": "2026-06-28",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 140,
+      "cutSize": 0,
+      "placement": 11,
+      "members": [
+        8054
+      ]
+    },
+    {
+      "eventId": 56265,
+      "name": "SEA National 2026",
+      "date": "2026-06-27",
+      "category": "nationals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 417,
+      "cutSize": 8,
+      "placement": 35,
+      "members": [
+        12302
+      ]
+    },
+    {
+      "eventId": 51573,
+      "name": "GA店冠賽",
+      "date": "2026-06-21",
+      "category": "store-championships",
+      "online": false,
+      "host": "MAGICSTAR",
+      "entrants": 27,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        2455
+      ]
+    },
+    {
+      "eventId": 53947,
+      "name": "東門艾客米RDO店冠",
+      "date": "2026-06-20",
+      "category": "store-championships",
+      "online": false,
+      "host": "AKMIGAMES",
+      "entrants": 25,
+      "cutSize": 8,
+      "placement": 6,
+      "members": [
+        2455
+      ]
+    },
+    {
+      "eventId": 54696,
+      "name": "RDO Tainan Regional",
+      "date": "2026-06-13",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 93,
+      "cutSize": 0,
+      "placement": 7,
+      "members": [
+        2455,
+        13534
+      ]
+    },
+    {
+      "eventId": 55188,
+      "name": "0607(日)永和豬豬玩具_下午1點_店冠賽",
+      "date": "2026-06-07",
+      "category": "store-championships",
+      "online": false,
+      "host": "PiggyLand",
+      "entrants": 29,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        839,
+        1226
+      ]
+    },
+    {
+      "eventId": 52782,
+      "name": "牌塔RDO店家冠軍賽",
+      "date": "2026-06-06",
+      "category": "store-championships",
+      "online": false,
+      "host": "Tower of TCG 牌塔",
+      "entrants": 20,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 55400,
+      "name": "OCE Nationals 2026",
+      "date": "2026-06-05",
+      "category": "nationals",
+      "online": false,
+      "host": "Geek Culture",
+      "entrants": 129,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 54241,
+      "name": "8號卡牌屋店冠賽",
+      "date": "2026-05-23",
+      "category": "store-championships",
+      "online": false,
+      "host": "Card House No. 8",
+      "entrants": 40,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 51572,
+      "name": "貓腳印東門店 店家冠軍賽 5/24",
+      "date": "2026-05-23",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印-東門店 CFP Dongmen",
+      "entrants": 51,
+      "cutSize": 8,
+      "placement": 5,
+      "members": [
+        839,
+        13534
+      ]
+    },
+    {
+      "eventId": 51918,
+      "name": "Fayble Icebound Slam Cup",
+      "date": "2026-05-16",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 422,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        2455,
+        7086,
+        12302,
+        13534
+      ]
+    },
+    {
+      "eventId": 52587,
+      "name": "Ascent Las Vegas",
+      "date": "2026-05-09",
+      "category": "ascent",
+      "online": false,
+      "host": "Weebs of the Shore Events",
+      "entrants": 325,
+      "cutSize": 8,
+      "placement": 11,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 52406,
+      "name": "漫果子大直店5/9 RDO店冠賽",
+      "date": "2026-05-09",
+      "category": "store-championships",
+      "online": false,
+      "host": "MGZDazhi",
+      "entrants": 26,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        12302
+      ]
+    },
+    {
+      "eventId": 52375,
+      "name": "三咖啡店冠賽",
+      "date": "2026-05-06",
+      "category": "store-championships",
+      "online": false,
+      "host": "御三家咖啡廳3Cafe",
+      "entrants": 23,
+      "cutSize": 0,
+      "placement": 2,
+      "members": [
+        8054
+      ]
+    },
+    {
+      "eventId": 52638,
+      "name": "GA RDO 拉比店冠賽",
+      "date": "2026-05-03",
+      "category": "store-championships",
+      "online": false,
+      "host": "LabyTCG",
+      "entrants": 11,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        839
+      ]
+    },
+    {
+      "eventId": 52187,
+      "name": "貓腳印士林店GA店家冠軍賽 RDO ver.",
+      "date": "2026-05-03",
+      "category": "store-championships",
+      "online": false,
+      "host": "Catfootprint Shilin",
+      "entrants": 15,
+      "cutSize": 4,
+      "placement": 1,
+      "members": [
+        4101,
+        12302
+      ]
+    },
+    {
+      "eventId": 51174,
+      "name": "GA RDO商店錦標賽",
+      "date": "2026-05-03",
+      "category": "store-championships",
+      "online": false,
+      "host": "Catfootprint Miaoli",
+      "entrants": 10,
+      "cutSize": 4,
+      "placement": 1,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 52573,
+      "name": "2026/05/02 RiRiCO 店冠賽",
+      "date": "2026-05-02",
+      "category": "store-championships",
+      "online": false,
+      "host": "RiRiCO",
+      "entrants": 19,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        7086,
+        15191
+      ]
+    },
+    {
+      "eventId": 51592,
+      "name": "貓腳印 淡水店 RDO 店家賽",
+      "date": "2026-05-02",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Tamsui Gameshop",
+      "entrants": 26,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        1226,
+        2455,
+        8054
+      ]
+    },
+    {
+      "eventId": 51853,
+      "name": "貓腳印松江店 RDO店冠賽",
+      "date": "2026-05-01",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 63,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 51279,
+      "name": "KYD RDO Store Champion",
+      "date": "2026-04-25",
+      "category": "store-championships",
+      "online": false,
+      "host": "KYD遊樂園",
+      "entrants": 46,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        2455,
+        12302,
+        13534
+      ]
+    },
+    {
+      "eventId": 48556,
+      "name": "Ascent Los Angeles",
+      "date": "2026-03-28",
+      "category": "ascent",
+      "online": false,
+      "host": "Weebs of the Shore Events",
+      "entrants": 391,
+      "cutSize": 8,
+      "placement": 15,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 47885,
+      "name": "PTM 店家冠軍賽",
+      "date": "2026-03-21",
+      "category": "store-championships",
+      "online": false,
+      "host": "CFP Taichung",
+      "entrants": 26,
+      "cutSize": 8,
+      "placement": 5,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 44297,
+      "name": "牌塔PTM店家冠軍賽",
+      "date": "2026-03-08",
+      "category": "store-championships",
+      "online": false,
+      "host": "Tower of TCG 牌塔",
+      "entrants": 25,
+      "cutSize": 8,
+      "placement": 4,
+      "members": [
+        839,
+        13534
+      ]
+    },
+    {
+      "eventId": 46684,
+      "name": "20260307 貓腳印-桃園店 PTM 店冠賽",
+      "date": "2026-03-07",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Amusement Park",
+      "entrants": 30,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 44112,
+      "name": "HIDEOUT Regionals 7th March 2026",
+      "date": "2026-03-07",
+      "category": "regionals",
+      "online": false,
+      "host": "HIDEOUT",
+      "entrants": 204,
+      "cutSize": 0,
+      "placement": 17,
+      "members": [
+        12302
+      ]
+    },
+    {
+      "eventId": 46994,
+      "name": "貓腳印東門店ptm店家冠軍賽",
+      "date": "2026-03-01",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印-東門店 CFP Dongmen",
+      "entrants": 18,
+      "cutSize": 8,
+      "placement": 6,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 45142,
+      "name": "GA TCG PTM商店錦標賽",
+      "date": "2026-03-01",
+      "category": "store-championships",
+      "online": false,
+      "host": "Catfootprint Miaoli",
+      "entrants": 10,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 45826,
+      "name": "Taichung Regional",
+      "date": "2026-02-28",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 166,
+      "cutSize": 0,
+      "placement": 13,
+      "members": [
+        2455,
+        4101
+      ]
+    },
+    {
+      "eventId": 45025,
+      "name": "PTM 店家冠軍賽",
+      "date": "2026-02-20",
+      "category": "store-championships",
+      "online": false,
+      "host": "AKMIGAMES",
+      "entrants": 33,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        7086,
+        13534
+      ]
+    },
+    {
+      "eventId": 42571,
+      "name": "暖角落 GA 店家冠軍賽",
+      "date": "2026-02-08",
+      "category": "store-championships",
+      "online": false,
+      "host": "暖角落卡牌遊戲專賣店CornerTcgPlayground",
+      "entrants": 27,
+      "cutSize": 8,
+      "placement": 4,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 45061,
+      "name": "元氣滿屋 PTM GA 店冠賽",
+      "date": "2026-02-07",
+      "category": "store-championships",
+      "online": false,
+      "host": "元氣滿屋/Yakimahouse",
+      "entrants": 15,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 42075,
+      "name": "店冠",
+      "date": "2026-02-01",
+      "category": "store-championships",
+      "online": false,
+      "host": "MoreFun Chiayi",
+      "entrants": 12,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 44915,
+      "name": "美樂地 GA店家冠軍賽20260131",
+      "date": "2026-01-31",
+      "category": "store-championships",
+      "online": false,
+      "host": "家家美樂地JiaJia Melody Cardshop",
+      "entrants": 22,
+      "cutSize": 0,
+      "placement": 3,
+      "members": [
+        9134
+      ]
+    },
+    {
+      "eventId": 44840,
+      "name": "1/31卡卡貓店家冠軍賽",
+      "date": "2026-01-31",
+      "category": "store-championships",
+      "online": false,
+      "host": "卡卡貓桌遊CaCa Cat Board Game",
+      "entrants": 11,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 41517,
+      "name": "松江貓PTM店冠賽",
+      "date": "2026-01-24",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 33,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 43965,
+      "name": "8號卡牌屋店冠賽",
+      "date": "2026-01-18",
+      "category": "store-championships",
+      "online": false,
+      "host": "Card House No. 8",
+      "entrants": 22,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        9134,
+        13534
+      ]
+    },
+    {
+      "eventId": 41722,
+      "name": "MAGICSTAR 店家冠軍賽",
+      "date": "2026-01-18",
+      "category": "store-championships",
+      "online": false,
+      "host": "MAGICSTAR",
+      "entrants": 10,
+      "cutSize": 4,
+      "placement": 3,
+      "members": [
+        15191
+      ]
+    },
+    {
+      "eventId": 41875,
+      "name": "New Taipei Regional",
+      "date": "2026-01-17",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 268,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        2455,
+        7086,
+        9134,
+        9669,
+        13534,
+        15191
+      ]
+    },
+    {
+      "eventId": 42904,
+      "name": "0111 Phantom Monarchs Store Championships",
+      "date": "2026-01-11",
+      "category": "store-championships",
+      "online": false,
+      "host": "CFP Changhua",
+      "entrants": 29,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 42555,
+      "name": "漫果子大直店1/11 PTM店冠賽",
+      "date": "2026-01-11",
+      "category": "store-championships",
+      "online": false,
+      "host": "MGZDazhi",
+      "entrants": 35,
+      "cutSize": 8,
+      "placement": 5,
+      "members": [
+        839,
+        7352
+      ]
+    },
+    {
+      "eventId": 42934,
+      "name": "店冠賽",
+      "date": "2026-01-10",
+      "category": "store-championships",
+      "online": false,
+      "host": "奇幻桌遊FantasyBG",
+      "entrants": 30,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        1226,
+        15191
+      ]
+    },
+    {
+      "eventId": 42377,
+      "name": "TripleTactics TCG PTM Regionals 2026",
+      "date": "2026-01-10",
+      "category": "regionals",
+      "online": false,
+      "host": "TripleTactics TCG",
+      "entrants": 247,
+      "cutSize": 0,
+      "placement": 21,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 43047,
+      "name": "01/08 Online Event Leagues",
+      "date": "2026-01-08",
+      "category": "regular",
+      "online": true,
+      "host": "Fayble Online Events",
+      "entrants": 8,
+      "cutSize": 0,
+      "placement": 4,
+      "members": [
+        15191
+      ]
+    },
+    {
+      "eventId": 42794,
+      "name": "Manila Scrubbed out event",
+      "date": "2026-01-04",
+      "category": "regular",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 79,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        15191
+      ]
+    },
+    {
+      "eventId": 42197,
+      "name": "0104(日)永和豬豬玩具_下午1點_店冠賽",
+      "date": "2026-01-04",
+      "category": "store-championships",
+      "online": false,
+      "host": "PiggyLand",
+      "entrants": 32,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        7352,
+        12302,
+        13534
+      ]
+    },
+    {
+      "eventId": 42040,
+      "name": "Ascent Manila 2026",
+      "date": "2026-01-03",
+      "category": "ascent",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 276,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        1226,
+        7086
+      ]
+    },
+    {
+      "eventId": 42019,
+      "name": "淡水 貓腳印 PTM  店家冠軍賽",
+      "date": "2026-01-03",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Tamsui Gameshop",
+      "entrants": 21,
+      "cutSize": 0,
+      "placement": 3,
+      "members": [
+        7352
+      ]
+    },
+    {
+      "eventId": 41978,
+      "name": "2025/12/28 RiRiCO 店冠賽",
+      "date": "2025-12-28",
+      "category": "store-championships",
+      "online": false,
+      "host": "RiRiCO",
+      "entrants": 17,
+      "cutSize": 0,
+      "placement": 2,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 41910,
+      "name": "KYD PTM Store Champion",
+      "date": "2025-12-28",
+      "category": "store-championships",
+      "online": false,
+      "host": "KYD遊樂園",
+      "entrants": 44,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        7352,
+        12302,
+        15191
+      ]
+    },
+    {
+      "eventId": 41279,
+      "name": "12/20 PTM Online Regional",
+      "date": "2025-12-20",
+      "category": "regionals",
+      "online": true,
+      "host": "Fayble Online Events",
+      "entrants": 81,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 39585,
+      "name": "Tainan Regional",
+      "date": "2025-11-29",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 119,
+      "cutSize": 0,
+      "placement": 10,
+      "members": [
+        7086,
+        9669
+      ]
+    },
+    {
+      "eventId": 39202,
+      "name": "Akihabara Regional",
+      "date": "2025-11-23",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 314,
+      "cutSize": 0,
+      "placement": 2,
+      "members": [
+        1058,
+        7086,
+        8054,
+        12302
+      ]
+    },
+    {
+      "eventId": 38740,
+      "name": "Ascent Akihabara",
+      "date": "2025-11-22",
+      "category": "ascent",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 681,
+      "cutSize": 8,
+      "placement": 23,
+      "members": [
+        1226,
+        15191
+      ]
+    },
+    {
+      "eventId": 35236,
+      "name": "東門艾客米DTR Store Championship",
+      "date": "2025-10-24",
+      "category": "store-championships",
+      "online": false,
+      "host": "AKMIGAMES",
+      "entrants": 26,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        2455
+      ]
+    },
+    {
+      "eventId": 36898,
+      "name": "貓腳印東門店DTR店家冠軍賽",
+      "date": "2025-10-18",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印-東門店 CFP Dongmen",
+      "entrants": 41,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        1226,
+        2455,
+        7352
+      ]
+    },
+    {
+      "eventId": 35619,
+      "name": "20251018 貓腳印-桃園店 DTR 店冠賽",
+      "date": "2025-10-18",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Amusement Park",
+      "entrants": 46,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        1226,
+        2455
+      ]
+    },
+    {
+      "eventId": 32466,
+      "name": "10/12 TGCShuffle Regional",
+      "date": "2025-10-12",
+      "category": "regionals",
+      "online": false,
+      "host": "TableGameCafeShuffle",
+      "entrants": 64,
+      "cutSize": 0,
+      "placement": 5,
+      "members": [
+        12302
+      ]
+    },
+    {
+      "eventId": 32099,
+      "name": "GA DTR 店冠賽",
+      "date": "2025-10-04",
+      "category": "store-championships",
+      "online": false,
+      "host": "元氣滿屋/Yakimahouse",
+      "entrants": 32,
+      "cutSize": 8,
+      "placement": 6,
+      "members": [
+        8054,
+        9134
+      ]
+    },
+    {
+      "eventId": 32405,
+      "name": "三咖啡店冠賽",
+      "date": "2025-09-30",
+      "category": "store-championships",
+      "online": false,
+      "host": "御三家咖啡廳3Cafe",
+      "entrants": 25,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        2455
+      ]
+    },
+    {
+      "eventId": 35446,
+      "name": "松江貓腳印 DTR店家冠軍賽",
+      "date": "2025-09-29",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 43,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        7352,
+        8054
+      ]
+    },
+    {
+      "eventId": 34229,
+      "name": "幻想遊戲世界店冠賽",
+      "date": "2025-09-28",
+      "category": "store-championships",
+      "online": false,
+      "host": "FANTASY CARD SHOP",
+      "entrants": 23,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        8054,
+        13534
+      ]
+    },
+    {
+      "eventId": 35157,
+      "name": "台中 Regional",
+      "date": "2025-09-27",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 169,
+      "cutSize": 0,
+      "placement": 4,
+      "members": [
+        2455,
+        9134,
+        13534,
+        15191
+      ]
+    },
+    {
+      "eventId": 34734,
+      "name": "S5 店冠賽",
+      "date": "2025-09-21",
+      "category": "store-championships",
+      "online": false,
+      "host": "恩嘉數位娛樂NPlus",
+      "entrants": 30,
+      "cutSize": 4,
+      "placement": 1,
+      "members": [
+        1058,
+        1226
+      ]
+    },
+    {
+      "eventId": 34650,
+      "name": "暖角落 GA 店家冠軍賽",
+      "date": "2025-09-21",
+      "category": "store-championships",
+      "online": false,
+      "host": "暖角落卡牌遊戲專賣店CornerTcgPlayground",
+      "entrants": 37,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        13534,
+        15191
+      ]
+    },
+    {
+      "eventId": 32087,
+      "name": "MAGICSTAR 店家冠軍賽",
+      "date": "2025-09-20",
+      "category": "store-championships",
+      "online": false,
+      "host": "MAGICSTAR",
+      "entrants": 32,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        8054,
+        15191
+      ]
+    },
+    {
+      "eventId": 33786,
+      "name": "Ascent Taipei",
+      "date": "2025-09-13",
+      "category": "ascent",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 578,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        1226,
+        2455,
+        8054,
+        9134,
+        9669,
+        12302,
+        15191
+      ]
+    },
+    {
+      "eventId": 33550,
+      "name": "0907(日)永和豬豬玩具_下午1點_店冠賽",
+      "date": "2025-09-07",
+      "category": "store-championships",
+      "online": false,
+      "host": "PiggyLand",
+      "entrants": 32,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        839,
+        15191
+      ]
+    },
+    {
+      "eventId": 33332,
+      "name": "貓腳印士林店 GA店家冠軍賽",
+      "date": "2025-09-07",
+      "category": "store-championships",
+      "online": false,
+      "host": "Catfootprint Shilin",
+      "entrants": 31,
+      "cutSize": 8,
+      "placement": 6,
+      "members": [
+        2455
+      ]
+    },
+    {
+      "eventId": 33077,
+      "name": "Grand Archive Regional - Hideout",
+      "date": "2025-09-06",
+      "category": "regionals",
+      "online": false,
+      "host": "HIDEOUT",
+      "entrants": 250,
+      "cutSize": 0,
+      "placement": 11,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 31984,
+      "name": "9/6 中貓 DTR Store Champion",
+      "date": "2025-09-06",
+      "category": "store-championships",
+      "online": false,
+      "host": "CFP Taichung",
+      "entrants": 30,
+      "cutSize": 8,
+      "placement": 6,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 32253,
+      "name": "貓腳印松江店 地區賽 Regional",
+      "date": "2025-08-31",
+      "category": "regionals",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 272,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        839,
+        1058,
+        1226,
+        2455,
+        7352,
+        9134,
+        12302,
+        13534
+      ]
+    },
+    {
+      "eventId": 33143,
+      "name": "淡水 貓腳印 DTR 店家冠軍賽",
+      "date": "2025-08-30",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Tamsui Gameshop",
+      "entrants": 12,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        1226,
+        2455
+      ]
+    },
+    {
+      "eventId": 33013,
+      "name": "漫果子大直店8/30 DTR店冠賽",
+      "date": "2025-08-30",
+      "category": "store-championships",
+      "online": false,
+      "host": "MGZDazhi",
+      "entrants": 20,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        9669
+      ]
+    },
+    {
+      "eventId": 32742,
+      "name": "貓腳印-新莊店 0830 DTR Store Championship",
+      "date": "2025-08-30",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprint Xinzhuang",
+      "entrants": 19,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        9134,
+        13534
+      ]
+    },
+    {
+      "eventId": 32569,
+      "name": "捷泰玩具DTR錦標賽",
+      "date": "2025-08-30",
+      "category": "store-championships",
+      "online": false,
+      "host": "捷泰玩具行Jie Tai Toys",
+      "entrants": 9,
+      "cutSize": 4,
+      "placement": 2,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 32910,
+      "name": "8號卡牌屋店冠賽",
+      "date": "2025-08-24",
+      "category": "store-championships",
+      "online": false,
+      "host": "Card House No. 8",
+      "entrants": 40,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        7352,
+        8054,
+        15191
+      ]
+    },
+    {
+      "eventId": 32597,
+      "name": "RiRiCO 店冠賽",
+      "date": "2025-08-24",
+      "category": "store-championships",
+      "online": false,
+      "host": "RiRiCO",
+      "entrants": 22,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 32576,
+      "name": "卡卡貓桌遊店家冠軍賽",
+      "date": "2025-08-24",
+      "category": "store-championships",
+      "online": false,
+      "host": "卡卡貓桌遊CaCa Cat Board Game",
+      "entrants": 18,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 32669,
+      "name": "Taipei 101聯賽決賽",
+      "date": "2025-08-23",
+      "category": "regular",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 27,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        2455,
+        7352
+      ]
+    },
+    {
+      "eventId": 32591,
+      "name": "家家美樂地  8月23日 Store Championship",
+      "date": "2025-08-23",
+      "category": "store-championships",
+      "online": false,
+      "host": "家家美樂地JiaJia Melody Cardshop",
+      "entrants": 30,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        9134,
+        15191
+      ]
+    },
+    {
+      "eventId": 31986,
+      "name": "KYD DTR Store Champion",
+      "date": "2025-08-17",
+      "category": "store-championships",
+      "online": false,
+      "host": "KYD遊樂園",
+      "entrants": 51,
+      "cutSize": 8,
+      "placement": 4,
+      "members": [
+        13534,
+        15191
+      ]
+    },
+    {
+      "eventId": 30822,
+      "name": "8/16 DTR Online Regional",
+      "date": "2025-08-16",
+      "category": "regionals",
+      "online": true,
+      "host": "Fayble Online Events",
+      "entrants": 72,
+      "cutSize": 0,
+      "placement": 6,
+      "members": [
+        7086,
+        15191
+      ]
+    },
+    {
+      "eventId": 28904,
+      "name": "0720(日)永和豬豬玩具_下午1點半_台北101夏季聯賽",
+      "date": "2025-07-20",
+      "category": "regular",
+      "online": false,
+      "host": "PiggyLand",
+      "entrants": 20,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        1226,
+        7352,
+        8054,
+        9669,
+        15191
+      ]
+    },
+    {
+      "eventId": 27292,
+      "name": "Ascent Worlds Path of Steel",
+      "date": "2025-06-28",
+      "category": "ascent",
+      "online": false,
+      "host": "Weebs of the Shore Events",
+      "entrants": 141,
+      "cutSize": 4,
+      "placement": 6,
+      "members": [
+        839,
+        1058
+      ]
+    },
+    {
+      "eventId": 27258,
+      "name": "東門艾客米101聯賽",
+      "date": "2025-06-22",
+      "category": "regular",
+      "online": false,
+      "host": "AKMIGAMES",
+      "entrants": 24,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        8054,
+        9669,
+        15191
+      ]
+    },
+    {
+      "eventId": 27317,
+      "name": "DeRoot HVN 店家冠軍賽",
+      "date": "2025-06-14",
+      "category": "store-championships",
+      "online": false,
+      "host": "DeRoot休閒空間",
+      "entrants": 19,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        8054
+      ]
+    },
+    {
+      "eventId": 26214,
+      "name": "HVN 店家冠軍賽",
+      "date": "2025-06-14",
+      "category": "store-championships",
+      "online": false,
+      "host": "AKMIGAMES",
+      "entrants": 24,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        2455,
+        7086
+      ]
+    },
+    {
+      "eventId": 23650,
+      "name": "Grand Library League S3 Finals",
+      "date": "2025-06-07",
+      "category": "regular",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 90,
+      "cutSize": 32,
+      "placement": 6,
+      "members": [
+        839,
+        1226,
+        2455,
+        8054,
+        9134,
+        12302,
+        13534,
+        15191
+      ]
+    },
+    {
+      "eventId": 23718,
+      "name": "0531 貓腳印彰化店 HVN 賽季地區賽 Abyssal Heaven Regional",
+      "date": "2025-05-31",
+      "category": "regionals",
+      "online": false,
+      "host": "CFP Changhua",
+      "entrants": 133,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        2455,
+        7086,
+        13534
+      ]
+    },
+    {
+      "eventId": 22704,
+      "name": "MAGICSTAR 店家冠軍賽",
+      "date": "2025-05-25",
+      "category": "store-championships",
+      "online": false,
+      "host": "MAGICSTAR",
+      "entrants": 20,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        9669,
+        12302,
+        13534,
+        15191
+      ]
+    },
+    {
+      "eventId": 24568,
+      "name": "5/24 Fayble Online Regional",
+      "date": "2025-05-24",
+      "category": "regionals",
+      "online": true,
+      "host": "Fayble Online Events",
+      "entrants": 37,
+      "cutSize": 0,
+      "placement": 6,
+      "members": [
+        8054
+      ]
+    },
+    {
+      "eventId": 22212,
+      "name": "20250517 貓腳印-桃園店 HVN 店冠賽",
+      "date": "2025-05-17",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Amusement Park",
+      "entrants": 26,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        13534
+      ]
+    },
+    {
+      "eventId": 24170,
+      "name": "貓腳印士林店 GA店家冠軍賽",
+      "date": "2025-05-11",
+      "category": "store-championships",
+      "online": false,
+      "host": "Catfootprint Shilin",
+      "entrants": 19,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        2455,
+        13534
+      ]
+    },
+    {
+      "eventId": 25112,
+      "name": "OCE Nationals 2025",
+      "date": "2025-05-09",
+      "category": "nationals",
+      "online": false,
+      "host": "Geek Culture",
+      "entrants": 124,
+      "cutSize": 8,
+      "placement": 9,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 23728,
+      "name": "GA 元氣滿屋0503店冠賽",
+      "date": "2025-05-03",
+      "category": "store-championships",
+      "online": false,
+      "host": "元氣滿屋/Yakimahouse",
+      "entrants": 25,
+      "cutSize": 8,
+      "placement": 6,
+      "members": [
+        9669
+      ]
+    },
+    {
+      "eventId": 23830,
+      "name": "Ascent Kuala Lumpur",
+      "date": "2025-04-26",
+      "category": "ascent",
+      "online": false,
+      "host": "Weebs of the Shore Events",
+      "entrants": 437,
+      "cutSize": 8,
+      "placement": 22,
+      "members": [
+        2455,
+        9669,
+        12302
+      ]
+    },
+    {
+      "eventId": 23934,
+      "name": "貓腳印東門店 店家冠軍賽",
+      "date": "2025-04-19",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印-東門店 CFP Dongmen",
+      "entrants": 48,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        2455,
+        15191
+      ]
+    },
+    {
+      "eventId": 23123,
+      "name": "0413(日)永和豬豬玩具_下午1點半_店冠賽",
+      "date": "2025-04-13",
+      "category": "store-championships",
+      "online": false,
+      "host": "PiggyLand",
+      "entrants": 32,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        7352,
+        13534
+      ]
+    },
+    {
+      "eventId": 22352,
+      "name": "0413 HVN Store Championship",
+      "date": "2025-04-13",
+      "category": "store-championships",
+      "online": false,
+      "host": "CFP Changhua",
+      "entrants": 24,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 21990,
+      "name": "HVN Store Championship",
+      "date": "2025-04-12",
+      "category": "store-championships",
+      "online": false,
+      "host": "CFP Taichung",
+      "entrants": 28,
+      "cutSize": 8,
+      "placement": 6,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 22507,
+      "name": "National-SEA 2025",
+      "date": "2025-04-05",
+      "category": "nationals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 265,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        1058,
+        8054,
+        15191
+      ]
+    },
+    {
+      "eventId": 22348,
+      "name": "松江貓 HVN店冠賽",
+      "date": "2025-04-03",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 58,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        12302,
+        13534
+      ]
+    },
+    {
+      "eventId": 22227,
+      "name": "KYD Store Champion",
+      "date": "2025-03-30",
+      "category": "store-championships",
+      "online": false,
+      "host": "KYD遊樂園",
+      "entrants": 29,
+      "cutSize": 8,
+      "placement": 6,
+      "members": [
+        839
+      ]
+    },
+    {
+      "eventId": 22269,
+      "name": "貓腳印雙和店HVN店家冠軍賽",
+      "date": "2025-03-29",
+      "category": "store-championships",
+      "online": false,
+      "host": "ShuangHoCatfoot",
+      "entrants": 32,
+      "cutSize": 8,
+      "placement": 4,
+      "members": [
+        9669,
+        15191
+      ]
+    },
+    {
+      "eventId": 21372,
+      "name": "貓腳印士林店 HVN 賽季地區賽 Abyssal Heaven Regional",
+      "date": "2025-03-22",
+      "category": "regionals",
+      "online": false,
+      "host": "Catfootprint Shilin",
+      "entrants": 260,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        1058,
+        1226,
+        2455,
+        12302,
+        15191
+      ]
+    },
+    {
+      "eventId": 21318,
+      "name": "20250316 貓腳印-桃園店 HVN REGIONALS",
+      "date": "2025-03-16",
+      "category": "regionals",
+      "online": false,
+      "host": "Cat Footprints Amusement Park",
+      "entrants": 180,
+      "cutSize": 0,
+      "placement": 4,
+      "members": [
+        9669,
+        12302
+      ]
+    },
+    {
+      "eventId": 21320,
+      "name": "250315 紙牌屋 Regional",
+      "date": "2025-03-15",
+      "category": "regionals",
+      "online": false,
+      "host": "紙牌屋Card Cellar",
+      "entrants": 122,
+      "cutSize": 0,
+      "placement": 2,
+      "members": [
+        2455,
+        8054,
+        9134
+      ]
+    },
+    {
+      "eventId": 20138,
+      "name": "Ascent Melbourne - I Scrubbed Out of Steel",
+      "date": "2025-03-01",
+      "category": "regular",
+      "online": false,
+      "host": "Illusive Tcg",
+      "entrants": 40,
+      "cutSize": 0,
+      "placement": 4,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 19392,
+      "name": "Ascent Melbourne",
+      "date": "2025-02-28",
+      "category": "ascent",
+      "online": false,
+      "host": "Weebs of the Shore Events",
+      "entrants": 182,
+      "cutSize": 8,
+      "placement": 17,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 17970,
+      "name": "2/15 東門貓 Mortal Ambition Regional",
+      "date": "2025-02-15",
+      "category": "regionals",
+      "online": false,
+      "host": "貓腳印-東門店 CFP Dongmen",
+      "entrants": 163,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        2455,
+        7086,
+        7352,
+        8054
+      ]
+    },
+    {
+      "eventId": 17429,
+      "name": "0119豬豬玩具店冠賽_下午兩點",
+      "date": "2025-01-19",
+      "category": "store-championships",
+      "online": false,
+      "host": "PiggyLand",
+      "entrants": 28,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        7352,
+        12302
+      ]
+    },
+    {
+      "eventId": 16735,
+      "name": "東門艾客米 店家冠軍賽",
+      "date": "2025-01-18",
+      "category": "store-championships",
+      "online": false,
+      "host": "AKMIGAMES",
+      "entrants": 25,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 13549,
+      "name": "20250111 店家冠軍賽",
+      "date": "2025-01-11",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Amusement Park",
+      "entrants": 26,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 16819,
+      "name": "1/5 Fayble Online Regional",
+      "date": "2025-01-05",
+      "category": "regionals",
+      "online": true,
+      "host": "Fayble Online Events",
+      "entrants": 66,
+      "cutSize": 0,
+      "placement": 6,
+      "members": [
+        1226,
+        8054
+      ]
+    },
+    {
+      "eventId": 14470,
+      "name": "20241229 RL",
+      "date": "2024-12-29",
+      "category": "regionals",
+      "online": false,
+      "host": "紙牌屋Card Cellar",
+      "entrants": 72,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        1226,
+        2455
+      ]
+    },
+    {
+      "eventId": 13050,
+      "name": "Mortal Ambition  Regionals 中部場",
+      "date": "2024-12-28",
+      "category": "regionals",
+      "online": false,
+      "host": "CFP Changhua",
+      "entrants": 128,
+      "cutSize": 0,
+      "placement": 2,
+      "members": [
+        1226,
+        2455,
+        7086
+      ]
+    },
+    {
+      "eventId": 14905,
+      "name": "12/14 Cat FootPrint Taoyuan Regional",
+      "date": "2024-12-14",
+      "category": "regionals",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 199,
+      "cutSize": 0,
+      "placement": 7,
+      "members": [
+        1226,
+        2455,
+        8054
+      ]
+    },
+    {
+      "eventId": 14817,
+      "name": "貓腳印東門店AMB店家冠軍賽",
+      "date": "2024-12-08",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印-東門店 CFP Dongmen",
+      "entrants": 26,
+      "cutSize": 8,
+      "placement": 4,
+      "members": [
+        839,
+        1226
+      ]
+    },
+    {
+      "eventId": 14525,
+      "name": "貓腳印士林店GA店家冠軍賽",
+      "date": "2024-12-08",
+      "category": "store-championships",
+      "online": false,
+      "host": "Catfootprint Shilin",
+      "entrants": 30,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        2455,
+        12302
+      ]
+    },
+    {
+      "eventId": 13051,
+      "name": "12/7 新莊貓 Mortal Ambition Store Championship",
+      "date": "2024-12-07",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprint Xinzhuang",
+      "entrants": 34,
+      "cutSize": 8,
+      "placement": 5,
+      "members": [
+        2455
+      ]
+    },
+    {
+      "eventId": 15239,
+      "name": "淡水 貓腳印 AMB 店家冠軍賽",
+      "date": "2024-11-30",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Tamsui Gameshop",
+      "entrants": 30,
+      "cutSize": 0,
+      "placement": 3,
+      "members": [
+        2455
+      ]
+    },
+    {
+      "eventId": 14351,
+      "name": "KYD店家冠軍賽",
+      "date": "2024-11-24",
+      "category": "store-championships",
+      "online": false,
+      "host": "KYD遊樂園",
+      "entrants": 27,
+      "cutSize": 8,
+      "placement": 5,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 13055,
+      "name": "11/23 新莊貓 Mortal Ambition Regionals 北部場",
+      "date": "2024-11-23",
+      "category": "regionals",
+      "online": false,
+      "host": "Cat Footprint Xinzhuang",
+      "entrants": 80,
+      "cutSize": 0,
+      "placement": 5,
+      "members": [
+        1226,
+        2455
+      ]
+    },
+    {
+      "eventId": 14889,
+      "name": "Ascent Christchurch",
+      "date": "2024-11-22",
+      "category": "ascent",
+      "online": false,
+      "host": "Geek Culture",
+      "entrants": 158,
+      "cutSize": 8,
+      "placement": 13,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 13623,
+      "name": "2024/11/17 GtCG AMB Season Store Championship",
+      "date": "2024-11-17",
+      "category": "store-championships",
+      "online": false,
+      "host": "Gimeow The Card Team",
+      "entrants": 21,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 14390,
+      "name": "8號卡牌屋 店冠賽",
+      "date": "2024-11-16",
+      "category": "store-championships",
+      "online": false,
+      "host": "Card House No. 8",
+      "entrants": 32,
+      "cutSize": 0,
+      "placement": 2,
+      "members": [
+        1058
+      ]
+    },
+    {
+      "eventId": 13468,
+      "name": "松江貓 AMB店冠賽",
+      "date": "2024-11-16",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 50,
+      "cutSize": 8,
+      "placement": 6,
+      "members": [
+        839,
+        8054
+      ]
+    },
+    {
+      "eventId": 11018,
+      "name": "Ascent Singapore",
+      "date": "2024-09-28",
+      "category": "ascent",
+      "online": false,
+      "host": "Weebs of the Shore Events",
+      "entrants": 281,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        1058,
+        1226
+      ]
+    },
+    {
+      "eventId": 8110,
+      "name": "The Philippine Grand Archive MNL Regionals by Heralds' Peak - Wolves Den",
+      "date": "2024-09-21",
+      "category": "regionals",
+      "online": false,
+      "host": "HP Wolves Den",
+      "entrants": 126,
+      "cutSize": 16,
+      "placement": 10,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 7840,
+      "name": "台灣 中部地區 Regional",
+      "date": "2024-09-14",
+      "category": "regionals",
+      "online": false,
+      "host": "CFP Taichung",
+      "entrants": 76,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        1058,
+        1226
+      ]
+    },
+    {
+      "eventId": 8789,
+      "name": "Grand Library League S2 Finals",
+      "date": "2024-08-31",
+      "category": "regular",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 118,
+      "cutSize": 16,
+      "placement": 4,
+      "members": [
+        1058,
+        1226,
+        9669
+      ]
+    },
+    {
+      "eventId": 7297,
+      "name": "北部地區賽",
+      "date": "2024-08-24",
+      "category": "regionals",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 79,
+      "cutSize": 0,
+      "placement": 3,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 8804,
+      "name": "8/11 下午2點  GA 大圖書館盃_豬豬玩具",
+      "date": "2024-08-11",
+      "category": "regular",
+      "online": false,
+      "host": "PiggyLand",
+      "entrants": 21,
+      "cutSize": 4,
+      "placement": 3,
+      "members": [
+        7352
+      ]
+    },
+    {
+      "eventId": 8111,
+      "name": "漫果子大直店8/11 MRC店冠賽",
+      "date": "2024-08-11",
+      "category": "store-championships",
+      "online": false,
+      "host": "MGZDazhi",
+      "entrants": 24,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        839
+      ]
+    },
+    {
+      "eventId": 5732,
+      "name": "0728 新莊貓MRC店冠賽  MRC Store Championship",
+      "date": "2024-07-28",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprint Xinzhuang",
+      "entrants": 24,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 7298,
+      "name": "貓腳印高雄店 台灣南部地區 R 賽",
+      "date": "2024-07-27",
+      "category": "regionals",
+      "online": false,
+      "host": "Cat Footprints (Kaohsiung)",
+      "entrants": 80,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        1058,
+        1226
+      ]
+    },
+    {
+      "eventId": 5734,
+      "name": "貓腳印東門店MRC店家冠軍賽",
+      "date": "2024-07-21",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印-東門店 CFP Dongmen",
+      "entrants": 43,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        839,
+        1226,
+        4101
+      ]
+    },
+    {
+      "eventId": 5731,
+      "name": "0721 MRC店冠賽 MRC Store Championship",
+      "date": "2024-07-21",
+      "category": "store-championships",
+      "online": false,
+      "host": "CFP Changhua",
+      "entrants": 20,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        7086
+      ]
+    },
+    {
+      "eventId": 6561,
+      "name": "0720 貓腳印-桃園店 MRC 店冠賽 MRC Store Championship",
+      "date": "2024-07-20",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Amusement Park",
+      "entrants": 32,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 6607,
+      "name": "松江貓 店家冠軍賽",
+      "date": "2024-07-13",
+      "category": "store-championships",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 49,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 7062,
+      "name": "貓腳印-豐原店 店冠賽",
+      "date": "2024-07-07",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Fengyuan Store",
+      "entrants": 23,
+      "cutSize": 8,
+      "placement": 8,
+      "members": [
+        2455
+      ]
+    },
+    {
+      "eventId": 6375,
+      "name": "貓腳印士林店GA店家冠軍賽",
+      "date": "2024-07-07",
+      "category": "store-championships",
+      "online": false,
+      "host": "Catfootprint Shilin",
+      "entrants": 32,
+      "cutSize": 8,
+      "placement": 5,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 5114,
+      "name": "Ascent Taipei",
+      "date": "2024-06-08",
+      "category": "ascent",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 238,
+      "cutSize": 8,
+      "placement": 8,
+      "members": [
+        839,
+        1058,
+        1226
+      ]
+    },
+    {
+      "eventId": 2700,
+      "name": "貓腳印-桃園店 Regional",
+      "date": "2024-05-04",
+      "category": "regionals",
+      "online": false,
+      "host": "Cat Footprints Amusement Park",
+      "entrants": 73,
+      "cutSize": 0,
+      "placement": 6,
+      "members": [
+        1058,
+        1226
+      ]
+    },
+    {
+      "eventId": 1733,
+      "name": "2024/04/27 Taiwan Regionals by.GtCT",
+      "date": "2024-04-27",
+      "category": "regionals",
+      "online": false,
+      "host": "Gimeow The Card Team",
+      "entrants": 92,
+      "cutSize": 0,
+      "placement": 4,
+      "members": [
+        1226,
+        2455
+      ]
+    },
+    {
+      "eventId": 2855,
+      "name": "Grand Library Final",
+      "date": "2024-04-20",
+      "category": "regular",
+      "online": false,
+      "host": "Fayble International",
+      "entrants": 103,
+      "cutSize": 16,
+      "placement": 1,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 1701,
+      "name": "新莊貓GA店冠賽",
+      "date": "2024-04-14",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprint Xinzhuang",
+      "entrants": 28,
+      "cutSize": 8,
+      "placement": 1,
+      "members": [
+        839,
+        1058
+      ]
+    },
+    {
+      "eventId": 1832,
+      "name": "松江貓腳印 大圖書館盃",
+      "date": "2024-03-30",
+      "category": "regular",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "entrants": 22,
+      "cutSize": 8,
+      "placement": 7,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 1479,
+      "name": "Singapore Regionals at Agora Hobby",
+      "date": "2024-03-17",
+      "category": "regionals",
+      "online": false,
+      "host": "Agora Hobby",
+      "entrants": 77,
+      "cutSize": 0,
+      "placement": 3,
+      "members": [
+        1226
+      ]
+    },
+    {
+      "eventId": 1528,
+      "name": "SEA Nationals at Agora Hobby",
+      "date": "2024-03-16",
+      "category": "nationals",
+      "online": false,
+      "host": "Agora Hobby",
+      "entrants": 80,
+      "cutSize": 4,
+      "placement": 5,
+      "members": [
+        839
+      ]
+    }
+  ],
+  "upcoming": []
+}

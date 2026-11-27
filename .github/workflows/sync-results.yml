@@ -1,0 +1,46 @@
+name: Sync tournament results
+
+on:
+  schedule:
+    # Every day at 03:00 Taiwan time (19:00 UTC)
+    - cron: '0 19 * * *'
+  # "Run workflow" button on the Actions tab, for an immediate update
+  workflow_dispatch:
+    inputs:
+      backfill:
+        description: 'Re-import every member''s history from Fractal of Insight'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: sync-results
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Sync results from Omnidex
+        run: node scripts/sync-results.ts ${{ inputs.backfill && '--backfill' || '' }}
+
+      - name: Commit if anything changed
+        run: |
+          if git diff --quiet -- src/data/generated data; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/generated data
+          git commit -m "chore: sync tournament results"
+          git push

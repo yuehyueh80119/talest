@@ -1,14 +1,15 @@
 import type { HonorCard } from '../types'
 
-// Placeholder copy and numbers: replace with the team's real records.
+// 冠軍 and 勝率 are replaced with team totals from the results sync once it has data
+// (see HonorCard.tsx); the values here are the fallback.
 export const honorCard: HonorCard = {
   name: 'TALEST',
   title: '戰隊榮譽代表卡',
   rarity: 'UR',
   serial: 'TLS-001',
   stats: [
-    { label: '冠軍', value: '00' },
-    { label: '勝率', value: '00%' },
+    { label: '冠軍', value: '--' },
+    { label: '勝率', value: '--' },
     { label: '賽季', value: '2026' },
   ],
   flavor: '以烈焰進攻，以寒冰掌控。',
