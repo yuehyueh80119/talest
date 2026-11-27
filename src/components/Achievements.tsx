@@ -109,14 +109,23 @@ function AchievementCard({ item }: { item: Achievement }) {
           </div>
         </div>
         <div className="mt-3 flex flex-wrap gap-1.5 border-t border-white/5 pt-3">
-          {item.players.map((player) => (
-            <span
-              key={player}
-              className="rounded-sm bg-white/5 px-2 py-0.5 font-display text-[11px] text-text-main/80"
-            >
-              {player}
-            </span>
-          ))}
+          {item.players.map((player) => {
+            // Several members in one event: each chip shows that player's own placement
+            const own = item.placements?.[player]
+            return (
+              <span
+                key={player}
+                className="inline-flex items-center gap-1 rounded-sm bg-white/5 px-2 py-0.5 font-display text-[11px] text-text-main/80"
+              >
+                {player}
+                {own !== undefined && (
+                  <span className={`font-serif ${own === item.placement ? style.text : 'text-text-muted'}`}>
+                    · {own > 16 ? `第 ${own} 名` : placementLabel(own)}
+                  </span>
+                )}
+              </span>
+            )
+          })}
         </div>
       </div>
     </div>

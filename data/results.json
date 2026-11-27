@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T19:27:37.795Z",
+  "updatedAt": "2026-11-27T19:57:18.139Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -20,6 +20,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1412
         },
         {
@@ -36,6 +37,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1412
         },
         {
@@ -52,6 +54,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1412
         },
         {
@@ -68,6 +71,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1412
         },
         {
@@ -84,6 +88,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1412
         },
         {
@@ -100,6 +105,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1412
         },
         {
@@ -113,9 +119,10 @@
           "entrants": 41,
           "cutSize": 8,
           "placement": 33,
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 1,
           "elo": 1412
         },
         {
@@ -132,6 +139,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1412
         },
         {
@@ -148,6 +156,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1412
         },
         {
@@ -158,12 +167,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 66,
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -180,6 +190,7 @@
           "wins": 4,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -196,6 +207,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -212,6 +224,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -228,6 +241,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -244,6 +258,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -260,6 +275,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 3,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -276,6 +292,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -292,6 +309,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -308,6 +326,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -324,6 +343,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1352
         },
         {
@@ -340,6 +360,7 @@
           "wins": 2,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1376
         },
         {
@@ -356,6 +377,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1376
         },
         {
@@ -372,6 +394,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1376
         },
         {
@@ -388,6 +411,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1376
         },
         {
@@ -404,6 +428,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1376
         },
         {
@@ -420,6 +445,7 @@
           "wins": 1,
           "losses": 5,
           "ties": 1,
+          "byes": 0,
           "elo": 1376
         },
         {
@@ -436,6 +462,7 @@
           "wins": 4,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1376
         },
         {
@@ -452,6 +479,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -468,6 +496,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -484,6 +513,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -500,6 +530,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -516,6 +547,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -532,6 +564,7 @@
           "wins": 0,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -548,6 +581,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -564,6 +598,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -580,6 +615,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -596,6 +632,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -612,6 +649,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -628,6 +666,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1333
         },
         {
@@ -644,6 +683,7 @@
           "wins": 8,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -660,6 +700,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -676,6 +717,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 3,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -692,6 +734,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -708,6 +751,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 3,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -724,6 +768,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -740,6 +785,7 @@
           "wins": 0,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -756,6 +802,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -772,6 +819,7 @@
           "wins": 1,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -788,6 +836,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -804,6 +853,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -820,6 +870,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -836,6 +887,7 @@
           "wins": 3,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1340
         },
         {
@@ -852,6 +904,7 @@
           "wins": 0,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1299
         },
         {
@@ -868,6 +921,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1299
         },
         {
@@ -884,6 +938,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1299
         },
         {
@@ -900,6 +955,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1299
         },
         {
@@ -916,6 +972,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1299
         },
         {
@@ -932,6 +989,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1299
         },
         {
@@ -948,6 +1006,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1299
         },
         {
@@ -964,6 +1023,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1299
         },
         {
@@ -977,9 +1037,10 @@
           "entrants": 281,
           "cutSize": 8,
           "placement": 223,
-          "wins": 1,
+          "wins": 2,
           "losses": 3,
           "ties": 1,
+          "byes": 1,
           "elo": 1247
         },
         {
@@ -996,6 +1057,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1247
         },
         {
@@ -1012,6 +1074,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1247
         },
         {
@@ -1028,6 +1091,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1247
         },
         {
@@ -1044,6 +1108,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1247
         },
         {
@@ -1060,6 +1125,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1247
         },
         {
@@ -1076,6 +1142,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1247
         },
         {
@@ -1092,6 +1159,7 @@
           "wins": 0,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1247
         },
         {
@@ -1108,6 +1176,7 @@
           "wins": 7,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1247
         },
         {
@@ -1124,6 +1193,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1356
         },
         {
@@ -1140,6 +1210,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1356
         },
         {
@@ -1156,6 +1227,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1356
         },
         {
@@ -1172,6 +1244,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1356
         },
         {
@@ -1188,6 +1261,7 @@
           "wins": 7,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1356
         }
       ]
@@ -1211,6 +1285,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1375
         },
         {
@@ -1227,6 +1302,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1375
         },
         {
@@ -1237,12 +1313,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 64,
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1321
         },
         {
@@ -1259,6 +1336,7 @@
           "wins": 4,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1321
         },
         {
@@ -1275,6 +1353,7 @@
           "wins": 6,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1321
         },
         {
@@ -1288,9 +1367,10 @@
           "entrants": 30,
           "cutSize": 8,
           "placement": 27,
-          "wins": 0,
+          "wins": 1,
           "losses": 4,
           "ties": 0,
+          "byes": 1,
           "elo": 1213
         },
         {
@@ -1307,6 +1387,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1213
         },
         {
@@ -1323,6 +1404,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 2,
+          "byes": 0,
           "elo": 1213
         },
         {
@@ -1339,6 +1421,7 @@
           "wins": 4,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1213
         },
         {
@@ -1355,6 +1438,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1213
         },
         {
@@ -1371,6 +1455,7 @@
           "wins": 2,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1213
         },
         {
@@ -1387,6 +1472,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1358
         },
         {
@@ -1403,6 +1489,7 @@
           "wins": 2,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1358
         },
         {
@@ -1419,6 +1506,7 @@
           "wins": 0,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1358
         },
         {
@@ -1435,6 +1523,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1358
         },
         {
@@ -1451,6 +1540,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1358
         },
         {
@@ -1467,6 +1557,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1358
         },
         {
@@ -1483,6 +1574,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1358
         },
         {
@@ -1499,6 +1591,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1358
         },
         {
@@ -1515,6 +1608,7 @@
           "wins": 2,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1358
         },
         {
@@ -1531,6 +1625,7 @@
           "wins": 8,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1596
         },
         {
@@ -1547,6 +1642,7 @@
           "wins": 3,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1596
         },
         {
@@ -1563,6 +1659,7 @@
           "wins": 11,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1596
         },
         {
@@ -1579,6 +1676,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1596
         },
         {
@@ -1595,6 +1693,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1596
         },
         {
@@ -1611,6 +1710,7 @@
           "wins": 0,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1437
         },
         {
@@ -1627,6 +1727,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1437
         },
         {
@@ -1643,6 +1744,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1437
         },
         {
@@ -1659,6 +1761,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1437
         },
         {
@@ -1675,6 +1778,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1437
         },
         {
@@ -1691,6 +1795,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1437
         },
         {
@@ -1707,6 +1812,7 @@
           "wins": 9,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1598
         },
         {
@@ -1723,6 +1829,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1598
         },
         {
@@ -1739,6 +1846,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1598
         },
         {
@@ -1755,6 +1863,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1598
         },
         {
@@ -1771,6 +1880,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1598
         },
         {
@@ -1787,6 +1897,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1598
         },
         {
@@ -1803,6 +1914,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1598
         },
         {
@@ -1819,6 +1931,7 @@
           "wins": 8,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1598
         },
         {
@@ -1835,6 +1948,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1449
         },
         {
@@ -1851,6 +1965,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1449
         },
         {
@@ -1867,6 +1982,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1449
         },
         {
@@ -1883,6 +1999,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1449
         },
         {
@@ -1899,6 +2016,7 @@
           "wins": 1,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1449
         }
       ]
@@ -1922,6 +2040,7 @@
           "wins": 0,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1524
         },
         {
@@ -1938,6 +2057,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1524
         },
         {
@@ -1954,6 +2074,7 @@
           "wins": 6,
           "losses": 3,
           "ties": 2,
+          "byes": 0,
           "elo": 1524
         },
         {
@@ -1970,6 +2091,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1524
         },
         {
@@ -1986,6 +2108,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1524
         },
         {
@@ -2002,6 +2125,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1524
         },
         {
@@ -2018,6 +2142,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1524
         },
         {
@@ -2034,6 +2159,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1524
         },
         {
@@ -2050,6 +2176,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1524
         },
         {
@@ -2060,12 +2187,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 6,
           "wins": 9,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2082,6 +2210,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2098,6 +2227,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2114,6 +2244,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2130,6 +2261,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2146,6 +2278,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2162,6 +2295,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2178,6 +2312,7 @@
           "wins": 7,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2194,6 +2329,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2210,6 +2346,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2226,6 +2363,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2242,6 +2380,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2258,6 +2397,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1395
         },
         {
@@ -2274,6 +2414,7 @@
           "wins": 8,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -2290,6 +2431,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -2306,6 +2448,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -2322,6 +2465,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -2338,6 +2482,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -2354,6 +2499,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -2370,6 +2516,7 @@
           "wins": 10,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -2386,6 +2533,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -2402,6 +2550,7 @@
           "wins": 8,
           "losses": 4,
           "ties": 2,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2418,6 +2567,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2434,6 +2584,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2447,9 +2598,10 @@
           "entrants": 64,
           "cutSize": 0,
           "placement": 48,
-          "wins": 1,
+          "wins": 2,
           "losses": 4,
           "ties": 0,
+          "byes": 1,
           "elo": 1549
         },
         {
@@ -2466,6 +2618,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2482,6 +2635,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2498,6 +2652,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2514,6 +2669,7 @@
           "wins": 11,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2530,6 +2686,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2546,6 +2703,7 @@
           "wins": 8,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2562,6 +2720,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2578,6 +2737,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2594,6 +2754,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2610,6 +2771,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2626,6 +2788,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1549
         },
         {
@@ -2642,6 +2805,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1366
         },
         {
@@ -2658,6 +2822,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1366
         },
         {
@@ -2674,6 +2839,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1366
         },
         {
@@ -2690,6 +2856,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1366
         },
         {
@@ -2706,6 +2873,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1366
         },
         {
@@ -2722,6 +2890,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1366
         },
         {
@@ -2738,6 +2907,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1366
         },
         {
@@ -2754,6 +2924,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1366
         },
         {
@@ -2770,6 +2941,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1366
         },
         {
@@ -2786,6 +2958,7 @@
           "wins": 0,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2802,6 +2975,7 @@
           "wins": 7,
           "losses": 3,
           "ties": 2,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2818,6 +2992,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2834,6 +3009,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2850,6 +3026,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2866,6 +3043,7 @@
           "wins": 6,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2882,6 +3060,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2898,6 +3077,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2914,6 +3094,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2930,6 +3111,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2946,6 +3128,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2962,6 +3145,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2978,6 +3162,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1480
         },
         {
@@ -2994,6 +3179,7 @@
           "wins": 7,
           "losses": 5,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3010,6 +3196,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3026,6 +3213,7 @@
           "wins": 6,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3042,6 +3230,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3058,6 +3247,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3074,6 +3264,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3090,6 +3281,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3106,6 +3298,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3122,6 +3315,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3138,6 +3332,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3154,6 +3349,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3170,6 +3366,7 @@
           "wins": 9,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1482
         },
         {
@@ -3186,6 +3383,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1470
         },
         {
@@ -3202,6 +3400,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1470
         },
         {
@@ -3218,6 +3417,7 @@
           "wins": 6,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1470
         },
         {
@@ -3234,6 +3434,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1470
         },
         {
@@ -3250,6 +3451,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1470
         },
         {
@@ -3266,6 +3468,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1470
         }
       ]
@@ -3289,6 +3492,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1423
         },
         {
@@ -3305,6 +3509,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1423
         },
         {
@@ -3321,6 +3526,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1423
         },
         {
@@ -3337,6 +3543,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1423
         },
         {
@@ -3353,6 +3560,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1423
         },
         {
@@ -3369,6 +3577,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1423
         },
         {
@@ -3379,12 +3588,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 6,
           "wins": 9,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3401,6 +3611,7 @@
           "wins": 4,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3417,6 +3628,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3433,6 +3645,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3449,6 +3662,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3465,6 +3679,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3481,6 +3696,7 @@
           "wins": 10,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3497,6 +3713,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3513,6 +3730,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3529,6 +3747,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -3545,6 +3764,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1493
         },
         {
@@ -3561,6 +3781,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1493
         },
         {
@@ -3577,6 +3798,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1493
         },
         {
@@ -3593,6 +3815,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1493
         },
         {
@@ -3609,6 +3832,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1493
         },
         {
@@ -3625,6 +3849,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1493
         },
         {
@@ -3641,6 +3866,7 @@
           "wins": 8,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1493
         },
         {
@@ -3657,6 +3883,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1493
         },
         {
@@ -3673,6 +3900,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3686,9 +3914,10 @@
           "entrants": 314,
           "cutSize": 0,
           "placement": 33,
-          "wins": 4,
+          "wins": 5,
           "losses": 1,
           "ties": 2,
+          "byes": 1,
           "elo": 1570
         },
         {
@@ -3705,6 +3934,7 @@
           "wins": 7,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3721,6 +3951,7 @@
           "wins": 6,
           "losses": 5,
           "ties": 1,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3737,6 +3968,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3753,6 +3985,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3769,6 +4002,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3785,6 +4019,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3801,6 +4036,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3817,6 +4053,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3833,6 +4070,7 @@
           "wins": 10,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3849,6 +4087,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3865,6 +4104,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3881,6 +4121,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3897,6 +4138,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3913,6 +4155,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3929,6 +4172,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1570
         },
         {
@@ -3945,6 +4189,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -3961,6 +4206,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -3977,6 +4223,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -3993,6 +4240,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -4009,6 +4257,7 @@
           "wins": 8,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -4025,6 +4274,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -4038,9 +4288,10 @@
           "entrants": 265,
           "cutSize": 8,
           "placement": 32,
-          "wins": 7,
+          "wins": 8,
           "losses": 5,
           "ties": 0,
+          "byes": 1,
           "elo": 1472
         },
         {
@@ -4057,6 +4308,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -4073,6 +4325,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -4089,6 +4342,7 @@
           "wins": 7,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -4105,6 +4359,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -4121,6 +4376,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1472
         },
         {
@@ -4137,6 +4393,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4153,6 +4410,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4169,6 +4427,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4185,6 +4444,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4201,6 +4461,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4217,6 +4478,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 0,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4233,6 +4495,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4249,6 +4512,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4265,6 +4529,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4281,6 +4546,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1536
         },
         {
@@ -4297,6 +4563,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4313,6 +4580,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4329,6 +4597,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4345,6 +4614,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4361,6 +4631,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4377,6 +4648,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4393,6 +4665,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4409,6 +4682,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4425,6 +4699,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4441,6 +4716,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4457,6 +4733,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4473,6 +4750,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4489,6 +4767,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
         },
         {
@@ -4505,7 +4784,1273 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1301
+        }
+      ]
+    },
+    "3547": {
+      "omnidexId": 3547,
+      "username": "Mushroom",
+      "country": "TW",
+      "events": [
+        {
+          "eventId": 69770,
+          "name": "1124",
+          "date": "2026-11-24",
+          "category": "regular",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 9,
+          "cutSize": 0,
+          "placement": 9,
+          "wins": 0,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 66593,
+          "name": "1114PRD店冠賽",
+          "date": "2026-11-14",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Changhua",
+          "country": "TW",
+          "entrants": 29,
+          "cutSize": 8,
+          "placement": 17,
+          "wins": 2,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 67176,
+          "name": "Ascent Osaka",
+          "date": "2026-10-31",
+          "category": "ascent",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 618,
+          "cutSize": 8,
+          "placement": 24,
+          "wins": 10,
+          "losses": 4,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 66811,
+          "name": "2026/10/25 店冠賽",
+          "date": "2026-10-25",
+          "category": "store-championships",
+          "online": false,
+          "host": "RiRiCO",
+          "country": "TW",
+          "entrants": 12,
+          "cutSize": 0,
+          "placement": 5,
+          "wins": 2,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 63878,
+          "name": "PRD Taipei Regional",
+          "date": "2026-10-17",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 228,
+          "cutSize": 0,
+          "placement": 53,
+          "wins": 5,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 63889,
+          "name": "PRD Hideout Regionals",
+          "date": "2026-10-10",
+          "category": "regionals",
+          "online": false,
+          "host": "HIDEOUT",
+          "country": "SG",
+          "entrants": 174,
+          "cutSize": 0,
+          "placement": 26,
+          "wins": 5,
+          "losses": 2,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 64862,
+          "name": "10/4 咪狗卡舖 店冠賽",
+          "date": "2026-10-04",
+          "category": "store-championships",
+          "online": false,
+          "host": "咪狗卡舖 MiDogTCG",
+          "country": "TW",
+          "entrants": 14,
+          "cutSize": 0,
+          "placement": 5,
+          "wins": 2,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 63274,
+          "name": "PRD Taichung Regional",
+          "date": "2026-10-03",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 158,
+          "cutSize": 0,
+          "placement": 103,
+          "wins": 2,
+          "losses": 3,
+          "ties": 3,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 63897,
+          "name": "KYD store champion",
+          "date": "2026-09-26",
+          "category": "store-championships",
+          "online": false,
+          "host": "KYD遊樂園",
+          "country": "TW",
+          "entrants": 28,
+          "cutSize": 8,
+          "placement": 2,
+          "wins": 4,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 64530,
+          "name": "8號店冠",
+          "date": "2026-09-25",
+          "category": "store-championships",
+          "online": false,
+          "host": "Card House No. 8",
+          "country": "TW",
+          "entrants": 41,
+          "cutSize": 8,
+          "placement": 10,
+          "wins": 4,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1442
+        },
+        {
+          "eventId": 56265,
+          "name": "SEA National 2026",
+          "date": "2026-06-27",
+          "category": "nationals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 417,
+          "cutSize": 8,
+          "placement": 78,
+          "wins": 6,
+          "losses": 6,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 51573,
+          "name": "GA店冠賽",
+          "date": "2026-06-21",
+          "category": "store-championships",
+          "online": false,
+          "host": "MAGICSTAR",
+          "country": "TW",
+          "entrants": 27,
+          "cutSize": 8,
+          "placement": 25,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 53947,
+          "name": "東門艾客米RDO店冠",
+          "date": "2026-06-20",
+          "category": "store-championships",
+          "online": false,
+          "host": "AKMIGAMES",
+          "country": "TW",
+          "entrants": 25,
+          "cutSize": 8,
+          "placement": 5,
+          "wins": 4,
+          "losses": 0,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 56279,
+          "name": "彰貓RDO店冠",
+          "date": "2026-06-19",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Changhua",
+          "country": "TW",
+          "entrants": 22,
+          "cutSize": 8,
+          "placement": 5,
+          "wins": 3,
+          "losses": 0,
+          "ties": 2,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 54696,
+          "name": "RDO Tainan Regional",
+          "date": "2026-06-13",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 93,
+          "cutSize": 0,
+          "placement": 2,
+          "wins": 6,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 54294,
+          "name": "6/6 中貓店冠",
+          "date": "2026-06-06",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 25,
+          "cutSize": 8,
+          "placement": 2,
+          "wins": 3,
+          "losses": 0,
+          "ties": 2,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 53568,
+          "name": "Taichung Regional",
+          "date": "2026-05-30",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 158,
+          "cutSize": 0,
+          "placement": 58,
+          "wins": 4,
+          "losses": 4,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 51918,
+          "name": "Fayble Icebound Slam Cup",
+          "date": "2026-05-16",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 422,
+          "cutSize": 8,
+          "placement": 113,
+          "wins": 4,
+          "losses": 2,
+          "ties": 3,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 51943,
+          "name": "店家冠軍賽",
+          "date": "2026-05-09",
+          "category": "store-championships",
+          "online": false,
+          "host": "恩嘉數位娛樂NPlus",
+          "country": "TW",
+          "entrants": 15,
+          "cutSize": 4,
+          "placement": 3,
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 51174,
+          "name": "GA RDO商店錦標賽",
+          "date": "2026-05-03",
+          "category": "store-championships",
+          "online": false,
+          "host": "Catfootprint Miaoli",
+          "country": "TW",
+          "entrants": 10,
+          "cutSize": 4,
+          "placement": 3,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 51353,
+          "name": "Apex RDO Regionals - Celestial Showdown",
+          "date": "2026-05-02",
+          "category": "regionals",
+          "online": false,
+          "host": "Apex Players Guild",
+          "country": "SG",
+          "entrants": 199,
+          "cutSize": 0,
+          "placement": 48,
+          "wins": 5,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 51578,
+          "name": "塔普卡 RDO賽季店冠賽",
+          "date": "2026-04-26",
+          "category": "store-championships",
+          "online": false,
+          "host": "TOP CARD 塔普卡 桌遊/卡牌",
+          "country": "TW",
+          "entrants": 18,
+          "cutSize": 8,
+          "placement": 17,
+          "wins": 0,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1424
+        },
+        {
+          "eventId": 51753,
+          "name": "RDO店冠",
+          "date": "2026-04-25",
+          "category": "store-championships",
+          "online": false,
+          "host": "Cat Footprints Yilan",
+          "country": "TW",
+          "entrants": 9,
+          "cutSize": 0,
+          "placement": 1,
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "byes": 1,
+          "elo": 1424
+        },
+        {
+          "eventId": 48556,
+          "name": "Ascent Los Angeles",
+          "date": "2026-03-28",
+          "category": "ascent",
+          "online": false,
+          "host": "Weebs of the Shore Events",
+          "country": "US",
+          "entrants": 391,
+          "cutSize": 8,
+          "placement": 110,
+          "wins": 5,
+          "losses": 4,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 47885,
+          "name": "PTM 店家冠軍賽",
+          "date": "2026-03-21",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 26,
+          "cutSize": 8,
+          "placement": 3,
+          "wins": 3,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 47222,
+          "name": "Tainan Regional",
+          "date": "2026-03-14",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 101,
+          "cutSize": 0,
+          "placement": 37,
+          "wins": 4,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 46684,
+          "name": "20260307 貓腳印-桃園店 PTM 店冠賽",
+          "date": "2026-03-07",
+          "category": "store-championships",
+          "online": false,
+          "host": "Cat Footprints Amusement Park",
+          "country": "TW",
+          "entrants": 30,
+          "cutSize": 8,
+          "placement": 5,
+          "wins": 4,
+          "losses": 0,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 45142,
+          "name": "GA TCG PTM商店錦標賽",
+          "date": "2026-03-01",
+          "category": "store-championships",
+          "online": false,
+          "host": "Catfootprint Miaoli",
+          "country": "TW",
+          "entrants": 10,
+          "cutSize": 4,
+          "placement": 7,
+          "wins": 2,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 45826,
+          "name": "Taichung Regional",
+          "date": "2026-02-28",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 166,
+          "cutSize": 0,
+          "placement": 10,
+          "wins": 6,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 42075,
+          "name": "店冠",
+          "date": "2026-02-01",
+          "category": "store-championships",
+          "online": false,
+          "host": "MoreFun Chiayi",
+          "country": "TW",
+          "entrants": 12,
+          "cutSize": 4,
+          "placement": 3,
+          "wins": 3,
+          "losses": 0,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 43344,
+          "name": "ptm店冠",
+          "date": "2026-01-24",
+          "category": "store-championships",
+          "online": false,
+          "host": "Cat Footprints Yilan",
+          "country": "TW",
+          "entrants": 8,
+          "cutSize": 0,
+          "placement": 1,
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 42904,
+          "name": "0111 Phantom Monarchs Store Championships",
+          "date": "2026-01-11",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Changhua",
+          "country": "TW",
+          "entrants": 29,
+          "cutSize": 4,
+          "placement": 7,
+          "wins": 3,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 41978,
+          "name": "2025/12/28 RiRiCO 店冠賽",
+          "date": "2025-12-28",
+          "category": "store-championships",
+          "online": false,
+          "host": "RiRiCO",
+          "country": "TW",
+          "entrants": 17,
+          "cutSize": 0,
+          "placement": 5,
+          "wins": 3,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 42013,
+          "name": "12/26 Online Event Leagues",
+          "date": "2025-12-26",
+          "category": "regular",
+          "online": true,
+          "host": "Fayble Online Events",
+          "country": "",
+          "entrants": 24,
+          "cutSize": 0,
+          "placement": 4,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1459
+        },
+        {
+          "eventId": 39202,
+          "name": "Akihabara Regional",
+          "date": "2025-11-23",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 314,
+          "cutSize": 0,
+          "placement": 184,
+          "wins": 3,
+          "losses": 4,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1346
+        },
+        {
+          "eventId": 38740,
+          "name": "Ascent Akihabara",
+          "date": "2025-11-22",
+          "category": "ascent",
+          "online": false,
+          "host": "Fayble International",
+          "country": "JP",
+          "entrants": 681,
+          "cutSize": 8,
+          "placement": 307,
+          "wins": 4,
+          "losses": 4,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1346
+        },
+        {
+          "eventId": 35157,
+          "name": "台中 Regional",
+          "date": "2025-09-27",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 169,
+          "cutSize": 0,
+          "placement": 88,
+          "wins": 3,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1346
+        },
+        {
+          "eventId": 34734,
+          "name": "S5 店冠賽",
+          "date": "2025-09-21",
+          "category": "store-championships",
+          "online": false,
+          "host": "恩嘉數位娛樂NPlus",
+          "country": "TW",
+          "entrants": 30,
+          "cutSize": 4,
+          "placement": 18,
+          "wins": 2,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1346
+        },
+        {
+          "eventId": 33786,
+          "name": "Ascent Taipei",
+          "date": "2025-09-13",
+          "category": "ascent",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 578,
+          "cutSize": 8,
+          "placement": 197,
+          "wins": 5,
+          "losses": 4,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1346
+        },
+        {
+          "eventId": 31984,
+          "name": "9/6 中貓 DTR Store Champion",
+          "date": "2025-09-06",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 30,
+          "cutSize": 8,
+          "placement": 15,
+          "wins": 2,
+          "losses": 2,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1346
+        },
+        {
+          "eventId": 32597,
+          "name": "RiRiCO 店冠賽",
+          "date": "2025-08-24",
+          "category": "store-championships",
+          "online": false,
+          "host": "RiRiCO",
+          "country": "TW",
+          "entrants": 22,
+          "cutSize": 8,
+          "placement": 3,
+          "wins": 4,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1346
+        },
+        {
+          "eventId": 32669,
+          "name": "Taipei 101聯賽決賽",
+          "date": "2025-08-23",
+          "category": "regular",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 27,
+          "cutSize": 0,
+          "placement": 18,
+          "wins": 2,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1346
+        },
+        {
+          "eventId": 31876,
+          "name": "0817 DTR Store Championship",
+          "date": "2025-08-17",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Changhua",
+          "country": "TW",
+          "entrants": 27,
+          "cutSize": 8,
+          "placement": 9,
+          "wins": 3,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1346
+        },
+        {
+          "eventId": 23650,
+          "name": "Grand Library League S3 Finals",
+          "date": "2025-06-07",
+          "category": "regular",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 90,
+          "cutSize": 32,
+          "placement": 46,
+          "wins": 3,
+          "losses": 4,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 23718,
+          "name": "0531 貓腳印彰化店 HVN 賽季地區賽 Abyssal Heaven Regional",
+          "date": "2025-05-31",
+          "category": "regionals",
+          "online": false,
+          "host": "CFP Changhua",
+          "country": "TW",
+          "entrants": 133,
+          "cutSize": 0,
+          "placement": 54,
+          "wins": 3,
+          "losses": 3,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 22212,
+          "name": "20250517 貓腳印-桃園店 HVN 店冠賽",
+          "date": "2025-05-17",
+          "category": "store-championships",
+          "online": false,
+          "host": "Cat Footprints Amusement Park",
+          "country": "TW",
+          "entrants": 26,
+          "cutSize": 8,
+          "placement": 18,
+          "wins": 1,
+          "losses": 2,
+          "ties": 2,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 23830,
+          "name": "Ascent Kuala Lumpur",
+          "date": "2025-04-26",
+          "category": "ascent",
+          "online": false,
+          "host": "Weebs of the Shore Events",
+          "country": "MY",
+          "entrants": 437,
+          "cutSize": 8,
+          "placement": 3,
+          "wins": 10,
+          "losses": 2,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 23955,
+          "name": "2025/04/19 RiRiCO HVN 店冠賽",
+          "date": "2025-04-19",
+          "category": "store-championships",
+          "online": false,
+          "host": "RiRiCO",
+          "country": "TW",
+          "entrants": 23,
+          "cutSize": 8,
+          "placement": 3,
+          "wins": 3,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 22352,
+          "name": "0413 HVN Store Championship",
+          "date": "2025-04-13",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Changhua",
+          "country": "TW",
+          "entrants": 24,
+          "cutSize": 8,
+          "placement": 5,
+          "wins": 3,
+          "losses": 0,
+          "ties": 2,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 21990,
+          "name": "HVN Store Championship",
+          "date": "2025-04-12",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 28,
+          "cutSize": 8,
+          "placement": 2,
+          "wins": 4,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 22507,
+          "name": "National-SEA 2025",
+          "date": "2025-04-05",
+          "category": "nationals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 265,
+          "cutSize": 8,
+          "placement": 64,
+          "wins": 5,
+          "losses": 3,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 21372,
+          "name": "貓腳印士林店 HVN 賽季地區賽 Abyssal Heaven Regional",
+          "date": "2025-03-22",
+          "category": "regionals",
+          "online": false,
+          "host": "Catfootprint Shilin",
+          "country": "TW",
+          "entrants": 260,
+          "cutSize": 0,
+          "placement": 96,
+          "wins": 4,
+          "losses": 3,
+          "ties": 2,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 21318,
+          "name": "20250316 貓腳印-桃園店 HVN REGIONALS",
+          "date": "2025-03-16",
+          "category": "regionals",
+          "online": false,
+          "host": "Cat Footprints Amusement Park",
+          "country": "TW",
+          "entrants": 180,
+          "cutSize": 0,
+          "placement": 3,
+          "wins": 6,
+          "losses": 0,
+          "ties": 2,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 21320,
+          "name": "250315 紙牌屋 Regional",
+          "date": "2025-03-15",
+          "category": "regionals",
+          "online": false,
+          "host": "紙牌屋Card Cellar",
+          "country": "TW",
+          "entrants": 122,
+          "cutSize": 0,
+          "placement": 26,
+          "wins": 4,
+          "losses": 2,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1465
+        },
+        {
+          "eventId": 17970,
+          "name": "2/15 東門貓 Mortal Ambition Regional",
+          "date": "2025-02-15",
+          "category": "regionals",
+          "online": false,
+          "host": "貓腳印-東門店 CFP Dongmen",
+          "country": "TW",
+          "entrants": 163,
+          "cutSize": 0,
+          "placement": 5,
+          "wins": 6,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 13549,
+          "name": "20250111 店家冠軍賽",
+          "date": "2025-01-11",
+          "category": "store-championships",
+          "online": false,
+          "host": "Cat Footprints Amusement Park",
+          "country": "TW",
+          "entrants": 26,
+          "cutSize": 8,
+          "placement": 2,
+          "wins": 4,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 16819,
+          "name": "1/5 Fayble Online Regional",
+          "date": "2025-01-05",
+          "category": "regionals",
+          "online": true,
+          "host": "Fayble Online Events",
+          "country": "",
+          "entrants": 66,
+          "cutSize": 0,
+          "placement": 11,
+          "wins": 4,
+          "losses": 2,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 14470,
+          "name": "20241229 RL",
+          "date": "2024-12-29",
+          "category": "regionals",
+          "online": false,
+          "host": "紙牌屋Card Cellar",
+          "country": "TW",
+          "entrants": 72,
+          "cutSize": 0,
+          "placement": 9,
+          "wins": 5,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 13050,
+          "name": "Mortal Ambition  Regionals 中部場",
+          "date": "2024-12-28",
+          "category": "regionals",
+          "online": false,
+          "host": "CFP Changhua",
+          "country": "TW",
+          "entrants": 128,
+          "cutSize": 0,
+          "placement": 54,
+          "wins": 3,
+          "losses": 3,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 14905,
+          "name": "12/14 Cat FootPrint Taoyuan Regional",
+          "date": "2024-12-14",
+          "category": "regionals",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 199,
+          "cutSize": 0,
+          "placement": 99,
+          "wins": 3,
+          "losses": 5,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 14076,
+          "name": "店冠賽",
+          "date": "2024-12-07",
+          "category": "store-championships",
+          "online": false,
+          "host": "MoreFun Chiayi",
+          "country": "TW",
+          "entrants": 22,
+          "cutSize": 4,
+          "placement": 8,
+          "wins": 3,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 14351,
+          "name": "KYD店家冠軍賽",
+          "date": "2024-11-24",
+          "category": "store-championships",
+          "online": false,
+          "host": "KYD遊樂園",
+          "country": "TW",
+          "entrants": 27,
+          "cutSize": 8,
+          "placement": 25,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 14528,
+          "name": "貓腳印雙和店AMB店家冠軍賽",
+          "date": "2024-11-23",
+          "category": "store-championships",
+          "online": false,
+          "host": "ShuangHoCatfoot",
+          "country": "TW",
+          "entrants": 34,
+          "cutSize": 8,
+          "placement": 3,
+          "wins": 4,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 13623,
+          "name": "2024/11/17 GtCG AMB Season Store Championship",
+          "date": "2024-11-17",
+          "category": "store-championships",
+          "online": false,
+          "host": "Gimeow The Card Team",
+          "country": "TW",
+          "entrants": 21,
+          "cutSize": 8,
+          "placement": 1,
+          "wins": 3,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1469
+        },
+        {
+          "eventId": 11018,
+          "name": "Ascent Singapore",
+          "date": "2024-09-28",
+          "category": "ascent",
+          "online": false,
+          "host": "Weebs of the Shore Events",
+          "country": "SG",
+          "entrants": 281,
+          "cutSize": 8,
+          "placement": 200,
+          "wins": 3,
+          "losses": 6,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1310
+        },
+        {
+          "eventId": 7840,
+          "name": "台灣 中部地區 Regional",
+          "date": "2024-09-14",
+          "category": "regionals",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 76,
+          "cutSize": 0,
+          "placement": 12,
+          "wins": 5,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1310
+        },
+        {
+          "eventId": 8789,
+          "name": "Grand Library League S2 Finals",
+          "date": "2024-08-31",
+          "category": "regular",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 118,
+          "cutSize": 16,
+          "placement": 2,
+          "wins": 5,
+          "losses": 0,
+          "ties": 2,
+          "byes": 0,
+          "elo": 1310
+        },
+        {
+          "eventId": 7298,
+          "name": "貓腳印高雄店 台灣南部地區 R 賽",
+          "date": "2024-07-27",
+          "category": "regionals",
+          "online": false,
+          "host": "Cat Footprints (Kaohsiung)",
+          "country": "TW",
+          "entrants": 80,
+          "cutSize": 0,
+          "placement": 10,
+          "wins": 5,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1310
+        },
+        {
+          "eventId": 6175,
+          "name": "7/13 MRC店冠賽 MRC Store Championship",
+          "date": "2024-07-13",
+          "category": "store-championships",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 20,
+          "cutSize": 8,
+          "placement": 3,
+          "wins": 2,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1310
+        },
+        {
+          "eventId": 7062,
+          "name": "貓腳印-豐原店 店冠賽",
+          "date": "2024-07-07",
+          "category": "store-championships",
+          "online": false,
+          "host": "Cat Footprints Fengyuan Store",
+          "country": "TW",
+          "entrants": 23,
+          "cutSize": 8,
+          "placement": 6,
+          "wins": 3,
+          "losses": 1,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1310
+        },
+        {
+          "eventId": 5859,
+          "name": "Ascent Taipei Grand Arena",
+          "date": "2024-06-09",
+          "category": "regular",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 91,
+          "cutSize": 0,
+          "placement": 5,
+          "wins": 6,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1310
+        },
+        {
+          "eventId": 5114,
+          "name": "Ascent Taipei",
+          "date": "2024-06-08",
+          "category": "ascent",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 238,
+          "cutSize": 8,
+          "placement": 81,
+          "wins": 4,
+          "losses": 3,
+          "ties": 1,
+          "byes": 0,
+          "elo": 1310
+        },
+        {
+          "eventId": 1733,
+          "name": "2024/04/27 Taiwan Regionals by.GtCT",
+          "date": "2024-04-27",
+          "category": "regionals",
+          "online": false,
+          "host": "Gimeow The Card Team",
+          "country": "TW",
+          "entrants": 92,
+          "cutSize": 0,
+          "placement": 58,
+          "wins": 3,
+          "losses": 4,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1191
+        },
+        {
+          "eventId": 2855,
+          "name": "Grand Library Final",
+          "date": "2024-04-20",
+          "category": "regular",
+          "online": false,
+          "host": "Fayble International",
+          "country": "TW",
+          "entrants": 103,
+          "cutSize": 16,
+          "placement": 79,
+          "wins": 2,
+          "losses": 5,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1191
         }
       ]
     },
@@ -4528,6 +6073,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1327
         },
         {
@@ -4544,6 +6090,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1327
         },
         {
@@ -4560,6 +6107,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1327
         },
         {
@@ -4576,6 +6124,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1327
         },
         {
@@ -4592,6 +6141,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1327
         },
         {
@@ -4608,6 +6158,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1327
         },
         {
@@ -4624,6 +6175,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1327
         },
         {
@@ -4634,12 +6186,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 64,
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1415
         },
         {
@@ -4656,6 +6209,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1415
         },
         {
@@ -4672,6 +6226,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1415
         },
         {
@@ -4688,6 +6243,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1415
         },
         {
@@ -4704,6 +6260,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1415
         },
         {
@@ -4720,6 +6277,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1355
         },
         {
@@ -4736,6 +6294,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1355
         },
         {
@@ -4752,6 +6311,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1355
         },
         {
@@ -4768,6 +6328,7 @@
           "wins": 8,
           "losses": 5,
           "ties": 1,
+          "byes": 0,
           "elo": 1416
         },
         {
@@ -4784,6 +6345,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1416
         },
         {
@@ -4800,6 +6362,7 @@
           "wins": 4,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1416
         },
         {
@@ -4816,6 +6379,7 @@
           "wins": 7,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1416
         },
         {
@@ -4832,6 +6396,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1416
         },
         {
@@ -4848,6 +6413,7 @@
           "wins": 3,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -4864,6 +6430,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -4880,6 +6447,7 @@
           "wins": 3,
           "losses": 5,
           "ties": 1,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -4896,6 +6464,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -4912,6 +6481,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1237
         },
         {
@@ -4928,6 +6498,7 @@
           "wins": 2,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1237
         },
         {
@@ -4944,6 +6515,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1237
         },
         {
@@ -4960,6 +6532,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1237
         },
         {
@@ -4976,6 +6549,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1237
         },
         {
@@ -4992,6 +6566,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1237
         },
         {
@@ -5008,6 +6583,7 @@
           "wins": 4,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5024,6 +6600,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5040,6 +6617,7 @@
           "wins": 2,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5056,6 +6634,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5072,6 +6651,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5088,6 +6668,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5104,6 +6685,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5120,6 +6702,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5133,9 +6716,10 @@
           "entrants": 39,
           "cutSize": 0,
           "placement": 15,
-          "wins": 2,
+          "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 1,
           "elo": 1239
         },
         {
@@ -5152,6 +6736,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5168,6 +6753,7 @@
           "wins": 4,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1239
         },
         {
@@ -5184,6 +6770,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1190
         },
         {
@@ -5200,6 +6787,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1190
         },
         {
@@ -5216,6 +6804,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1190
         },
         {
@@ -5232,6 +6821,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1190
         }
       ]
@@ -5255,6 +6845,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1469
         },
         {
@@ -5271,6 +6862,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1469
         },
         {
@@ -5281,12 +6873,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 3,
           "wins": 10,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5303,6 +6896,7 @@
           "wins": 2,
           "losses": 6,
           "ties": 0,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5319,6 +6913,7 @@
           "wins": 8,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5332,9 +6927,10 @@
           "entrants": 93,
           "cutSize": 0,
           "placement": 26,
-          "wins": 3,
+          "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 1,
           "elo": 1486
         },
         {
@@ -5351,6 +6947,7 @@
           "wins": 8,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5367,6 +6964,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5383,6 +6981,7 @@
           "wins": 10,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5399,6 +6998,7 @@
           "wins": 9,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5415,6 +7015,7 @@
           "wins": 6,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5431,6 +7032,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 0,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5447,6 +7049,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1486
         },
         {
@@ -5463,6 +7066,7 @@
           "wins": 9,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5479,6 +7083,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5495,6 +7100,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5511,6 +7117,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5527,6 +7134,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5543,6 +7151,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5559,6 +7168,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5575,6 +7185,7 @@
           "wins": 7,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5591,6 +7202,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5607,6 +7219,7 @@
           "wins": 9,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5623,6 +7236,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5639,6 +7253,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1590
         },
         {
@@ -5655,6 +7270,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5671,6 +7287,7 @@
           "wins": 7,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5687,6 +7304,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5703,6 +7321,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5719,6 +7338,7 @@
           "wins": 4,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5735,6 +7355,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5751,6 +7372,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5767,6 +7389,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 0,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5783,6 +7406,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5799,6 +7423,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5815,6 +7440,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5831,6 +7457,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1530
         },
         {
@@ -5847,6 +7474,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -5863,6 +7491,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -5879,6 +7508,7 @@
           "wins": 1,
           "losses": 4,
           "ties": 3,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -5895,6 +7525,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -5911,6 +7542,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -5927,6 +7559,7 @@
           "wins": 7,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -5943,6 +7576,7 @@
           "wins": 7,
           "losses": 2,
           "ties": 3,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -5959,6 +7593,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -5975,6 +7610,7 @@
           "wins": 6,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -5991,6 +7627,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -6007,6 +7644,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -6023,6 +7661,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -6039,6 +7678,7 @@
           "wins": 8,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -6055,6 +7695,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -6071,6 +7712,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1500
         },
         {
@@ -6087,6 +7729,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6103,6 +7746,7 @@
           "wins": 1,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6119,6 +7763,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 3,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6135,6 +7780,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6151,6 +7797,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6167,6 +7814,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6183,6 +7831,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6199,6 +7848,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6215,6 +7865,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6231,6 +7882,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6247,6 +7899,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6263,6 +7916,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 3,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6279,6 +7933,7 @@
           "wins": 7,
           "losses": 2,
           "ties": 3,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6295,6 +7950,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1484
         },
         {
@@ -6311,6 +7967,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1381
         },
         {
@@ -6327,6 +7984,7 @@
           "wins": 6,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1381
         },
         {
@@ -6343,6 +8001,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1381
         },
         {
@@ -6359,6 +8018,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 3,
+          "byes": 0,
           "elo": 1381
         },
         {
@@ -6375,6 +8035,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1381
         },
         {
@@ -6391,6 +8052,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1381
         },
         {
@@ -6407,6 +8069,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1381
         },
         {
@@ -6423,6 +8086,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1381
         },
         {
@@ -6439,6 +8103,7 @@
           "wins": 1,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1381
         }
       ]
@@ -6462,6 +8127,7 @@
           "wins": 7,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1451
         },
         {
@@ -6472,12 +8138,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 71,
           "wins": 4,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1369
         },
         {
@@ -6494,6 +8161,7 @@
           "wins": 0,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1369
         },
         {
@@ -6510,6 +8178,7 @@
           "wins": 1,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1369
         },
         {
@@ -6526,6 +8195,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1503
         },
         {
@@ -6542,6 +8212,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1503
         },
         {
@@ -6558,6 +8229,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1503
         },
         {
@@ -6574,6 +8246,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1503
         },
         {
@@ -6590,6 +8263,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1503
         },
         {
@@ -6606,6 +8280,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6622,6 +8297,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6638,6 +8314,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 3,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6651,9 +8328,10 @@
           "entrants": 41,
           "cutSize": 8,
           "placement": 8,
-          "wins": 3,
+          "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 1,
           "elo": 1413
         },
         {
@@ -6670,6 +8348,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6686,6 +8365,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6702,6 +8382,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6718,6 +8399,7 @@
           "wins": 7,
           "losses": 4,
           "ties": 3,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6734,6 +8416,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6750,6 +8433,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6766,6 +8450,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6782,6 +8467,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6798,6 +8484,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1413
         },
         {
@@ -6814,6 +8501,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1346
         },
         {
@@ -6830,6 +8518,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1346
         },
         {
@@ -6846,6 +8535,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1346
         },
         {
@@ -6862,6 +8552,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1346
         },
         {
@@ -6878,6 +8569,7 @@
           "wins": 1,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1346
         },
         {
@@ -6894,6 +8586,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 2,
+          "byes": 0,
           "elo": 1346
         },
         {
@@ -6910,6 +8603,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1424
         },
         {
@@ -6926,6 +8620,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1424
         },
         {
@@ -6939,9 +8634,10 @@
           "entrants": 25,
           "cutSize": 8,
           "placement": 21,
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 1,
           "elo": 1424
         },
         {
@@ -6958,6 +8654,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1424
         },
         {
@@ -6974,6 +8671,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1424
         },
         {
@@ -6990,6 +8688,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1424
         },
         {
@@ -7006,6 +8705,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1250
         }
       ]
@@ -7029,6 +8729,7 @@
           "wins": 0,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1422
         },
         {
@@ -7045,6 +8746,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1422
         },
         {
@@ -7055,12 +8757,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 178,
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -7077,6 +8780,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -7093,6 +8797,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -7109,6 +8814,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -7125,6 +8831,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -7141,6 +8848,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -7157,6 +8865,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -7173,6 +8882,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -7189,6 +8899,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1336
         },
         {
@@ -7205,6 +8916,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1336
         },
         {
@@ -7221,6 +8933,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1336
         },
         {
@@ -7237,6 +8950,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1336
         },
         {
@@ -7253,6 +8967,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1336
         },
         {
@@ -7269,6 +8984,7 @@
           "wins": 0,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1336
         },
         {
@@ -7285,6 +9001,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1336
         },
         {
@@ -7301,6 +9018,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7317,6 +9035,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 3,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7333,6 +9052,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7349,6 +9069,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7365,6 +9086,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7381,6 +9103,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7397,6 +9120,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7413,6 +9137,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7429,6 +9154,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7445,6 +9171,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7461,6 +9188,7 @@
           "wins": 10,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7477,6 +9205,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7493,6 +9222,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7509,6 +9239,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7525,6 +9256,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7541,6 +9273,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7557,6 +9290,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -7573,6 +9307,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7589,6 +9324,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7605,6 +9341,7 @@
           "wins": 3,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7621,6 +9358,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 3,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7637,6 +9375,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7653,6 +9392,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7669,6 +9409,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7685,6 +9426,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7701,6 +9443,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7717,6 +9460,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7733,6 +9477,7 @@
           "wins": 4,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7749,6 +9494,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7765,6 +9511,7 @@
           "wins": 10,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7781,6 +9528,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7794,9 +9542,10 @@
           "entrants": 29,
           "cutSize": 8,
           "placement": 15,
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 1,
           "elo": 1489
         },
         {
@@ -7813,6 +9562,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7829,6 +9579,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 2,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7845,6 +9596,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7861,6 +9613,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1489
         },
         {
@@ -7877,6 +9630,7 @@
           "wins": 7,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1476
         },
         {
@@ -7893,6 +9647,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1476
         },
         {
@@ -7909,6 +9664,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1476
         },
         {
@@ -7925,6 +9681,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1476
         },
         {
@@ -7941,6 +9698,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1476
         },
         {
@@ -7957,6 +9715,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1255
         },
         {
@@ -7973,6 +9732,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1255
         },
         {
@@ -7989,6 +9749,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1255
         }
       ]
@@ -8012,6 +9773,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8025,9 +9787,10 @@
           "entrants": 17,
           "cutSize": 8,
           "placement": 14,
-          "wins": 0,
+          "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 1,
           "elo": 1471
         },
         {
@@ -8044,6 +9807,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8060,6 +9824,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8076,6 +9841,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 0,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8092,6 +9858,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8108,6 +9875,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8124,6 +9892,7 @@
           "wins": 0,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8140,6 +9909,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8156,6 +9926,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8172,6 +9943,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1471
         },
         {
@@ -8182,12 +9954,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 71,
           "wins": 4,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8204,6 +9977,7 @@
           "wins": 8,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8220,6 +9994,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8236,6 +10011,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8252,6 +10028,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8268,6 +10045,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8281,9 +10059,10 @@
           "entrants": 23,
           "cutSize": 0,
           "placement": 11,
-          "wins": 2,
+          "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 1,
           "elo": 1448
         },
         {
@@ -8300,6 +10079,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1491
         },
         {
@@ -8316,6 +10096,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1491
         },
         {
@@ -8332,6 +10113,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1491
         },
         {
@@ -8348,6 +10130,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1491
         },
         {
@@ -8364,6 +10147,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8380,6 +10164,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8396,6 +10181,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8412,6 +10198,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8428,6 +10215,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8444,6 +10232,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8460,6 +10249,7 @@
           "wins": 10,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8476,6 +10266,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8492,6 +10283,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8508,6 +10300,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8524,6 +10317,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8540,6 +10334,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1448
         },
         {
@@ -8556,6 +10351,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1254
         },
         {
@@ -8572,6 +10368,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1254
         },
         {
@@ -8588,6 +10385,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1254
         },
         {
@@ -8604,6 +10402,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1254
         },
         {
@@ -8620,6 +10419,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1254
         },
         {
@@ -8636,6 +10436,7 @@
           "wins": 6,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1254
         },
         {
@@ -8652,6 +10453,7 @@
           "wins": 3,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1254
         },
         {
@@ -8668,6 +10470,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1254
         },
         {
@@ -8684,6 +10487,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -8700,6 +10504,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 3,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -8716,6 +10521,7 @@
           "wins": 4,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -8732,6 +10538,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -8748,6 +10555,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -8764,6 +10572,7 @@
           "wins": 1,
           "losses": 1,
           "ties": 3,
+          "byes": 0,
           "elo": 1272
         },
         {
@@ -8777,9 +10586,10 @@
           "entrants": 76,
           "cutSize": 0,
           "placement": 58,
-          "wins": 1,
+          "wins": 2,
           "losses": 5,
           "ties": 0,
+          "byes": 1,
           "elo": 1138
         },
         {
@@ -8796,6 +10606,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1138
         },
         {
@@ -8812,6 +10623,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1138
         }
       ]
@@ -8835,6 +10647,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1514
         },
         {
@@ -8851,6 +10664,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1514
         },
         {
@@ -8861,12 +10675,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 178,
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1436
         },
         {
@@ -8883,6 +10698,7 @@
           "wins": 7,
           "losses": 6,
           "ties": 0,
+          "byes": 0,
           "elo": 1436
         },
         {
@@ -8899,6 +10715,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1442
         },
         {
@@ -8915,6 +10732,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1442
         },
         {
@@ -8931,6 +10749,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1442
         },
         {
@@ -8947,6 +10766,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1442
         },
         {
@@ -8963,6 +10783,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1442
         },
         {
@@ -8979,6 +10800,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1442
         },
         {
@@ -8995,6 +10817,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9011,6 +10834,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9027,6 +10851,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9043,6 +10868,7 @@
           "wins": 9,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9059,6 +10885,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9075,6 +10902,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 3,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9091,6 +10919,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 0,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9107,6 +10936,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9123,6 +10953,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9139,6 +10970,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1504
         },
         {
@@ -9155,6 +10987,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9171,6 +11004,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9187,6 +11021,7 @@
           "wins": 0,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9203,6 +11038,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9219,6 +11055,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9235,6 +11072,7 @@
           "wins": 9,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9251,6 +11089,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9267,6 +11106,7 @@
           "wins": 7,
           "losses": 4,
           "ties": 2,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9280,9 +11120,10 @@
           "entrants": 29,
           "cutSize": 8,
           "placement": 20,
-          "wins": 1,
+          "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 1,
           "elo": 1345
         },
         {
@@ -9299,6 +11140,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9315,6 +11157,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9331,6 +11174,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9347,6 +11191,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1345
         },
         {
@@ -9363,6 +11208,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1315
         },
         {
@@ -9379,6 +11225,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1315
         },
         {
@@ -9395,6 +11242,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1315
         },
         {
@@ -9411,6 +11259,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1315
         },
         {
@@ -9427,6 +11276,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1224
         },
         {
@@ -9443,6 +11293,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1224
         }
       ]
@@ -9466,6 +11317,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9482,6 +11334,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9498,6 +11351,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9514,6 +11368,7 @@
           "wins": 1,
           "losses": 1,
           "ties": 3,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9530,6 +11385,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9546,6 +11402,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9562,6 +11419,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9578,6 +11436,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9594,6 +11453,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9610,6 +11470,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9626,6 +11487,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1474
         },
         {
@@ -9636,12 +11498,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 13,
           "wins": 8,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9658,6 +11521,7 @@
           "wins": 3,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9674,6 +11538,7 @@
           "wins": 6,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9690,6 +11555,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9706,6 +11572,7 @@
           "wins": 8,
           "losses": 3,
           "ties": 2,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9719,9 +11586,10 @@
           "entrants": 27,
           "cutSize": 8,
           "placement": 13,
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 1,
           "elo": 1593
         },
         {
@@ -9738,6 +11606,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9754,6 +11623,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9770,6 +11640,7 @@
           "wins": 9,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9786,6 +11657,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9802,6 +11674,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9818,6 +11691,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1593
         },
         {
@@ -9834,6 +11708,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1450
         },
         {
@@ -9850,6 +11725,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1450
         },
         {
@@ -9866,6 +11742,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1450
         },
         {
@@ -9882,6 +11759,7 @@
           "wins": 1,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1450
         },
         {
@@ -9898,6 +11776,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1450
         },
         {
@@ -9914,6 +11793,7 @@
           "wins": 2,
           "losses": 4,
           "ties": 1,
+          "byes": 0,
           "elo": 1450
         },
         {
@@ -9930,6 +11810,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1450
         },
         {
@@ -9946,6 +11827,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1450
         },
         {
@@ -9962,6 +11844,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1450
         },
         {
@@ -9978,6 +11861,7 @@
           "wins": 5,
           "losses": 0,
           "ties": 3,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -9994,6 +11878,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10010,6 +11895,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10026,6 +11912,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10042,6 +11929,7 @@
           "wins": 2,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10058,6 +11946,7 @@
           "wins": 10,
           "losses": 1,
           "ties": 3,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10074,6 +11963,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10090,6 +11980,7 @@
           "wins": 7,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10106,6 +11997,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10122,6 +12014,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10138,6 +12031,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10154,6 +12048,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1527
         },
         {
@@ -10170,6 +12065,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10186,6 +12082,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10202,6 +12099,7 @@
           "wins": 0,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10218,6 +12116,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10234,6 +12133,7 @@
           "wins": 9,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10250,6 +12150,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10266,6 +12167,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10282,6 +12184,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10298,6 +12201,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10314,6 +12218,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10330,6 +12235,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10346,6 +12252,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10362,6 +12269,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10378,6 +12286,7 @@
           "wins": 3,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1445
         },
         {
@@ -10394,6 +12303,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1226
         },
         {
@@ -10410,6 +12320,7 @@
           "wins": 4,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1226
         },
         {
@@ -10426,6 +12337,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1226
         },
         {
@@ -10442,6 +12354,7 @@
           "wins": 0,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1226
         },
         {
@@ -10458,6 +12371,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1226
         },
         {
@@ -10474,6 +12388,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 0,
+          "byes": 0,
           "elo": 1226
         }
       ]
@@ -10497,6 +12412,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1452
         },
         {
@@ -10513,6 +12429,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1452
         },
         {
@@ -10529,6 +12446,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1452
         },
         {
@@ -10545,6 +12463,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1452
         },
         {
@@ -10561,6 +12480,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1452
         },
         {
@@ -10577,6 +12497,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 2,
+          "byes": 0,
           "elo": 1452
         },
         {
@@ -10593,6 +12514,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1452
         },
         {
@@ -10603,12 +12525,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 64,
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10625,6 +12548,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10641,6 +12565,7 @@
           "wins": 8,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10657,6 +12582,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10673,6 +12599,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10689,6 +12616,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10705,6 +12633,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10721,6 +12650,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10737,6 +12667,7 @@
           "wins": 8,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10753,6 +12684,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10769,6 +12701,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1542
         },
         {
@@ -10785,6 +12718,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10801,6 +12735,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10817,6 +12752,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10833,6 +12769,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10849,6 +12786,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10865,6 +12803,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10881,6 +12820,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10894,9 +12834,10 @@
           "entrants": 15,
           "cutSize": 4,
           "placement": 2,
-          "wins": 2,
+          "wins": 3,
           "losses": 0,
           "ties": 1,
+          "byes": 1,
           "elo": 1519
         },
         {
@@ -10913,6 +12854,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10929,6 +12871,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10945,6 +12888,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10961,6 +12905,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10977,6 +12922,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -10993,6 +12939,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -11009,6 +12956,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1519
         },
         {
@@ -11025,6 +12973,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11041,6 +12990,7 @@
           "wins": 1,
           "losses": 3,
           "ties": 2,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11057,6 +13007,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11073,6 +13024,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11089,6 +13041,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11105,6 +13058,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11121,6 +13075,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11137,6 +13092,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11153,6 +13109,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11169,6 +13126,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11185,6 +13143,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11201,6 +13160,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11217,6 +13177,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11233,6 +13194,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11249,6 +13211,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11265,6 +13228,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11281,6 +13245,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11297,6 +13262,7 @@
           "wins": 0,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11313,6 +13279,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1393
         },
         {
@@ -11329,6 +13296,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11345,6 +13313,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11361,6 +13330,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11377,6 +13347,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11393,6 +13364,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11409,6 +13381,7 @@
           "wins": 8,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11425,6 +13398,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11441,6 +13415,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11457,6 +13432,7 @@
           "wins": 7,
           "losses": 5,
           "ties": 1,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11473,6 +13449,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11489,6 +13466,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11505,6 +13483,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11521,6 +13500,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1526
         },
         {
@@ -11537,6 +13517,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1258
         }
       ]
@@ -11560,6 +13541,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1440
         },
         {
@@ -11576,6 +13558,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1440
         },
         {
@@ -11592,6 +13575,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1440
         },
         {
@@ -11608,6 +13592,7 @@
           "wins": 9,
           "losses": 5,
           "ties": 0,
+          "byes": 0,
           "elo": 1440
         },
         {
@@ -11624,6 +13609,7 @@
           "wins": 4,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1440
         },
         {
@@ -11640,6 +13626,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1440
         },
         {
@@ -11650,12 +13637,13 @@
           "online": false,
           "host": "AK Games Centre",
           "country": "MY",
-          "entrants": 237,
+          "entrants": 215,
           "cutSize": 4,
           "placement": 178,
           "wins": 1,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1435
         },
         {
@@ -11672,6 +13660,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1435
         },
         {
@@ -11688,6 +13677,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1435
         },
         {
@@ -11704,6 +13694,7 @@
           "wins": 6,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1435
         },
         {
@@ -11720,6 +13711,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1435
         },
         {
@@ -11736,6 +13728,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1435
         },
         {
@@ -11752,6 +13745,7 @@
           "wins": 2,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1435
         },
         {
@@ -11768,6 +13762,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1435
         },
         {
@@ -11784,6 +13779,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1435
         },
         {
@@ -11800,6 +13796,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11816,6 +13813,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11832,6 +13830,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11845,9 +13844,10 @@
           "entrants": 11,
           "cutSize": 4,
           "placement": 5,
-          "wins": 1,
+          "wins": 2,
           "losses": 2,
           "ties": 0,
+          "byes": 1,
           "elo": 1438
         },
         {
@@ -11864,6 +13864,7 @@
           "wins": 3,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11880,6 +13881,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 1,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11896,6 +13898,7 @@
           "wins": 6,
           "losses": 0,
           "ties": 3,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11912,6 +13915,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11928,6 +13932,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11944,6 +13949,7 @@
           "wins": 2,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11960,6 +13966,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 0,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11976,6 +13983,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -11992,6 +14000,7 @@
           "wins": 4,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1438
         },
         {
@@ -12008,6 +14017,7 @@
           "wins": 5,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12024,6 +14034,7 @@
           "wins": 10,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12040,6 +14051,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12056,6 +14068,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12072,6 +14085,7 @@
           "wins": 4,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12088,6 +14102,7 @@
           "wins": 6,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12104,6 +14119,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12120,6 +14136,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12136,6 +14153,7 @@
           "wins": 10,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12152,6 +14170,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12168,6 +14187,7 @@
           "wins": 6,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12184,6 +14204,7 @@
           "wins": 3,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12200,6 +14221,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12216,6 +14238,7 @@
           "wins": 1,
           "losses": 2,
           "ties": 0,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12232,6 +14255,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12248,6 +14272,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12264,6 +14289,7 @@
           "wins": 5,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1562
         },
         {
@@ -12280,6 +14306,7 @@
           "wins": 3,
           "losses": 0,
           "ties": 2,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12296,6 +14323,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12312,6 +14340,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 2,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12328,6 +14357,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 1,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12344,6 +14374,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12360,6 +14391,7 @@
           "wins": 5,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12376,6 +14408,7 @@
           "wins": 4,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12392,6 +14425,7 @@
           "wins": 9,
           "losses": 4,
           "ties": 0,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12408,6 +14442,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12424,6 +14459,7 @@
           "wins": 3,
           "losses": 1,
           "ties": 1,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12440,6 +14476,7 @@
           "wins": 6,
           "losses": 2,
           "ties": 1,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12456,6 +14493,7 @@
           "wins": 5,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1433
         },
         {
@@ -12472,6 +14510,7 @@
           "wins": 4,
           "losses": 3,
           "ties": 0,
+          "byes": 0,
           "elo": 1433
         }
       ]

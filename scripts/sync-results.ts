@@ -2,8 +2,9 @@
  * Syncs TALEST members' Grand Archive tournament results from the official Omnidex API.
  *
  *   node scripts/sync-results.ts             daily run: scan new event IDs + recheck pending events
- *   node scripts/sync-results.ts --backfill  one-off: also import every past event listed on each
- *                                            member's Fractal of Insight page
+ *   node scripts/sync-results.ts --backfill  also (re)import every past event listed on each member's
+ *                                            Fractal of Insight page, and refresh every stored event
+ *   node scripts/sync-results.ts --site-only rebuild the site summary from data/results.json
  *
  * Omnidex has no "events for a player" endpoint, only "event by ID". So:
  *  - backfill reads each member's event IDs from fractalofin.site/player/<id>.html (one page each),
@@ -66,6 +67,8 @@ interface ApiStanding {
   statsWins: number
   statsLosses: number
   statsTies: number
+  statsByes?: number
+  statsGamesPlayed?: number
 }
 
 interface ApiTeam {
@@ -181,9 +184,11 @@ function buildSiteResults(results: SyncedResults): SiteResults {
     for (const result of player.events) {
       if (!isNotable(result)) continue
       const existing = notable.get(result.eventId)
+      const entry = { omnidexId: player.omnidexId, placement: result.placement as number }
       if (existing) {
-        if (!existing.members.includes(player.omnidexId)) existing.members.push(player.omnidexId)
-        existing.placement = Math.min(existing.placement, result.placement as number)
+        if (!existing.members.some((m) => m.omnidexId === player.omnidexId)) existing.members.push(entry)
+        existing.members.sort((a, b) => a.placement - b.placement)
+        existing.placement = existing.members[0].placement
         continue
       }
       notable.set(result.eventId, {
@@ -196,7 +201,7 @@ function buildSiteResults(results: SyncedResults): SiteResults {
         entrants: result.entrants,
         cutSize: result.cutSize,
         placement: result.placement as number,
-        members: [player.omnidexId],
+        members: [entry],
       })
     }
   }
@@ -261,14 +266,19 @@ async function recordFinishedEvent(event: ApiEvent, membersHere: number[], resul
       online: event.setting === 'online',
       host: event.host?.name?.trim() ?? '',
       country: event.host?.addressCountryCode ?? '',
-      entrants: isTeamEvent ? standings.length : (event.players?.length ?? standings.length),
+      // Team events list teams that never played a game; count only teams that did (as Fractal does)
+      entrants: isTeamEvent
+        ? standings.filter((s) => (s.statsGamesPlayed ?? 0) > 0).length
+        : (event.players?.length ?? standings.length),
       cutSize: event.singleEliminationCutSize ?? 0,
       // Individual events always fill finalPlacement; team events often leave it null,
       // so fall back to the Swiss standings position.
       placement: standing ? (standing.finalPlacement ?? index + 1) : null,
-      wins: standing?.statsWins ?? 0,
+      // Omnidex reports byes apart from wins; a bye counts as a match win (as on Fractal)
+      wins: (standing?.statsWins ?? 0) + (standing?.statsByes ?? 0),
       losses: standing?.statsLosses ?? 0,
       ties: standing?.statsTies ?? 0,
+      byes: standing?.statsByes ?? 0,
       elo: score?.scores?.elo?.value ?? null,
     }
     player.events = player.events.filter((e) => e.eventId !== event.id).concat(result)
@@ -348,11 +358,19 @@ async function main() {
     return outcome
   }
 
+  // Members added since the last run: besides their Fractal history, rescan recent event IDs,
+  // because events found by earlier forward scans only recorded the members known back then.
+  const newMembers = members.filter((member) => !results.players[String(member.omnidexId)])
+  if (newMembers.length > 0) console.log(`New members: ${newMembers.map((m) => m.handle).join(', ')}`)
+
   // 1. History from Fractal (only with --backfill, or for members never synced before)
   for (const member of members) {
     const known = results.players[String(member.omnidexId)]
     if (!backfill && known) continue
-    const ids = await eventIdsFromFractal(member.omnidexId as number)
+    const fromFractal = await eventIdsFromFractal(member.omnidexId as number)
+    // --backfill also refreshes events already stored (some small ones only the forward scan found)
+    const stored = (known?.events ?? []).map((e) => e.eventId)
+    const ids = [...new Set([...fromFractal, ...stored])].sort((a, b) => a - b)
     const fresh = ids.filter((id) => !outcomes.has(id)).length
     console.log(`Backfill ${member.handle}#${member.omnidexId}: ${ids.length} events from Fractal (${fresh} not fetched yet this run)`)
     for (const id of ids) await handle(id)
@@ -374,7 +392,10 @@ async function main() {
   }
 
   // 3. Walk forward through new event IDs
-  let next = state.lastScannedId === null ? Math.max(1, highestSeen - FIRST_SCAN_OVERLAP) : state.lastScannedId + 1
+  let next =
+    state.lastScannedId === null || newMembers.length > 0
+      ? Math.max(1, highestSeen - FIRST_SCAN_OVERLAP)
+      : state.lastScannedId + 1
   let misses = 0
   let scanned = 0
   console.log(`Scanning forward from event ${next}`)

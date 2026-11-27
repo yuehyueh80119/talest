@@ -89,6 +89,8 @@ export interface Achievement {
   online?: boolean
   /** Made the single-elimination top cut */
   madeCut?: boolean
+  /** Each player's own placement, when several members placed in one event */
+  placements?: Record<string, number>
 }
 
 export type TeamEventType = 'tournament' | 'scrim' | 'community'
@@ -122,9 +124,12 @@ export interface SyncedEventResult {
   /** Top-cut size; 0 when the event had no cut */
   cutSize: number
   placement: number | null
+  /** Match wins, byes included (a bye counts as a win) */
   wins: number
   losses: number
   ties: number
+  /** Byes received (already counted in wins) */
+  byes: number
   /** Season-scoped Elo after the event, if reported */
   elo: number | null
 }
@@ -179,8 +184,8 @@ export interface SiteNotableResult {
   cutSize: number
   /** Best placement among the members in this event */
   placement: number
-  /** Omnidex IDs of the members with a notable finish here */
-  members: number[]
+  /** Members with a notable finish here, best first */
+  members: { omnidexId: number; placement: number }[]
 }
 
 export interface SiteResults {

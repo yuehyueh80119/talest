@@ -56,9 +56,13 @@ export function allAchievements(): Achievement[] {
     location: result.online ? '線上' : result.host,
     placement: result.placement,
     entrants: result.entrants,
-    players: result.members.map(handleFor),
+    players: result.members.map((m) => handleFor(m.omnidexId)),
     online: result.online,
     madeCut: result.cutSize > 0 && result.cutSize < result.entrants && result.placement <= result.cutSize,
+    placements:
+      result.members.length > 1
+        ? Object.fromEntries(result.members.map((m) => [handleFor(m.omnidexId), m.placement]))
+        : undefined,
   }))
   const manual = manualAchievements.filter(
     (m) => !fromSync.some((s) => s.date === m.date && s.event === m.event),

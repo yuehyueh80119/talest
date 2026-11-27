@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-11-27T19:27:37.795Z",
+  "updatedAt": "2026-11-27T19:57:18.139Z",
   "players": {
     "839": {
       "omnidexId": 839,
       "username": "Tora",
       "events": 74,
-      "wins": 228,
+      "wins": 230,
       "losses": 169,
       "ties": 49,
       "elo": 1412
@@ -14,7 +14,7 @@
       "omnidexId": 1058,
       "username": "Bob",
       "events": 44,
-      "wins": 166,
+      "wins": 167,
       "losses": 108,
       "ties": 27,
       "elo": 1375
@@ -23,7 +23,7 @@
       "omnidexId": 1226,
       "username": "Egg",
       "events": 85,
-      "wins": 359,
+      "wins": 360,
       "losses": 155,
       "ties": 54,
       "elo": 1524
@@ -32,16 +32,25 @@
       "omnidexId": 2455,
       "username": "Yhj0127",
       "events": 77,
-      "wins": 335,
+      "wins": 337,
       "losses": 140,
       "ties": 52,
       "elo": 1423
+    },
+    "3547": {
+      "omnidexId": 3547,
+      "username": "Mushroom",
+      "events": 74,
+      "wins": 266,
+      "losses": 153,
+      "ties": 44,
+      "elo": 1442
     },
     "4101": {
       "omnidexId": 4101,
       "username": "Tetsu",
       "events": 45,
-      "wins": 136,
+      "wins": 137,
       "losses": 129,
       "ties": 17,
       "elo": 1327
@@ -50,7 +59,7 @@
       "omnidexId": 7086,
       "username": "Dennisyao",
       "events": 75,
-      "wins": 325,
+      "wins": 326,
       "losses": 144,
       "ties": 71,
       "elo": 1469
@@ -59,7 +68,7 @@
       "omnidexId": 7352,
       "username": "MOB",
       "events": 35,
-      "wins": 127,
+      "wins": 129,
       "losses": 73,
       "ties": 27,
       "elo": 1451
@@ -68,7 +77,7 @@
       "omnidexId": 8054,
       "username": "Enki",
       "events": 61,
-      "wins": 231,
+      "wins": 232,
       "losses": 126,
       "ties": 43,
       "elo": 1422
@@ -77,7 +86,7 @@
       "omnidexId": 9134,
       "username": "Yueh",
       "events": 51,
-      "wins": 172,
+      "wins": 175,
       "losses": 118,
       "ties": 33,
       "elo": 1471
@@ -86,7 +95,7 @@
       "omnidexId": 9669,
       "username": "AMAO",
       "events": 39,
-      "wins": 157,
+      "wins": 158,
       "losses": 91,
       "ties": 23,
       "elo": 1514
@@ -95,7 +104,7 @@
       "omnidexId": 12302,
       "username": "Apaul",
       "events": 64,
-      "wins": 244,
+      "wins": 245,
       "losses": 133,
       "ties": 47,
       "elo": 1474
@@ -104,7 +113,7 @@
       "omnidexId": 13534,
       "username": "JimmyHuang",
       "events": 66,
-      "wins": 257,
+      "wins": 258,
       "losses": 118,
       "ties": 49,
       "elo": 1452
@@ -113,7 +122,7 @@
       "omnidexId": 15191,
       "username": "Kafit5566",
       "events": 58,
-      "wins": 239,
+      "wins": 240,
       "losses": 113,
       "ties": 36,
       "elo": 1440
@@ -131,7 +140,10 @@
       "cutSize": 0,
       "placement": 4,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 4
+        }
       ]
     },
     {
@@ -145,8 +157,14 @@
       "cutSize": 4,
       "placement": 1,
       "members": [
-        9134,
-        13534
+        {
+          "omnidexId": 9134,
+          "placement": 1
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 4
+        }
       ]
     },
     {
@@ -160,7 +178,10 @@
       "cutSize": 4,
       "placement": 1,
       "members": [
-        839
+        {
+          "omnidexId": 839,
+          "placement": 1
+        }
       ]
     },
     {
@@ -174,7 +195,10 @@
       "cutSize": 8,
       "placement": 7,
       "members": [
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 7
+        }
       ]
     },
     {
@@ -188,7 +212,10 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        9134
+        {
+          "omnidexId": 9134,
+          "placement": 1
+        }
       ]
     },
     {
@@ -202,7 +229,10 @@
       "cutSize": 0,
       "placement": 4,
       "members": [
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 4
+        }
       ]
     },
     {
@@ -216,7 +246,10 @@
       "cutSize": 8,
       "placement": 8,
       "members": [
-        12302
+        {
+          "omnidexId": 12302,
+          "placement": 8
+        }
       ]
     },
     {
@@ -228,9 +261,16 @@
       "host": "Fayble International",
       "entrants": 618,
       "cutSize": 8,
-      "placement": 45,
+      "placement": 24,
       "members": [
-        15191
+        {
+          "omnidexId": 3547,
+          "placement": 24
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 45
+        }
       ]
     },
     {
@@ -244,8 +284,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        9669,
-        13534
+        {
+          "omnidexId": 9669,
+          "placement": 1
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 3
+        }
       ]
     },
     {
@@ -259,8 +305,14 @@
       "cutSize": 4,
       "placement": 1,
       "members": [
-        1226,
-        9134
+        {
+          "omnidexId": 9134,
+          "placement": 1
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 3
+        }
       ]
     },
     {
@@ -274,8 +326,14 @@
       "cutSize": 0,
       "placement": 13,
       "members": [
-        1226,
-        9134
+        {
+          "omnidexId": 9134,
+          "placement": 13
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 18
+        }
       ]
     },
     {
@@ -289,7 +347,10 @@
       "cutSize": 8,
       "placement": 7,
       "members": [
-        839
+        {
+          "omnidexId": 839,
+          "placement": 7
+        }
       ]
     },
     {
@@ -303,8 +364,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        1226,
-        15191
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 4
+        }
       ]
     },
     {
@@ -318,7 +385,10 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        1058
+        {
+          "omnidexId": 1058,
+          "placement": 1
+        }
       ]
     },
     {
@@ -332,7 +402,10 @@
       "cutSize": 0,
       "placement": 8,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 8
+        }
       ]
     },
     {
@@ -346,7 +419,10 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        2455
+        {
+          "omnidexId": 2455,
+          "placement": 2
+        }
       ]
     },
     {
@@ -358,9 +434,16 @@
       "host": "KYD遊樂園",
       "entrants": 28,
       "cutSize": 8,
-      "placement": 4,
+      "placement": 2,
       "members": [
-        1226
+        {
+          "omnidexId": 3547,
+          "placement": 2
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 4
+        }
       ]
     },
     {
@@ -374,9 +457,18 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        839,
-        12302,
-        13534
+        {
+          "omnidexId": 12302,
+          "placement": 3
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 5
+        },
+        {
+          "omnidexId": 839,
+          "placement": 6
+        }
       ]
     },
     {
@@ -386,14 +478,26 @@
       "category": "ascent",
       "online": false,
       "host": "AK Games Centre",
-      "entrants": 237,
+      "entrants": 215,
       "cutSize": 4,
       "placement": 3,
       "members": [
-        1226,
-        2455,
-        7086,
-        12302
+        {
+          "omnidexId": 7086,
+          "placement": 3
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 6
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 6
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 13
+        }
       ]
     },
     {
@@ -407,7 +511,10 @@
       "cutSize": 0,
       "placement": 5,
       "members": [
-        12302
+        {
+          "omnidexId": 12302,
+          "placement": 5
+        }
       ]
     },
     {
@@ -421,7 +528,10 @@
       "cutSize": 8,
       "placement": 8,
       "members": [
-        12302
+        {
+          "omnidexId": 12302,
+          "placement": 8
+        }
       ]
     },
     {
@@ -435,7 +545,10 @@
       "cutSize": 4,
       "placement": 3,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 3
+        }
       ]
     },
     {
@@ -449,7 +562,10 @@
       "cutSize": 0,
       "placement": 11,
       "members": [
-        8054
+        {
+          "omnidexId": 8054,
+          "placement": 11
+        }
       ]
     },
     {
@@ -463,7 +579,10 @@
       "cutSize": 8,
       "placement": 35,
       "members": [
-        12302
+        {
+          "omnidexId": 12302,
+          "placement": 35
+        }
       ]
     },
     {
@@ -477,7 +596,10 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        2455
+        {
+          "omnidexId": 2455,
+          "placement": 3
+        }
       ]
     },
     {
@@ -489,9 +611,33 @@
       "host": "AKMIGAMES",
       "entrants": 25,
       "cutSize": 8,
-      "placement": 6,
+      "placement": 5,
       "members": [
-        2455
+        {
+          "omnidexId": 3547,
+          "placement": 5
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 6
+        }
+      ]
+    },
+    {
+      "eventId": 56279,
+      "name": "彰貓RDO店冠",
+      "date": "2026-06-19",
+      "category": "store-championships",
+      "online": false,
+      "host": "CFP Changhua",
+      "entrants": 22,
+      "cutSize": 8,
+      "placement": 5,
+      "members": [
+        {
+          "omnidexId": 3547,
+          "placement": 5
+        }
       ]
     },
     {
@@ -503,10 +649,20 @@
       "host": "Fayble International",
       "entrants": 93,
       "cutSize": 0,
-      "placement": 7,
+      "placement": 2,
       "members": [
-        2455,
-        13534
+        {
+          "omnidexId": 3547,
+          "placement": 2
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 7
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 8
+        }
       ]
     },
     {
@@ -520,8 +676,31 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        839,
-        1226
+        {
+          "omnidexId": 839,
+          "placement": 2
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 7
+        }
+      ]
+    },
+    {
+      "eventId": 54294,
+      "name": "6/6 中貓店冠",
+      "date": "2026-06-06",
+      "category": "store-championships",
+      "online": false,
+      "host": "CFP Taichung",
+      "entrants": 25,
+      "cutSize": 8,
+      "placement": 2,
+      "members": [
+        {
+          "omnidexId": 3547,
+          "placement": 2
+        }
       ]
     },
     {
@@ -535,7 +714,10 @@
       "cutSize": 8,
       "placement": 7,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 7
+        }
       ]
     },
     {
@@ -549,7 +731,10 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        }
       ]
     },
     {
@@ -563,7 +748,10 @@
       "cutSize": 8,
       "placement": 7,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 7
+        }
       ]
     },
     {
@@ -577,8 +765,14 @@
       "cutSize": 8,
       "placement": 5,
       "members": [
-        839,
-        13534
+        {
+          "omnidexId": 839,
+          "placement": 5
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 8
+        }
       ]
     },
     {
@@ -592,10 +786,22 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        2455,
-        7086,
-        12302,
-        13534
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 7
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 12
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 40
+        }
       ]
     },
     {
@@ -609,7 +815,10 @@
       "cutSize": 8,
       "placement": 11,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 11
+        }
       ]
     },
     {
@@ -623,7 +832,27 @@
       "cutSize": 8,
       "placement": 7,
       "members": [
-        12302
+        {
+          "omnidexId": 12302,
+          "placement": 7
+        }
+      ]
+    },
+    {
+      "eventId": 51943,
+      "name": "店家冠軍賽",
+      "date": "2026-05-09",
+      "category": "store-championships",
+      "online": false,
+      "host": "恩嘉數位娛樂NPlus",
+      "entrants": 15,
+      "cutSize": 4,
+      "placement": 3,
+      "members": [
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        }
       ]
     },
     {
@@ -637,7 +866,10 @@
       "cutSize": 0,
       "placement": 2,
       "members": [
-        8054
+        {
+          "omnidexId": 8054,
+          "placement": 2
+        }
       ]
     },
     {
@@ -651,7 +883,10 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        839
+        {
+          "omnidexId": 839,
+          "placement": 2
+        }
       ]
     },
     {
@@ -665,8 +900,14 @@
       "cutSize": 4,
       "placement": 1,
       "members": [
-        4101,
-        12302
+        {
+          "omnidexId": 4101,
+          "placement": 1
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 2
+        }
       ]
     },
     {
@@ -680,7 +921,14 @@
       "cutSize": 4,
       "placement": 1,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 1
+        },
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        }
       ]
     },
     {
@@ -694,8 +942,14 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        7086,
-        15191
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 5
+        }
       ]
     },
     {
@@ -709,9 +963,18 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        1226,
-        2455,
-        8054
+        {
+          "omnidexId": 1226,
+          "placement": 2
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 5
+        },
+        {
+          "omnidexId": 8054,
+          "placement": 6
+        }
       ]
     },
     {
@@ -725,7 +988,27 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 3
+        }
+      ]
+    },
+    {
+      "eventId": 51753,
+      "name": "RDO店冠",
+      "date": "2026-04-25",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Yilan",
+      "entrants": 9,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        {
+          "omnidexId": 3547,
+          "placement": 1
+        }
       ]
     },
     {
@@ -739,9 +1022,18 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        2455,
-        12302,
-        13534
+        {
+          "omnidexId": 12302,
+          "placement": 3
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 5
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 6
+        }
       ]
     },
     {
@@ -755,7 +1047,10 @@
       "cutSize": 8,
       "placement": 15,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 15
+        }
       ]
     },
     {
@@ -767,9 +1062,16 @@
       "host": "CFP Taichung",
       "entrants": 26,
       "cutSize": 8,
-      "placement": 5,
+      "placement": 3,
       "members": [
-        7086
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        },
+        {
+          "omnidexId": 7086,
+          "placement": 5
+        }
       ]
     },
     {
@@ -783,8 +1085,14 @@
       "cutSize": 8,
       "placement": 4,
       "members": [
-        839,
-        13534
+        {
+          "omnidexId": 839,
+          "placement": 4
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 5
+        }
       ]
     },
     {
@@ -796,9 +1104,16 @@
       "host": "Cat Footprints Amusement Park",
       "entrants": 30,
       "cutSize": 8,
-      "placement": 7,
+      "placement": 5,
       "members": [
-        1226
+        {
+          "omnidexId": 3547,
+          "placement": 5
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 7
+        }
       ]
     },
     {
@@ -812,7 +1127,10 @@
       "cutSize": 0,
       "placement": 17,
       "members": [
-        12302
+        {
+          "omnidexId": 12302,
+          "placement": 17
+        }
       ]
     },
     {
@@ -826,7 +1144,10 @@
       "cutSize": 8,
       "placement": 6,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 6
+        }
       ]
     },
     {
@@ -840,7 +1161,10 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        }
       ]
     },
     {
@@ -852,10 +1176,20 @@
       "host": "Fayble International",
       "entrants": 166,
       "cutSize": 0,
-      "placement": 13,
+      "placement": 10,
       "members": [
-        2455,
-        4101
+        {
+          "omnidexId": 3547,
+          "placement": 10
+        },
+        {
+          "omnidexId": 4101,
+          "placement": 13
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 15
+        }
       ]
     },
     {
@@ -869,8 +1203,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        7086,
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 1
+        },
+        {
+          "omnidexId": 7086,
+          "placement": 4
+        }
       ]
     },
     {
@@ -884,7 +1224,10 @@
       "cutSize": 8,
       "placement": 4,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 4
+        }
       ]
     },
     {
@@ -898,7 +1241,10 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 2
+        }
       ]
     },
     {
@@ -912,7 +1258,14 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        },
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        }
       ]
     },
     {
@@ -926,7 +1279,10 @@
       "cutSize": 0,
       "placement": 3,
       "members": [
-        9134
+        {
+          "omnidexId": 9134,
+          "placement": 3
+        }
       ]
     },
     {
@@ -940,7 +1296,27 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 2
+        }
+      ]
+    },
+    {
+      "eventId": 43344,
+      "name": "ptm店冠",
+      "date": "2026-01-24",
+      "category": "store-championships",
+      "online": false,
+      "host": "Cat Footprints Yilan",
+      "entrants": 8,
+      "cutSize": 0,
+      "placement": 1,
+      "members": [
+        {
+          "omnidexId": 3547,
+          "placement": 1
+        }
       ]
     },
     {
@@ -954,7 +1330,10 @@
       "cutSize": 8,
       "placement": 7,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 7
+        }
       ]
     },
     {
@@ -968,8 +1347,14 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        9134,
-        13534
+        {
+          "omnidexId": 9134,
+          "placement": 3
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 7
+        }
       ]
     },
     {
@@ -983,7 +1368,10 @@
       "cutSize": 4,
       "placement": 3,
       "members": [
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 3
+        }
       ]
     },
     {
@@ -997,12 +1385,30 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        2455,
-        7086,
-        9134,
-        9669,
-        13534,
-        15191
+        {
+          "omnidexId": 7086,
+          "placement": 1
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 5
+        },
+        {
+          "omnidexId": 9134,
+          "placement": 13
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 15
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 19
+        },
+        {
+          "omnidexId": 9669,
+          "placement": 26
+        }
       ]
     },
     {
@@ -1016,7 +1422,10 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        }
       ]
     },
     {
@@ -1030,8 +1439,14 @@
       "cutSize": 8,
       "placement": 5,
       "members": [
-        839,
-        7352
+        {
+          "omnidexId": 7352,
+          "placement": 5
+        },
+        {
+          "omnidexId": 839,
+          "placement": 7
+        }
       ]
     },
     {
@@ -1045,8 +1460,14 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        1226,
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 3
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 8
+        }
       ]
     },
     {
@@ -1060,7 +1481,10 @@
       "cutSize": 0,
       "placement": 21,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 21
+        }
       ]
     },
     {
@@ -1074,7 +1498,10 @@
       "cutSize": 0,
       "placement": 4,
       "members": [
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 4
+        }
       ]
     },
     {
@@ -1088,7 +1515,10 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 1
+        }
       ]
     },
     {
@@ -1102,9 +1532,18 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        7352,
-        12302,
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 3
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 4
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 8
+        }
       ]
     },
     {
@@ -1118,8 +1557,14 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        1226,
-        7086
+        {
+          "omnidexId": 1226,
+          "placement": 3
+        },
+        {
+          "omnidexId": 7086,
+          "placement": 12
+        }
       ]
     },
     {
@@ -1133,7 +1578,10 @@
       "cutSize": 0,
       "placement": 3,
       "members": [
-        7352
+        {
+          "omnidexId": 7352,
+          "placement": 3
+        }
       ]
     },
     {
@@ -1147,7 +1595,10 @@
       "cutSize": 0,
       "placement": 2,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        }
       ]
     },
     {
@@ -1161,9 +1612,35 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        7352,
-        12302,
-        15191
+        {
+          "omnidexId": 12302,
+          "placement": 2
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 5
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 8
+        }
+      ]
+    },
+    {
+      "eventId": 42013,
+      "name": "12/26 Online Event Leagues",
+      "date": "2025-12-26",
+      "category": "regular",
+      "online": true,
+      "host": "Fayble Online Events",
+      "entrants": 24,
+      "cutSize": 0,
+      "placement": 4,
+      "members": [
+        {
+          "omnidexId": 3547,
+          "placement": 4
+        }
       ]
     },
     {
@@ -1177,7 +1654,10 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 1
+        }
       ]
     },
     {
@@ -1191,8 +1671,14 @@
       "cutSize": 0,
       "placement": 10,
       "members": [
-        7086,
-        9669
+        {
+          "omnidexId": 9669,
+          "placement": 10
+        },
+        {
+          "omnidexId": 7086,
+          "placement": 11
+        }
       ]
     },
     {
@@ -1206,10 +1692,22 @@
       "cutSize": 0,
       "placement": 2,
       "members": [
-        1058,
-        7086,
-        8054,
-        12302
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        },
+        {
+          "omnidexId": 8054,
+          "placement": 19
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 26
+        },
+        {
+          "omnidexId": 1058,
+          "placement": 32
+        }
       ]
     },
     {
@@ -1223,8 +1721,14 @@
       "cutSize": 8,
       "placement": 23,
       "members": [
-        1226,
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 23
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 63
+        }
       ]
     },
     {
@@ -1238,7 +1742,10 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        2455
+        {
+          "omnidexId": 2455,
+          "placement": 1
+        }
       ]
     },
     {
@@ -1252,9 +1759,18 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        1226,
-        2455,
-        7352
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 2
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 8
+        }
       ]
     },
     {
@@ -1268,8 +1784,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        1226,
-        2455
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 3
+        }
       ]
     },
     {
@@ -1283,7 +1805,10 @@
       "cutSize": 0,
       "placement": 5,
       "members": [
-        12302
+        {
+          "omnidexId": 12302,
+          "placement": 5
+        }
       ]
     },
     {
@@ -1297,8 +1822,14 @@
       "cutSize": 8,
       "placement": 6,
       "members": [
-        8054,
-        9134
+        {
+          "omnidexId": 9134,
+          "placement": 6
+        },
+        {
+          "omnidexId": 8054,
+          "placement": 7
+        }
       ]
     },
     {
@@ -1312,7 +1843,10 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        2455
+        {
+          "omnidexId": 2455,
+          "placement": 2
+        }
       ]
     },
     {
@@ -1326,8 +1860,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        7352,
-        8054
+        {
+          "omnidexId": 8054,
+          "placement": 1
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 7
+        }
       ]
     },
     {
@@ -1341,8 +1881,14 @@
       "cutSize": 8,
       "placement": 7,
       "members": [
-        8054,
-        13534
+        {
+          "omnidexId": 8054,
+          "placement": 7
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 8
+        }
       ]
     },
     {
@@ -1356,10 +1902,22 @@
       "cutSize": 0,
       "placement": 4,
       "members": [
-        2455,
-        9134,
-        13534,
-        15191
+        {
+          "omnidexId": 2455,
+          "placement": 4
+        },
+        {
+          "omnidexId": 9134,
+          "placement": 5
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 9
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 11
+        }
       ]
     },
     {
@@ -1373,8 +1931,14 @@
       "cutSize": 4,
       "placement": 1,
       "members": [
-        1058,
-        1226
+        {
+          "omnidexId": 1058,
+          "placement": 1
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 4
+        }
       ]
     },
     {
@@ -1388,8 +1952,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        13534,
-        15191
+        {
+          "omnidexId": 13534,
+          "placement": 1
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 7
+        }
       ]
     },
     {
@@ -1403,8 +1973,14 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        8054,
-        15191
+        {
+          "omnidexId": 8054,
+          "placement": 3
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 6
+        }
       ]
     },
     {
@@ -1418,13 +1994,34 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        1226,
-        2455,
-        8054,
-        9134,
-        9669,
-        12302,
-        15191
+        {
+          "omnidexId": 12302,
+          "placement": 1
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 8
+        },
+        {
+          "omnidexId": 9134,
+          "placement": 12
+        },
+        {
+          "omnidexId": 8054,
+          "placement": 17
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 18
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 21
+        },
+        {
+          "omnidexId": 9669,
+          "placement": 53
+        }
       ]
     },
     {
@@ -1438,8 +2035,14 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        839,
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 2
+        },
+        {
+          "omnidexId": 839,
+          "placement": 3
+        }
       ]
     },
     {
@@ -1453,7 +2056,10 @@
       "cutSize": 8,
       "placement": 6,
       "members": [
-        2455
+        {
+          "omnidexId": 2455,
+          "placement": 6
+        }
       ]
     },
     {
@@ -1467,7 +2073,10 @@
       "cutSize": 0,
       "placement": 11,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 11
+        }
       ]
     },
     {
@@ -1481,7 +2090,10 @@
       "cutSize": 8,
       "placement": 6,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 6
+        }
       ]
     },
     {
@@ -1495,14 +2107,38 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        839,
-        1058,
-        1226,
-        2455,
-        7352,
-        9134,
-        12302,
-        13534
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 3
+        },
+        {
+          "omnidexId": 839,
+          "placement": 5
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 10
+        },
+        {
+          "omnidexId": 1058,
+          "placement": 11
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 12
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 15
+        },
+        {
+          "omnidexId": 9134,
+          "placement": 24
+        }
       ]
     },
     {
@@ -1516,8 +2152,14 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        1226,
-        2455
+        {
+          "omnidexId": 2455,
+          "placement": 1
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 3
+        }
       ]
     },
     {
@@ -1531,7 +2173,10 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        9669
+        {
+          "omnidexId": 9669,
+          "placement": 2
+        }
       ]
     },
     {
@@ -1545,8 +2190,14 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        9134,
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 2
+        },
+        {
+          "omnidexId": 9134,
+          "placement": 5
+        }
       ]
     },
     {
@@ -1560,7 +2211,10 @@
       "cutSize": 4,
       "placement": 2,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        }
       ]
     },
     {
@@ -1574,9 +2228,18 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        7352,
-        8054,
-        15191
+        {
+          "omnidexId": 8054,
+          "placement": 2
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 3
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 7
+        }
       ]
     },
     {
@@ -1588,9 +2251,16 @@
       "host": "RiRiCO",
       "entrants": 22,
       "cutSize": 8,
-      "placement": 7,
+      "placement": 3,
       "members": [
-        7086
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        },
+        {
+          "omnidexId": 7086,
+          "placement": 7
+        }
       ]
     },
     {
@@ -1604,7 +2274,10 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        }
       ]
     },
     {
@@ -1618,8 +2291,14 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        2455,
-        7352
+        {
+          "omnidexId": 2455,
+          "placement": 1
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 2
+        }
       ]
     },
     {
@@ -1633,8 +2312,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        9134,
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 1
+        },
+        {
+          "omnidexId": 9134,
+          "placement": 4
+        }
       ]
     },
     {
@@ -1648,8 +2333,14 @@
       "cutSize": 8,
       "placement": 4,
       "members": [
-        13534,
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 4
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 6
+        }
       ]
     },
     {
@@ -1663,8 +2354,14 @@
       "cutSize": 0,
       "placement": 6,
       "members": [
-        7086,
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 6
+        },
+        {
+          "omnidexId": 7086,
+          "placement": 8
+        }
       ]
     },
     {
@@ -1678,11 +2375,26 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        1226,
-        7352,
-        8054,
-        9669,
-        15191
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 2
+        },
+        {
+          "omnidexId": 8054,
+          "placement": 4
+        },
+        {
+          "omnidexId": 9669,
+          "placement": 7
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 8
+        }
       ]
     },
     {
@@ -1696,8 +2408,14 @@
       "cutSize": 4,
       "placement": 6,
       "members": [
-        839,
-        1058
+        {
+          "omnidexId": 1058,
+          "placement": 6
+        },
+        {
+          "omnidexId": 839,
+          "placement": 10
+        }
       ]
     },
     {
@@ -1711,9 +2429,18 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        8054,
-        9669,
-        15191
+        {
+          "omnidexId": 8054,
+          "placement": 1
+        },
+        {
+          "omnidexId": 9669,
+          "placement": 2
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 3
+        }
       ]
     },
     {
@@ -1727,7 +2454,10 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        8054
+        {
+          "omnidexId": 8054,
+          "placement": 3
+        }
       ]
     },
     {
@@ -1741,8 +2471,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        2455,
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 1
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 3
+        }
       ]
     },
     {
@@ -1756,14 +2492,38 @@
       "cutSize": 32,
       "placement": 6,
       "members": [
-        839,
-        1226,
-        2455,
-        8054,
-        9134,
-        12302,
-        13534,
-        15191
+        {
+          "omnidexId": 8054,
+          "placement": 6
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 7
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 10
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 11
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 14
+        },
+        {
+          "omnidexId": 839,
+          "placement": 18
+        },
+        {
+          "omnidexId": 9134,
+          "placement": 23
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 32
+        }
       ]
     },
     {
@@ -1777,9 +2537,18 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        2455,
-        7086,
-        13534
+        {
+          "omnidexId": 7086,
+          "placement": 1
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 5
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 13
+        }
       ]
     },
     {
@@ -1793,10 +2562,22 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        9669,
-        12302,
-        13534,
-        15191
+        {
+          "omnidexId": 12302,
+          "placement": 1
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 2
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 6
+        },
+        {
+          "omnidexId": 9669,
+          "placement": 8
+        }
       ]
     },
     {
@@ -1810,7 +2591,10 @@
       "cutSize": 0,
       "placement": 6,
       "members": [
-        8054
+        {
+          "omnidexId": 8054,
+          "placement": 6
+        }
       ]
     },
     {
@@ -1824,7 +2608,10 @@
       "cutSize": 8,
       "placement": 7,
       "members": [
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 7
+        }
       ]
     },
     {
@@ -1838,8 +2625,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        2455,
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 1
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 7
+        }
       ]
     },
     {
@@ -1853,7 +2646,10 @@
       "cutSize": 8,
       "placement": 9,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 9
+        }
       ]
     },
     {
@@ -1867,7 +2663,10 @@
       "cutSize": 8,
       "placement": 6,
       "members": [
-        9669
+        {
+          "omnidexId": 9669,
+          "placement": 6
+        }
       ]
     },
     {
@@ -1879,11 +2678,41 @@
       "host": "Weebs of the Shore Events",
       "entrants": 437,
       "cutSize": 8,
-      "placement": 22,
+      "placement": 3,
       "members": [
-        2455,
-        9669,
-        12302
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 22
+        },
+        {
+          "omnidexId": 9669,
+          "placement": 29
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 33
+        }
+      ]
+    },
+    {
+      "eventId": 23955,
+      "name": "2025/04/19 RiRiCO HVN 店冠賽",
+      "date": "2025-04-19",
+      "category": "store-championships",
+      "online": false,
+      "host": "RiRiCO",
+      "entrants": 23,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        }
       ]
     },
     {
@@ -1897,8 +2726,14 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        2455,
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 3
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 5
+        }
       ]
     },
     {
@@ -1912,8 +2747,14 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        7352,
-        13534
+        {
+          "omnidexId": 13534,
+          "placement": 3
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 6
+        }
       ]
     },
     {
@@ -1927,7 +2768,14 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        },
+        {
+          "omnidexId": 3547,
+          "placement": 5
+        }
       ]
     },
     {
@@ -1939,9 +2787,16 @@
       "host": "CFP Taichung",
       "entrants": 28,
       "cutSize": 8,
-      "placement": 6,
+      "placement": 2,
       "members": [
-        7086
+        {
+          "omnidexId": 3547,
+          "placement": 2
+        },
+        {
+          "omnidexId": 7086,
+          "placement": 6
+        }
       ]
     },
     {
@@ -1955,9 +2810,18 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        1058,
-        8054,
-        15191
+        {
+          "omnidexId": 1058,
+          "placement": 1
+        },
+        {
+          "omnidexId": 8054,
+          "placement": 6
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 20
+        }
       ]
     },
     {
@@ -1971,8 +2835,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        12302,
-        13534
+        {
+          "omnidexId": 12302,
+          "placement": 1
+        },
+        {
+          "omnidexId": 13534,
+          "placement": 8
+        }
       ]
     },
     {
@@ -1986,7 +2856,10 @@
       "cutSize": 8,
       "placement": 6,
       "members": [
-        839
+        {
+          "omnidexId": 839,
+          "placement": 6
+        }
       ]
     },
     {
@@ -2000,8 +2873,14 @@
       "cutSize": 8,
       "placement": 4,
       "members": [
-        9669,
-        15191
+        {
+          "omnidexId": 15191,
+          "placement": 4
+        },
+        {
+          "omnidexId": 9669,
+          "placement": 8
+        }
       ]
     },
     {
@@ -2015,11 +2894,26 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        1058,
-        1226,
-        2455,
-        12302,
-        15191
+        {
+          "omnidexId": 2455,
+          "placement": 1
+        },
+        {
+          "omnidexId": 1058,
+          "placement": 17
+        },
+        {
+          "omnidexId": 15191,
+          "placement": 19
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 22
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 26
+        }
       ]
     },
     {
@@ -2031,10 +2925,20 @@
       "host": "Cat Footprints Amusement Park",
       "entrants": 180,
       "cutSize": 0,
-      "placement": 4,
+      "placement": 3,
       "members": [
-        9669,
-        12302
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 4
+        },
+        {
+          "omnidexId": 9669,
+          "placement": 5
+        }
       ]
     },
     {
@@ -2048,9 +2952,18 @@
       "cutSize": 0,
       "placement": 2,
       "members": [
-        2455,
-        8054,
-        9134
+        {
+          "omnidexId": 8054,
+          "placement": 2
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 6
+        },
+        {
+          "omnidexId": 9134,
+          "placement": 10
+        }
       ]
     },
     {
@@ -2064,7 +2977,10 @@
       "cutSize": 0,
       "placement": 4,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 4
+        }
       ]
     },
     {
@@ -2078,7 +2994,10 @@
       "cutSize": 8,
       "placement": 17,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 17
+        }
       ]
     },
     {
@@ -2092,10 +3011,26 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        2455,
-        7086,
-        7352,
-        8054
+        {
+          "omnidexId": 8054,
+          "placement": 1
+        },
+        {
+          "omnidexId": 7352,
+          "placement": 3
+        },
+        {
+          "omnidexId": 3547,
+          "placement": 5
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 7
+        },
+        {
+          "omnidexId": 7086,
+          "placement": 8
+        }
       ]
     },
     {
@@ -2109,8 +3044,14 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        7352,
-        12302
+        {
+          "omnidexId": 7352,
+          "placement": 3
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 7
+        }
       ]
     },
     {
@@ -2124,7 +3065,10 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 1
+        }
       ]
     },
     {
@@ -2138,7 +3082,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 1
+        },
+        {
+          "omnidexId": 3547,
+          "placement": 2
+        }
       ]
     },
     {
@@ -2152,8 +3103,14 @@
       "cutSize": 0,
       "placement": 6,
       "members": [
-        1226,
-        8054
+        {
+          "omnidexId": 8054,
+          "placement": 6
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 8
+        }
       ]
     },
     {
@@ -2167,8 +3124,14 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        1226,
-        2455
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2182,9 +3145,18 @@
       "cutSize": 0,
       "placement": 2,
       "members": [
-        1226,
-        2455,
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 2
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 3
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 9
+        }
       ]
     },
     {
@@ -2198,9 +3170,18 @@
       "cutSize": 0,
       "placement": 7,
       "members": [
-        1226,
-        2455,
-        8054
+        {
+          "omnidexId": 8054,
+          "placement": 7
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 14
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 16
+        }
       ]
     },
     {
@@ -2214,8 +3195,14 @@
       "cutSize": 8,
       "placement": 4,
       "members": [
-        839,
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 4
+        },
+        {
+          "omnidexId": 839,
+          "placement": 7
+        }
       ]
     },
     {
@@ -2229,8 +3216,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        2455,
-        12302
+        {
+          "omnidexId": 2455,
+          "placement": 1
+        },
+        {
+          "omnidexId": 12302,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2244,7 +3237,10 @@
       "cutSize": 8,
       "placement": 5,
       "members": [
-        2455
+        {
+          "omnidexId": 2455,
+          "placement": 5
+        }
       ]
     },
     {
@@ -2258,7 +3254,10 @@
       "cutSize": 0,
       "placement": 3,
       "members": [
-        2455
+        {
+          "omnidexId": 2455,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2272,7 +3271,27 @@
       "cutSize": 8,
       "placement": 5,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 5
+        }
+      ]
+    },
+    {
+      "eventId": 14528,
+      "name": "貓腳印雙和店AMB店家冠軍賽",
+      "date": "2024-11-23",
+      "category": "store-championships",
+      "online": false,
+      "host": "ShuangHoCatfoot",
+      "entrants": 34,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2286,8 +3305,14 @@
       "cutSize": 0,
       "placement": 5,
       "members": [
-        1226,
-        2455
+        {
+          "omnidexId": 1226,
+          "placement": 5
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 7
+        }
       ]
     },
     {
@@ -2301,7 +3326,10 @@
       "cutSize": 8,
       "placement": 13,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 13
+        }
       ]
     },
     {
@@ -2313,9 +3341,16 @@
       "host": "Gimeow The Card Team",
       "entrants": 21,
       "cutSize": 8,
-      "placement": 3,
+      "placement": 1,
       "members": [
-        7086
+        {
+          "omnidexId": 3547,
+          "placement": 1
+        },
+        {
+          "omnidexId": 7086,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2329,7 +3364,10 @@
       "cutSize": 0,
       "placement": 2,
       "members": [
-        1058
+        {
+          "omnidexId": 1058,
+          "placement": 2
+        }
       ]
     },
     {
@@ -2343,8 +3381,14 @@
       "cutSize": 8,
       "placement": 6,
       "members": [
-        839,
-        8054
+        {
+          "omnidexId": 839,
+          "placement": 6
+        },
+        {
+          "omnidexId": 8054,
+          "placement": 7
+        }
       ]
     },
     {
@@ -2358,8 +3402,14 @@
       "cutSize": 8,
       "placement": 2,
       "members": [
-        1058,
-        1226
+        {
+          "omnidexId": 1058,
+          "placement": 2
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 29
+        }
       ]
     },
     {
@@ -2373,7 +3423,10 @@
       "cutSize": 16,
       "placement": 10,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 10
+        }
       ]
     },
     {
@@ -2387,8 +3440,14 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        1058,
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        },
+        {
+          "omnidexId": 1058,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2400,11 +3459,24 @@
       "host": "Fayble International",
       "entrants": 118,
       "cutSize": 16,
-      "placement": 4,
+      "placement": 2,
       "members": [
-        1058,
-        1226,
-        9669
+        {
+          "omnidexId": 3547,
+          "placement": 2
+        },
+        {
+          "omnidexId": 1058,
+          "placement": 4
+        },
+        {
+          "omnidexId": 9669,
+          "placement": 5
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 11
+        }
       ]
     },
     {
@@ -2418,7 +3490,10 @@
       "cutSize": 0,
       "placement": 3,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2432,7 +3507,10 @@
       "cutSize": 4,
       "placement": 3,
       "members": [
-        7352
+        {
+          "omnidexId": 7352,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2446,7 +3524,10 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        839
+        {
+          "omnidexId": 839,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2460,7 +3541,10 @@
       "cutSize": 8,
       "placement": 3,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2474,8 +3558,14 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        1058,
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        },
+        {
+          "omnidexId": 1058,
+          "placement": 5
+        }
       ]
     },
     {
@@ -2489,9 +3579,18 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        839,
-        1226,
-        4101
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        },
+        {
+          "omnidexId": 4101,
+          "placement": 6
+        },
+        {
+          "omnidexId": 839,
+          "placement": 7
+        }
       ]
     },
     {
@@ -2505,7 +3604,10 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        7086
+        {
+          "omnidexId": 7086,
+          "placement": 1
+        }
       ]
     },
     {
@@ -2519,7 +3621,10 @@
       "cutSize": 0,
       "placement": 1,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        }
       ]
     },
     {
@@ -2533,7 +3638,27 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        }
+      ]
+    },
+    {
+      "eventId": 6175,
+      "name": "7/13 MRC店冠賽 MRC Store Championship",
+      "date": "2024-07-13",
+      "category": "store-championships",
+      "online": false,
+      "host": "CFP Taichung",
+      "entrants": 20,
+      "cutSize": 8,
+      "placement": 3,
+      "members": [
+        {
+          "omnidexId": 3547,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2545,9 +3670,16 @@
       "host": "Cat Footprints Fengyuan Store",
       "entrants": 23,
       "cutSize": 8,
-      "placement": 8,
+      "placement": 6,
       "members": [
-        2455
+        {
+          "omnidexId": 3547,
+          "placement": 6
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 8
+        }
       ]
     },
     {
@@ -2561,7 +3693,10 @@
       "cutSize": 8,
       "placement": 5,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 5
+        }
       ]
     },
     {
@@ -2575,9 +3710,18 @@
       "cutSize": 8,
       "placement": 8,
       "members": [
-        839,
-        1058,
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 8
+        },
+        {
+          "omnidexId": 1058,
+          "placement": 18
+        },
+        {
+          "omnidexId": 839,
+          "placement": 22
+        }
       ]
     },
     {
@@ -2591,8 +3735,14 @@
       "cutSize": 0,
       "placement": 6,
       "members": [
-        1058,
-        1226
+        {
+          "omnidexId": 1058,
+          "placement": 6
+        },
+        {
+          "omnidexId": 1226,
+          "placement": 8
+        }
       ]
     },
     {
@@ -2606,8 +3756,14 @@
       "cutSize": 0,
       "placement": 4,
       "members": [
-        1226,
-        2455
+        {
+          "omnidexId": 1226,
+          "placement": 4
+        },
+        {
+          "omnidexId": 2455,
+          "placement": 9
+        }
       ]
     },
     {
@@ -2621,7 +3777,10 @@
       "cutSize": 16,
       "placement": 1,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 1
+        }
       ]
     },
     {
@@ -2635,8 +3794,14 @@
       "cutSize": 8,
       "placement": 1,
       "members": [
-        839,
-        1058
+        {
+          "omnidexId": 839,
+          "placement": 1
+        },
+        {
+          "omnidexId": 1058,
+          "placement": 2
+        }
       ]
     },
     {
@@ -2650,7 +3815,10 @@
       "cutSize": 8,
       "placement": 7,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 7
+        }
       ]
     },
     {
@@ -2664,7 +3832,10 @@
       "cutSize": 0,
       "placement": 3,
       "members": [
-        1226
+        {
+          "omnidexId": 1226,
+          "placement": 3
+        }
       ]
     },
     {
@@ -2678,7 +3849,10 @@
       "cutSize": 4,
       "placement": 5,
       "members": [
-        839
+        {
+          "omnidexId": 839,
+          "placement": 5
+        }
       ]
     }
   ],

@@ -136,4 +136,14 @@ export const roster: Player[] = [
     bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
     omnidexId: 8054,
   },
+  {
+    id: 'p14',
+    handle: 'Mushroom',
+    element: 'ice',
+    role: 'Guo Jia',
+    winRate: null,
+    matches: null,
+    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    omnidexId: 3547,
+  },
 ]
