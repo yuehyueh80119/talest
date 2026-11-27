@@ -1,0 +1,66 @@
+import type { Achievement } from '../types'
+
+// Placeholder results: replace with the team's real tournament record.
+// Newest first is not required; the page sorts by date.
+export const achievements: Achievement[] = [
+  {
+    id: 'a1',
+    date: '2026-10-18',
+    event: '賽事名稱（範例）',
+    tier: 'regional',
+    location: '台北',
+    placement: 1,
+    entrants: 64,
+    players: ['PLAYER_01'],
+  },
+  {
+    id: 'a2',
+    date: '2026-09-06',
+    event: '賽事名稱（範例）',
+    tier: 'store',
+    location: '台中',
+    placement: 2,
+    entrants: 24,
+    players: ['PLAYER_02'],
+  },
+  {
+    id: 'a3',
+    date: '2026-07-20',
+    event: '賽事名稱（範例）',
+    tier: 'ascent',
+    location: '高雄',
+    placement: 4,
+    entrants: 128,
+    players: ['PLAYER_03', 'PLAYER_05'],
+  },
+  {
+    id: 'a4',
+    date: '2026-05-11',
+    event: '賽事名稱（範例）',
+    tier: 'online',
+    location: '線上',
+    placement: 3,
+    entrants: 48,
+    players: ['PLAYER_04'],
+  },
+  {
+    id: 'a5',
+    date: '2026-03-29',
+    event: '賽事名稱（範例）',
+    tier: 'store',
+    location: '新竹',
+    placement: 1,
+    entrants: 16,
+    players: ['PLAYER_06'],
+  },
+  {
+    id: 'a6',
+    date: '2026-02-08',
+    event: '賽事名稱（範例）',
+    tier: 'regional',
+    location: '台北',
+    placement: 8,
+    entrants: 96,
+    players: ['PLAYER_07', 'PLAYER_08'],
+  },
+]
