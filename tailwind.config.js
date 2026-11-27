@@ -1,0 +1,37 @@
+// Tailwind v4 reads this file only because src/index.css loads it with @config.
+// Brand rules: see Claude.md.
+
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ['./index.html', './src/**/*.{ts,tsx}'],
+  theme: {
+    extend: {
+      colors: {
+        // Surfaces
+        'bg-primary': '#0B1320', // Deep Midnight Navy - main background
+        'bg-secondary': '#131E32', // Card & section surface
+
+        // Fire: primary CTA, highlights (gradient #F97316 → #EA580C)
+        'accent-fire': {
+          DEFAULT: '#F97316',
+          deep: '#EA580C',
+        },
+
+        // Ice: secondary accents, stats, borders (gradient #38BDF8 → #0284C7)
+        'accent-ice': {
+          DEFAULT: '#38BDF8',
+          deep: '#0284C7',
+        },
+
+        // Text
+        'text-main': '#F8FAFC',
+        'text-muted': '#94A3B8',
+      },
+      fontFamily: {
+        // Oxanium for English headings/numbers, Noto Sans TC for Chinese
+        display: ['Oxanium', 'Noto Sans TC', 'sans-serif'],
+        sans: ['Noto Sans TC', 'system-ui', 'sans-serif'],
+      },
+    },
+  },
+}
