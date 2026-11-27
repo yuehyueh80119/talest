@@ -31,7 +31,7 @@ function Navbar() {
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-8">
         <a href="#top" aria-label="TALEST 首頁" onClick={close}>
-          <Logo />
+          <Logo className="h-11 sm:h-12" />
         </a>
 
         {/* Desktop */}

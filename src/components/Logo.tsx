@@ -1,18 +1,26 @@
-// Loads src/assets/logo.png if it exists; otherwise shows a text wordmark,
-// so the build keeps working before the image is added.
-const logoModules = import.meta.glob<string>('../assets/logo.png', {
+// Loads src/assets/logo.png (full lockup) and logo-mark.png (emblem only) if they exist;
+// otherwise shows a text wordmark, so the build keeps working without the images.
+const logoModules = import.meta.glob<string>('../assets/{logo,logo-mark}.png', {
   eager: true,
   import: 'default',
 })
-const logoSrc: string | undefined = Object.values(logoModules)[0]
+const findLogo = (name: string): string | undefined =>
+  Object.entries(logoModules).find(([path]) => path.endsWith(`/${name}.png`))?.[1]
+
+const logoSrc = findLogo('logo')
+const markSrc = findLogo('logo-mark')
 
 interface LogoProps {
   className?: string
+  /** 'full' = emblem + TALEST wordmark, 'mark' = emblem only */
+  variant?: 'full' | 'mark'
 }
 
-function Logo({ className = 'h-9' }: LogoProps) {
-  if (logoSrc) {
-    return <img src={logoSrc} alt="TALEST" className={`${className} w-auto`} />
+function Logo({ className = 'h-9', variant = 'full' }: LogoProps) {
+  const src = variant === 'mark' ? (markSrc ?? logoSrc) : logoSrc
+
+  if (src) {
+    return <img src={src} alt="TALEST" className={`${className} w-auto`} />
   }
 
   return (

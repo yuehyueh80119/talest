@@ -37,7 +37,7 @@ function Footer() {
         <div className="grid gap-12 lg:grid-cols-12">
           {/* Brand */}
           <div className="lg:col-span-5">
-            <Logo className="h-10" />
+            <Logo className="h-14" />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-text-muted">
               以烈焰進攻，以寒冰掌控。TALEST 集換式卡牌競技戰隊。
             </p>

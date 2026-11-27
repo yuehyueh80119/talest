@@ -106,7 +106,7 @@ function HonorCard() {
                 className="absolute inset-0 flex items-center justify-center"
                 style={{ transform: 'translateZ(20px)' }}
               >
-                <Logo className="h-20 drop-shadow-[0_0_18px_rgb(255_255_255/0.35)]" />
+                <Logo variant="mark" className="h-32 drop-shadow-[0_0_16px_rgb(255_255_255/0.3)]" />
               </div>
             </ArtWindow>
 
