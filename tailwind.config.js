@@ -26,9 +26,23 @@ export default {
         // Text
         'text-main': '#F8FAFC',
         'text-muted': '#94A3B8',
+
+        // Card-frame metals and rules-box paper (dark-fantasy TCG look)
+        frame: {
+          DEFAULT: '#B9BDC7', // brushed silver
+          light: '#E4E6EB',
+          dark: '#4B505C', // pewter
+        },
+        gilt: '#C9A86A', // thin gold trim
+        parchment: {
+          DEFAULT: '#ECE7DC',
+          ink: '#22212A',
+        },
       },
       fontFamily: {
-        // Oxanium for English headings/numbers, Noto Sans TC for Chinese
+        // Cinzel + Noto Serif TC for headings and card names (fantasy-archive feel)
+        serif: ['Cinzel', 'Noto Serif TC', 'serif'],
+        // Oxanium for numbers and stats, Noto Sans TC for Chinese
         display: ['Oxanium', 'Noto Sans TC', 'sans-serif'],
         sans: ['Noto Sans TC', 'system-ui', 'sans-serif'],
       },

@@ -1,6 +1,6 @@
 // Placeholder copy: replace with the team's own slogan and intro.
 export const heroContent = {
-  eyebrow: 'TCG ESPORTS TEAM',
+  eyebrow: 'GRAND ARCHIVE TCG TEAM',
   sloganFire: '烈焰為刃',
   sloganIce: '寒冰為盾',
   intro:

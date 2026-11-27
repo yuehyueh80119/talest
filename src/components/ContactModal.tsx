@@ -124,7 +124,7 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
   }
 
   const inputClass =
-    'w-full rounded-md border border-white/10 bg-bg-primary px-3 py-2.5 text-sm text-text-main placeholder:text-text-muted/60 outline-none transition focus:border-accent-ice focus:ring-2 focus:ring-accent-ice/30'
+    'w-full rounded-sm border border-white/10 bg-bg-primary px-3 py-2.5 text-sm text-text-main placeholder:text-text-muted/60 outline-none transition focus:border-accent-ice focus:ring-2 focus:ring-accent-ice/30'
 
   return (
     <motion.div
@@ -137,17 +137,17 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
       animate={{ opacity: 1, y: 0, scale: 1 }}
       exit={{ opacity: 0, y: 40, scale: 0.96 }}
       transition={{ type: 'spring', stiffness: 320, damping: 28 }}
-      className="relative max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-2xl border border-white/10 bg-bg-secondary shadow-2xl"
+      className="relative max-h-[calc(100dvh-2rem)] w-full max-w-lg overflow-y-auto rounded-sm border border-white/10 bg-bg-secondary shadow-2xl"
     >
-      <div className="h-1 bg-linear-to-r from-accent-fire to-accent-ice" />
+      <div className="h-1 bg-linear-to-r from-accent-fire via-gilt to-accent-ice" />
 
       <div className="p-6 sm:p-8">
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="font-display text-xs font-semibold tracking-[0.3em] text-accent-ice">
+            <p className="font-serif text-xs font-semibold tracking-[0.3em] text-gilt">
               CONTACT
             </p>
-            <h2 id="contact-modal-title" className="mt-1 text-2xl font-bold">
+            <h2 id="contact-modal-title" className="mt-1 font-serif text-2xl font-bold">
               聯絡 TALEST
             </h2>
           </div>
@@ -155,7 +155,7 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
             type="button"
             onClick={onClose}
             aria-label="關閉"
-            className="rounded-md p-1.5 text-text-muted transition hover:bg-white/5 hover:text-text-main"
+            className="rounded-sm p-1.5 text-text-muted transition hover:bg-white/5 hover:text-text-main"
           >
             <X className="size-5" />
           </button>
@@ -174,7 +174,7 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
             <button
               type="button"
               onClick={onClose}
-              className="mt-8 rounded-md border border-white/10 px-5 py-2 text-sm transition hover:bg-white/5"
+              className="mt-8 rounded-sm border border-white/10 px-5 py-2 text-sm transition hover:bg-white/5"
             >
               關閉
             </button>
@@ -195,7 +195,7 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
                   return (
                     <label
                       key={option.value}
-                      className={`cursor-pointer rounded-lg border p-3 transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent-ice/40 ${
+                      className={`cursor-pointer rounded-sm border p-3 transition has-[:focus-visible]:ring-2 has-[:focus-visible]:ring-accent-ice/40 ${
                         isSelected ? tone : 'border-white/10 text-text-muted hover:border-white/25'
                       }`}
                     >
@@ -275,7 +275,7 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
 
             <button
               type="submit"
-              className="flex w-full items-center justify-center gap-2 rounded-md bg-linear-to-r from-accent-fire to-accent-fire-deep py-3 font-semibold text-white shadow-[0_0_24px_-6px] shadow-accent-fire/70 transition hover:brightness-110"
+              className="flex w-full items-center justify-center gap-2 rounded-sm bg-linear-to-r from-accent-fire to-accent-fire-deep py-3 font-semibold text-white shadow-[0_0_24px_-6px] shadow-accent-fire/70 transition hover:brightness-110"
             >
               <Send className="size-4" />
               送出

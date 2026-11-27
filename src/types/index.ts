@@ -23,11 +23,6 @@ export interface HonorCard {
 
 export type CardElement = 'fire' | 'ice'
 
-export interface SignatureDeck {
-  name: string
-  archetype: string
-}
-
 export interface Player {
   id: string
   /** In-game handle shown on the card */
@@ -37,14 +32,15 @@ export interface Player {
   role: string
   /** Path to the player's photo; leave undefined to show the placeholder frame */
   photo?: string
-  deck: SignatureDeck
   /** Win rate in percent (0–100); null until real data is filled in */
   winRate: number | null
   /** Recorded matches; null until real data is filled in */
   matches: number | null
+  /** Short introduction shown on the back of the card */
+  bio?: string
 }
 
-export type SocialPlatform = 'discord' | 'x' | 'youtube'
+export type SocialPlatform = 'facebook' | 'x'
 
 export interface SocialLink {
   platform: SocialPlatform

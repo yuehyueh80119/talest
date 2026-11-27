@@ -16,7 +16,7 @@ function Logo({ className = 'h-9' }: LogoProps) {
   }
 
   return (
-    <span className="font-display text-2xl font-bold tracking-[0.2em]">
+    <span className="font-serif text-2xl font-bold tracking-[0.15em]">
       <span className="text-accent-fire">TAL</span>
       <span className="text-accent-ice">EST</span>
     </span>

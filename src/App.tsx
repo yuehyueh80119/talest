@@ -1,18 +1,29 @@
+import { MotionConfig } from 'framer-motion'
+import About from './components/About'
 import Footer from './components/Footer'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
 import Roster from './components/Roster'
+import ScrollProgress from './components/ScrollProgress'
+import SectionDivider from './components/SectionDivider'
+import SectionTransition from './components/SectionTransition'
 
 function App() {
   return (
-    <>
+    // reducedMotion="user": movement is turned off for visitors who ask their OS for less motion
+    <MotionConfig reducedMotion="user">
+      <ScrollProgress />
+      <SectionTransition />
       <Navbar />
       <main>
         <Hero />
+        <About />
+        <SectionDivider />
         <Roster />
+        <SectionDivider />
       </main>
       <Footer />
-    </>
+    </MotionConfig>
   )
 }
 

@@ -6,9 +6,10 @@ import {
   useSpring,
   useTransform,
 } from 'framer-motion'
-import { Crown, Flame, Snowflake } from 'lucide-react'
+import { Flame, Snowflake } from 'lucide-react'
 import { useState, type PointerEvent } from 'react'
 import { honorCard } from '../data/honorCard'
+import { ArtWindow, CardFrame, CornerBadge, NamePlate, RulesBox, TypeLine } from './CardParts'
 import Logo from './Logo'
 
 const MAX_TILT = 15 // degrees
@@ -71,72 +72,66 @@ function HonorCard() {
             rotateY: reduceMotion ? 0 : rotateY,
             transformStyle: 'preserve-3d',
           }}
-          className="relative aspect-[5/7] w-72 cursor-pointer select-none sm:w-80"
+          className="relative aspect-[5/7] w-72 rounded-[12px] cursor-pointer select-none sm:w-80"
           role="img"
           aria-label={`${name} ${title}，稀有度 ${rarity}`}
         >
           {/* Glow behind the card */}
           <div
             aria-hidden
-            className={`absolute -inset-4 rounded-3xl bg-linear-to-br from-accent-fire/50 to-accent-ice/50 blur-2xl transition-opacity duration-500 ${
+            className={`absolute -inset-4 rounded-3xl bg-linear-to-br from-accent-fire/40 via-gilt/20 to-accent-ice/40 blur-2xl transition-opacity duration-500 ${
               isActive ? 'opacity-90' : 'opacity-50'
             }`}
           />
 
-          {/* Fire → ice border */}
-          <div className="relative h-full rounded-2xl bg-linear-to-br from-accent-fire via-accent-fire-deep/60 to-accent-ice p-[2px] shadow-2xl">
-            <div className="relative flex h-full flex-col overflow-hidden rounded-[14px] bg-bg-secondary">
-              {/* Header */}
-              <div
-                className="flex items-center justify-between px-4 pt-4"
-                style={{ transform: 'translateZ(30px)' }}
-              >
-                <span className="inline-flex items-center gap-1 rounded-sm bg-linear-to-r from-amber-300 via-accent-fire to-accent-fire-deep px-2 py-0.5 font-display text-xs font-bold tracking-widest text-bg-primary">
-                  <Crown className="size-3" />
-                  {rarity}
-                </span>
-                <span className="font-display text-xs tracking-widest text-text-muted">
-                  {serial}
-                </span>
-              </div>
+          <CardFrame>
+            <div style={{ transform: 'translateZ(30px)' }}>
+              <NamePlate
+                badge={<CornerBadge top="Rank" bottom={rarity} />}
+                name={name}
+                element="fire"
+              />
+            </div>
 
-              {/* Art: diagonal fire / ice split */}
+            <ArtWindow>
+              <div className="absolute inset-0 bg-linear-to-br from-accent-fire/70 to-accent-fire-deep/30 [clip-path:polygon(0_0,100%_0,0_100%)]" />
+              <div className="absolute inset-0 bg-linear-to-tl from-accent-ice/70 to-accent-ice-deep/30 [clip-path:polygon(100%_0,100%_100%,0_100%)]" />
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgb(11_19_32/0.1),rgb(11_19_32/0.75))]" />
+              {/* Arcane rings */}
+              <div className="absolute left-1/2 top-1/2 size-40 -translate-x-1/2 -translate-y-1/2 rounded-full border border-gilt/40" />
+              <div className="absolute left-1/2 top-1/2 size-28 -translate-x-1/2 -translate-y-1/2 rotate-45 border border-white/25" />
+              <Flame className="absolute left-2 top-2 size-4 text-white/80" />
+              <Snowflake className="absolute bottom-2 right-2 size-4 text-white/80" />
               <div
-                className="relative mx-4 mt-3 flex-1 overflow-hidden rounded-lg border border-white/10"
+                className="absolute inset-0 flex items-center justify-center"
                 style={{ transform: 'translateZ(20px)' }}
               >
-                <div className="absolute inset-0 bg-linear-to-br from-accent-fire/70 to-accent-fire-deep/30 [clip-path:polygon(0_0,100%_0,0_100%)]" />
-                <div className="absolute inset-0 bg-linear-to-tl from-accent-ice/70 to-accent-ice-deep/30 [clip-path:polygon(100%_0,100%_100%,0_100%)]" />
-                <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgb(11_19_32/0.1),rgb(11_19_32/0.75))]" />
-                <Flame className="absolute left-3 top-3 size-5 text-white/80" />
-                <Snowflake className="absolute bottom-3 right-3 size-5 text-white/80" />
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <Logo className="h-20 drop-shadow-[0_0_18px_rgb(255_255_255/0.35)]" />
+                <Logo className="h-20 drop-shadow-[0_0_18px_rgb(255_255_255/0.35)]" />
+              </div>
+            </ArtWindow>
+
+            <TypeLine element="ice">Team — Fire · Ice ｜ {title}</TypeLine>
+
+            <div style={{ transform: 'translateZ(15px)' }}>
+              <RulesBox>
+                <div className="grid grid-cols-3 divide-x divide-parchment-ink/15 text-center">
+                  {stats.map((stat) => (
+                    <div key={stat.label}>
+                      <p className="font-display text-lg font-bold leading-tight">{stat.value}</p>
+                      <p className="text-[10px] text-parchment-ink/60">{stat.label}</p>
+                    </div>
+                  ))}
                 </div>
-              </div>
+                <p className="mt-2 border-t border-parchment-ink/15 pt-1.5 text-center font-serif text-[11px] italic text-parchment-ink/75">
+                  {flavor}
+                </p>
+              </RulesBox>
+            </div>
 
-              {/* Name */}
-              <div className="px-4 pt-3 text-center" style={{ transform: 'translateZ(25px)' }}>
-                <p className="font-display text-xl font-bold tracking-[0.25em]">{name}</p>
-                <p className="text-sm text-text-muted">{title}</p>
-              </div>
-
-              {/* Stats */}
-              <div
-                className="mx-4 mt-3 grid grid-cols-3 divide-x divide-white/10 rounded-md border border-accent-ice/20 bg-bg-primary/60 py-2"
-                style={{ transform: 'translateZ(20px)' }}
-              >
-                {stats.map((stat) => (
-                  <div key={stat.label} className="text-center">
-                    <p className="font-display text-lg font-bold text-accent-ice">{stat.value}</p>
-                    <p className="text-[11px] text-text-muted">{stat.label}</p>
-                  </div>
-                ))}
-              </div>
-
-              <p className="px-4 pb-4 pt-3 text-center text-xs italic text-text-muted">
-                {flavor}
-              </p>
+            <p className="flex justify-between px-1 font-display text-[9px] tracking-widest text-frame/70">
+              <span>{serial}</span>
+              <span>© TALEST</span>
+            </p>
 
               {/* Holographic foil */}
               <motion.div
@@ -159,8 +154,7 @@ function HonorCard() {
                 }`}
                 style={{ backgroundImage: glare }}
               />
-            </div>
-          </div>
+          </CardFrame>
         </motion.div>
       </motion.div>
     </div>

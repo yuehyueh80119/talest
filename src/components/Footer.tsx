@@ -11,9 +11,8 @@ import Logo from './Logo'
 const currentYear = new Date().getFullYear()
 
 const socialHover: Record<SocialPlatform, string> = {
-  discord: 'hover:border-[#5865F2] hover:bg-[#5865F2]/15 hover:text-[#8891F7]',
+  facebook: 'hover:border-[#0866FF] hover:bg-[#0866FF]/15 hover:text-[#4D94FF]',
   x: 'hover:border-text-main hover:bg-white/10 hover:text-text-main',
-  youtube: 'hover:border-[#FF0033] hover:bg-[#FF0033]/15 hover:text-[#FF4D6D]',
 }
 
 function Footer() {
@@ -25,11 +24,10 @@ function Footer() {
     setIsModalOpen(true)
   }
 
-  const discord = socialLinks.find((link) => link.platform === 'discord')
 
   return (
     <footer id="contact" className="relative scroll-mt-16 border-t border-white/5 bg-bg-primary">
-      <div className="h-px bg-linear-to-r from-transparent via-accent-fire/60 to-transparent" />
+      <div className="h-px bg-linear-to-r from-transparent via-gilt/60 to-transparent" />
       <div
         aria-hidden
         className="pointer-events-none absolute inset-x-0 top-0 h-px translate-y-px bg-linear-to-r from-transparent via-accent-ice/40 to-transparent"
@@ -54,7 +52,7 @@ function Footer() {
                       rel="noopener noreferrer"
                       aria-label={link.label}
                       title={link.label}
-                      className={`flex size-11 items-center justify-center rounded-lg border border-white/10 bg-bg-secondary text-text-muted transition ${socialHover[link.platform]}`}
+                      className={`flex size-11 items-center justify-center rounded-sm border border-white/10 bg-bg-secondary text-text-muted transition ${socialHover[link.platform]}`}
                     >
                       <BrandIcon platform={link.platform} className="size-5" />
                     </a>
@@ -66,7 +64,7 @@ function Footer() {
 
           {/* Quick links */}
           <nav aria-label="頁尾導覽" className="lg:col-span-2">
-            <h3 className="font-display text-xs font-semibold tracking-[0.3em] text-text-muted">
+            <h3 className="font-serif text-xs font-semibold tracking-[0.3em] text-gilt">
               NAVIGATE
             </h3>
             <ul className="mt-4 space-y-3 text-sm">
@@ -83,35 +81,16 @@ function Footer() {
             </ul>
           </nav>
 
-          {/* Community + contact */}
-          <div className="space-y-6 lg:col-span-5">
-            {discord && (
-              <a
-                href={discord.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-center gap-4 rounded-xl border border-[#5865F2]/30 bg-[#5865F2]/10 p-4 transition hover:border-[#5865F2]/70 hover:bg-[#5865F2]/20"
-              >
-                <span className="flex size-11 shrink-0 items-center justify-center rounded-lg bg-[#5865F2] text-white">
-                  <BrandIcon platform="discord" className="size-6" />
-                </span>
-                <span className="min-w-0">
-                  <span className="block font-semibold">加入 TALEST Discord 社群</span>
-                  <span className="block text-xs text-text-muted">
-                    賽事情報、牌組討論、與選手交流
-                  </span>
-                </span>
-                <span className="ml-auto shrink-0 rounded-md bg-[#5865F2] px-3 py-1.5 text-xs font-semibold text-white transition group-hover:brightness-110">
-                  加入
-                </span>
-              </a>
-            )}
-
+          {/* Contact */}
+          <div className="space-y-4 lg:col-span-5">
+            <h3 className="font-serif text-xs font-semibold tracking-[0.3em] text-gilt">
+              CONTACT
+            </h3>
             <div className="grid grid-cols-2 gap-3">
               <button
                 type="button"
                 onClick={() => openModal('sponsor')}
-                className="flex items-center justify-center gap-2 rounded-lg border border-accent-fire/40 bg-accent-fire/10 px-4 py-3 text-sm font-semibold text-accent-fire transition hover:border-accent-fire hover:bg-accent-fire/20"
+                className="flex items-center justify-center gap-2 rounded-sm border border-accent-fire/40 bg-accent-fire/10 px-4 py-3 text-sm font-semibold text-accent-fire transition hover:border-accent-fire hover:bg-accent-fire/20"
               >
                 <Handshake className="size-4" />
                 贊助合作
@@ -119,7 +98,7 @@ function Footer() {
               <button
                 type="button"
                 onClick={() => openModal('scrim')}
-                className="flex items-center justify-center gap-2 rounded-lg border border-accent-ice/40 bg-accent-ice/10 px-4 py-3 text-sm font-semibold text-accent-ice transition hover:border-accent-ice hover:bg-accent-ice/20"
+                className="flex items-center justify-center gap-2 rounded-sm border border-accent-ice/40 bg-accent-ice/10 px-4 py-3 text-sm font-semibold text-accent-ice transition hover:border-accent-ice hover:bg-accent-ice/20"
               >
                 <Swords className="size-4" />
                 約戰邀請

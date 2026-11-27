@@ -2,11 +2,15 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Menu, X } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { contactLink, navLinks } from '../data/navigation'
+import { useActiveSection } from '../hooks/useActiveSection'
 import Logo from './Logo'
+
+const sectionIds = [...navLinks, contactLink].map((link) => link.href.slice(1))
 
 function Navbar() {
   const [isOpen, setIsOpen] = useState(false)
   const [isScrolled, setIsScrolled] = useState(false)
+  const activeId = useActiveSection(sectionIds)
 
   useEffect(() => {
     const onScroll = () => setIsScrolled(window.scrollY > 8)
@@ -21,7 +25,7 @@ function Navbar() {
     <header
       className={`fixed inset-x-0 top-0 z-50 transition-colors duration-300 ${
         isScrolled || isOpen
-          ? 'border-b border-white/5 bg-bg-primary/80 backdrop-blur-md'
+          ? 'bg-bg-primary/85 shadow-[0_1px_0_rgb(201_168_106/0.35),0_2px_0_rgb(0_0_0/0.6)] backdrop-blur-md'
           : 'bg-transparent'
       }`}
     >
@@ -32,19 +36,36 @@ function Navbar() {
 
         {/* Desktop */}
         <div className="hidden items-center gap-8 md:flex">
-          {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              className="group relative text-sm font-medium text-text-muted transition-colors hover:text-text-main"
-            >
-              {link.label}
-              <span className="absolute -bottom-1 left-0 h-px w-0 bg-linear-to-r from-accent-fire to-accent-ice transition-all duration-300 group-hover:w-full" />
-            </a>
-          ))}
+          {navLinks.map((link) => {
+            const isActive = activeId === link.href.slice(1)
+            return (
+              <a
+                key={link.href}
+                href={link.href}
+                aria-current={isActive ? 'location' : undefined}
+                className={`group relative font-serif text-sm font-semibold tracking-wide transition-colors hover:text-text-main ${
+                  isActive ? 'text-text-main' : 'text-text-muted'
+                }`}
+              >
+                {link.label}
+                {isActive ? (
+                  <motion.span
+                    layoutId="nav-active"
+                    transition={{ type: 'spring', stiffness: 400, damping: 32 }}
+                    className="absolute -bottom-1 left-0 h-0.5 w-full bg-linear-to-r from-accent-fire to-accent-ice shadow-[0_0_8px_rgb(249_115_22/0.7)]"
+                  />
+                ) : (
+                  <span className="absolute -bottom-1 left-0 h-px w-0 bg-linear-to-r from-accent-fire to-accent-ice transition-all duration-300 group-hover:w-full" />
+                )}
+              </a>
+            )
+          })}
           <a
             href={contactLink.href}
-            className="rounded-md bg-linear-to-r from-accent-fire to-accent-fire-deep px-5 py-2 text-sm font-semibold text-white shadow-[0_0_20px_-4px] shadow-accent-fire/60 transition hover:brightness-110"
+            aria-current={activeId === 'contact' ? 'location' : undefined}
+            className={`px-5 py-2 text-sm rounded-sm border border-gilt/70 bg-linear-to-b from-accent-fire to-accent-fire-deep font-serif font-semibold tracking-wide text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.35),0_0_24px_-6px_rgb(249_115_22/0.7)] transition hover:brightness-110 ${
+              activeId === 'contact' ? 'ring-2 ring-accent-ice/60 ring-offset-2 ring-offset-bg-primary' : ''
+            }`}
           >
             {contactLink.label}
           </a>
@@ -78,7 +99,7 @@ function Navbar() {
                   key={link.href}
                   href={link.href}
                   onClick={close}
-                  className="rounded-md px-3 py-3 text-text-muted transition-colors hover:bg-bg-secondary hover:text-text-main"
+                  className="rounded-sm px-3 py-3 font-serif text-text-muted transition-colors hover:bg-bg-secondary hover:text-text-main"
                 >
                   {link.label}
                 </a>
@@ -86,7 +107,7 @@ function Navbar() {
               <a
                 href={contactLink.href}
                 onClick={close}
-                className="mt-2 rounded-md bg-linear-to-r from-accent-fire to-accent-fire-deep px-3 py-3 text-center font-semibold text-white"
+                className="mt-2 px-3 py-3 text-center rounded-sm border border-gilt/70 bg-linear-to-b from-accent-fire to-accent-fire-deep font-serif font-semibold tracking-wide text-white shadow-[inset_0_1px_0_rgb(255_255_255/0.35),0_0_24px_-6px_rgb(249_115_22/0.7)] transition hover:brightness-110"
               >
                 {contactLink.label}
               </a>
