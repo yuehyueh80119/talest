@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion'
 import { ArrowUpRight, CalendarX, Clock, MapPin, Swords, Trophy, Users, type LucideIcon } from 'lucide-react'
-import { events } from '../data/events'
 import type { TeamEvent, TeamEventType } from '../types'
 import { dateParts, daysFromToday, eventTypeLabels, parseDate } from '../utils/format'
+import { allUpcomingEvents } from '../utils/results'
 import SectionHeading from './SectionHeading'
 
 // Only future events (today included), soonest first.
-const upcoming = events
+const upcoming = allUpcomingEvents()
   .filter((event) => daysFromToday(event.date) >= 0)
   .sort((a, b) => parseDate(a.date).getTime() - parseDate(b.date).getTime())
 

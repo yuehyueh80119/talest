@@ -11,6 +11,7 @@ import { useState, type PointerEvent } from 'react'
 import { honorCard } from '../data/honorCard'
 import { ArtWindow, CardFrame, CornerBadge, NamePlate, RulesBox, TypeLine } from './CardParts'
 import Logo from './Logo'
+import { teamSummary } from '../utils/results'
 
 const MAX_TILT = 15 // degrees
 const spring = { stiffness: 200, damping: 20, mass: 0.5 }
@@ -51,7 +52,14 @@ function HonorCard() {
     py.set(0)
   }
 
-  const { name, title, rarity, serial, stats, flavor } = honorCard
+  const { name, title, rarity, serial, flavor } = honorCard
+  const team = teamSummary()
+  const stats = honorCard.stats.map((stat) => {
+    if (team.matches === 0) return stat
+    if (stat.label === '冠軍') return { ...stat, value: String(team.titles) }
+    if (stat.label === '勝率') return { ...stat, value: `${team.winRate}%` }
+    return stat
+  })
 
   return (
     <div className="[perspective:1200px]">
