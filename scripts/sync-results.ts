@@ -150,6 +150,13 @@ const daysSince = (iso: string) => (Date.now() - new Date(iso).getTime()) / 86_4
 const MAJOR_CATEGORIES = new Set<EventTier>(['regionals', 'ascent', 'nationals', 'worlds'])
 
 /**
+ * Categories left out of everything the site shows (totals, win rate, notable finishes, schedule).
+ * They are still stored in data/results.json, so removing an entry here brings them back.
+ * 'regular' = 一般賽: casual / practice events.
+ */
+const EXCLUDED_CATEGORIES = new Set<EventTier>(['regular'])
+
+/**
  * A finish worth showing on the site (all events still count toward the win/loss totals):
  *  - any win, however small the event
  *  - top 4 of an event with 8+ entrants
@@ -171,17 +178,19 @@ function buildSiteResults(results: SyncedResults): SiteResults {
   const notable = new Map<number, SiteNotableResult>()
 
   for (const [key, player] of Object.entries(results.players)) {
-    const sum = (pick: (e: SyncedEventResult) => number) => player.events.reduce((t, e) => t + pick(e), 0)
+    const counted = player.events.filter((e) => !EXCLUDED_CATEGORIES.has(e.category))
+    const sum = (pick: (e: SyncedEventResult) => number) => counted.reduce((t, e) => t + pick(e), 0)
     players[key] = {
       omnidexId: player.omnidexId,
       username: player.username,
-      events: player.events.length,
+      events: counted.length,
       wins: sum((e) => e.wins),
       losses: sum((e) => e.losses),
       ties: sum((e) => e.ties),
+      // Elo is one current rating, so take the latest from any event
       elo: player.events.find((e) => e.elo !== null)?.elo ?? null,
     }
-    for (const result of player.events) {
+    for (const result of counted) {
       if (!isNotable(result)) continue
       const existing = notable.get(result.eventId)
       const entry = { omnidexId: player.omnidexId, placement: result.placement as number }
@@ -210,7 +219,7 @@ function buildSiteResults(results: SyncedResults): SiteResults {
     updatedAt: results.updatedAt,
     players,
     notable: [...notable.values()].sort((a, b) => b.date.localeCompare(a.date) || b.eventId - a.eventId),
-    upcoming: results.upcoming,
+    upcoming: results.upcoming.filter((event) => !EXCLUDED_CATEGORIES.has(event.category)),
   }
 }
 

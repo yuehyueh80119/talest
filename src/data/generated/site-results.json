@@ -4,148 +4,131 @@
     "839": {
       "omnidexId": 839,
       "username": "Tora",
-      "events": 74,
-      "wins": 230,
-      "losses": 169,
-      "ties": 49,
+      "events": 64,
+      "wins": 211,
+      "losses": 148,
+      "ties": 42,
       "elo": 1412
     },
     "1058": {
       "omnidexId": 1058,
       "username": "Bob",
-      "events": 44,
-      "wins": 167,
-      "losses": 108,
+      "events": 42,
+      "wins": 158,
+      "losses": 105,
       "ties": 27,
       "elo": 1375
     },
     "1226": {
       "omnidexId": 1226,
       "username": "Egg",
-      "events": 85,
-      "wins": 360,
-      "losses": 155,
-      "ties": 54,
+      "events": 76,
+      "wins": 334,
+      "losses": 143,
+      "ties": 49,
       "elo": 1524
     },
     "2455": {
       "omnidexId": 2455,
       "username": "Yhj0127",
-      "events": 77,
-      "wins": 337,
-      "losses": 140,
-      "ties": 52,
+      "events": 71,
+      "wins": 319,
+      "losses": 129,
+      "ties": 48,
       "elo": 1423
     },
     "3547": {
       "omnidexId": 3547,
       "username": "Mushroom",
-      "events": 74,
-      "wins": 266,
-      "losses": 153,
-      "ties": 44,
+      "events": 67,
+      "wins": 246,
+      "losses": 136,
+      "ties": 42,
       "elo": 1442
     },
     "4101": {
       "omnidexId": 4101,
       "username": "Tetsu",
-      "events": 45,
-      "wins": 137,
-      "losses": 129,
-      "ties": 17,
+      "events": 40,
+      "wins": 123,
+      "losses": 119,
+      "ties": 16,
       "elo": 1327
     },
     "7086": {
       "omnidexId": 7086,
       "username": "Dennisyao",
-      "events": 75,
-      "wins": 326,
-      "losses": 144,
-      "ties": 71,
+      "events": 67,
+      "wins": 299,
+      "losses": 130,
+      "ties": 65,
       "elo": 1469
     },
     "7352": {
       "omnidexId": 7352,
       "username": "MOB",
-      "events": 35,
-      "wins": 129,
-      "losses": 73,
-      "ties": 27,
+      "events": 32,
+      "wins": 118,
+      "losses": 70,
+      "ties": 26,
       "elo": 1451
     },
     "8054": {
       "omnidexId": 8054,
       "username": "Enki",
-      "events": 61,
-      "wins": 232,
-      "losses": 126,
-      "ties": 43,
+      "events": 56,
+      "wins": 215,
+      "losses": 120,
+      "ties": 37,
       "elo": 1422
     },
     "9134": {
       "omnidexId": 9134,
       "username": "Yueh",
-      "events": 51,
-      "wins": 175,
-      "losses": 118,
-      "ties": 33,
+      "events": 47,
+      "wins": 163,
+      "losses": 111,
+      "ties": 32,
       "elo": 1471
     },
     "9669": {
       "omnidexId": 9669,
       "username": "AMAO",
-      "events": 39,
-      "wins": 158,
-      "losses": 91,
-      "ties": 23,
+      "events": 35,
+      "wins": 146,
+      "losses": 85,
+      "ties": 19,
       "elo": 1514
     },
     "12302": {
       "omnidexId": 12302,
       "username": "Apaul",
-      "events": 64,
-      "wins": 245,
-      "losses": 133,
-      "ties": 47,
+      "events": 60,
+      "wins": 235,
+      "losses": 125,
+      "ties": 45,
       "elo": 1474
     },
     "13534": {
       "omnidexId": 13534,
       "username": "JimmyHuang",
-      "events": 66,
-      "wins": 258,
-      "losses": 118,
+      "events": 62,
+      "wins": 243,
+      "losses": 111,
       "ties": 49,
       "elo": 1452
     },
     "15191": {
       "omnidexId": 15191,
       "username": "Kafit5566",
-      "events": 58,
-      "wins": 240,
-      "losses": 113,
-      "ties": 36,
+      "events": 51,
+      "wins": 219,
+      "losses": 106,
+      "ties": 31,
       "elo": 1440
     }
   },
   "notable": [
-    {
-      "eventId": 69571,
-      "name": "放課交流賽",
-      "date": "2026-11-22",
-      "category": "regular",
-      "online": false,
-      "host": "放課桌遊社AfterSchoolBoardGameClub",
-      "entrants": 8,
-      "cutSize": 0,
-      "placement": 4,
-      "members": [
-        {
-          "omnidexId": 13534,
-          "placement": 4
-        }
-      ]
-    },
     {
       "eventId": 68718,
       "name": "放課後店冠賽",
@@ -198,40 +181,6 @@
         {
           "omnidexId": 15191,
           "placement": 7
-        }
-      ]
-    },
-    {
-      "eventId": 68887,
-      "name": "8號積分",
-      "date": "2026-11-13",
-      "category": "regular",
-      "online": false,
-      "host": "Card House No. 8",
-      "entrants": 6,
-      "cutSize": 0,
-      "placement": 1,
-      "members": [
-        {
-          "omnidexId": 9134,
-          "placement": 1
-        }
-      ]
-    },
-    {
-      "eventId": 68573,
-      "name": "輕鬆挑戰賽( ・・)つ―{}@{}@{}-",
-      "date": "2026-11-09",
-      "category": "regular",
-      "online": false,
-      "host": "貓腳印松江店 CFPSongChiang",
-      "entrants": 8,
-      "cutSize": 0,
-      "placement": 4,
-      "members": [
-        {
-          "omnidexId": 15191,
-          "placement": 4
         }
       ]
     },
@@ -1488,40 +1437,6 @@
       ]
     },
     {
-      "eventId": 43047,
-      "name": "01/08 Online Event Leagues",
-      "date": "2026-01-08",
-      "category": "regular",
-      "online": true,
-      "host": "Fayble Online Events",
-      "entrants": 8,
-      "cutSize": 0,
-      "placement": 4,
-      "members": [
-        {
-          "omnidexId": 15191,
-          "placement": 4
-        }
-      ]
-    },
-    {
-      "eventId": 42794,
-      "name": "Manila Scrubbed out event",
-      "date": "2026-01-04",
-      "category": "regular",
-      "online": false,
-      "host": "Fayble International",
-      "entrants": 79,
-      "cutSize": 0,
-      "placement": 1,
-      "members": [
-        {
-          "omnidexId": 15191,
-          "placement": 1
-        }
-      ]
-    },
-    {
       "eventId": 42197,
       "name": "0104(日)永和豬豬玩具_下午1點_店冠賽",
       "date": "2026-01-04",
@@ -1623,23 +1538,6 @@
         {
           "omnidexId": 7352,
           "placement": 8
-        }
-      ]
-    },
-    {
-      "eventId": 42013,
-      "name": "12/26 Online Event Leagues",
-      "date": "2025-12-26",
-      "category": "regular",
-      "online": true,
-      "host": "Fayble Online Events",
-      "entrants": 24,
-      "cutSize": 0,
-      "placement": 4,
-      "members": [
-        {
-          "omnidexId": 3547,
-          "placement": 4
         }
       ]
     },
@@ -2281,27 +2179,6 @@
       ]
     },
     {
-      "eventId": 32669,
-      "name": "Taipei 101聯賽決賽",
-      "date": "2025-08-23",
-      "category": "regular",
-      "online": false,
-      "host": "Fayble International",
-      "entrants": 27,
-      "cutSize": 0,
-      "placement": 1,
-      "members": [
-        {
-          "omnidexId": 2455,
-          "placement": 1
-        },
-        {
-          "omnidexId": 7352,
-          "placement": 2
-        }
-      ]
-    },
-    {
       "eventId": 32591,
       "name": "家家美樂地  8月23日 Store Championship",
       "date": "2025-08-23",
@@ -2365,39 +2242,6 @@
       ]
     },
     {
-      "eventId": 28904,
-      "name": "0720(日)永和豬豬玩具_下午1點半_台北101夏季聯賽",
-      "date": "2025-07-20",
-      "category": "regular",
-      "online": false,
-      "host": "PiggyLand",
-      "entrants": 20,
-      "cutSize": 8,
-      "placement": 1,
-      "members": [
-        {
-          "omnidexId": 1226,
-          "placement": 1
-        },
-        {
-          "omnidexId": 15191,
-          "placement": 2
-        },
-        {
-          "omnidexId": 8054,
-          "placement": 4
-        },
-        {
-          "omnidexId": 9669,
-          "placement": 7
-        },
-        {
-          "omnidexId": 7352,
-          "placement": 8
-        }
-      ]
-    },
-    {
       "eventId": 27292,
       "name": "Ascent Worlds Path of Steel",
       "date": "2025-06-28",
@@ -2415,31 +2259,6 @@
         {
           "omnidexId": 839,
           "placement": 10
-        }
-      ]
-    },
-    {
-      "eventId": 27258,
-      "name": "東門艾客米101聯賽",
-      "date": "2025-06-22",
-      "category": "regular",
-      "online": false,
-      "host": "AKMIGAMES",
-      "entrants": 24,
-      "cutSize": 8,
-      "placement": 1,
-      "members": [
-        {
-          "omnidexId": 8054,
-          "placement": 1
-        },
-        {
-          "omnidexId": 9669,
-          "placement": 2
-        },
-        {
-          "omnidexId": 15191,
-          "placement": 3
         }
       ]
     },
@@ -2478,51 +2297,6 @@
         {
           "omnidexId": 2455,
           "placement": 3
-        }
-      ]
-    },
-    {
-      "eventId": 23650,
-      "name": "Grand Library League S3 Finals",
-      "date": "2025-06-07",
-      "category": "regular",
-      "online": false,
-      "host": "Fayble International",
-      "entrants": 90,
-      "cutSize": 32,
-      "placement": 6,
-      "members": [
-        {
-          "omnidexId": 8054,
-          "placement": 6
-        },
-        {
-          "omnidexId": 2455,
-          "placement": 7
-        },
-        {
-          "omnidexId": 15191,
-          "placement": 10
-        },
-        {
-          "omnidexId": 1226,
-          "placement": 11
-        },
-        {
-          "omnidexId": 12302,
-          "placement": 14
-        },
-        {
-          "omnidexId": 839,
-          "placement": 18
-        },
-        {
-          "omnidexId": 9134,
-          "placement": 23
-        },
-        {
-          "omnidexId": 13534,
-          "placement": 32
         }
       ]
     },
@@ -2963,23 +2737,6 @@
         {
           "omnidexId": 9134,
           "placement": 10
-        }
-      ]
-    },
-    {
-      "eventId": 20138,
-      "name": "Ascent Melbourne - I Scrubbed Out of Steel",
-      "date": "2025-03-01",
-      "category": "regular",
-      "online": false,
-      "host": "Illusive Tcg",
-      "entrants": 40,
-      "cutSize": 0,
-      "placement": 4,
-      "members": [
-        {
-          "omnidexId": 7086,
-          "placement": 4
         }
       ]
     },
@@ -3451,35 +3208,6 @@
       ]
     },
     {
-      "eventId": 8789,
-      "name": "Grand Library League S2 Finals",
-      "date": "2024-08-31",
-      "category": "regular",
-      "online": false,
-      "host": "Fayble International",
-      "entrants": 118,
-      "cutSize": 16,
-      "placement": 2,
-      "members": [
-        {
-          "omnidexId": 3547,
-          "placement": 2
-        },
-        {
-          "omnidexId": 1058,
-          "placement": 4
-        },
-        {
-          "omnidexId": 9669,
-          "placement": 5
-        },
-        {
-          "omnidexId": 1226,
-          "placement": 11
-        }
-      ]
-    },
-    {
       "eventId": 7297,
       "name": "北部地區賽",
       "date": "2024-08-24",
@@ -3492,23 +3220,6 @@
       "members": [
         {
           "omnidexId": 1226,
-          "placement": 3
-        }
-      ]
-    },
-    {
-      "eventId": 8804,
-      "name": "8/11 下午2點  GA 大圖書館盃_豬豬玩具",
-      "date": "2024-08-11",
-      "category": "regular",
-      "online": false,
-      "host": "PiggyLand",
-      "entrants": 21,
-      "cutSize": 4,
-      "placement": 3,
-      "members": [
-        {
-          "omnidexId": 7352,
           "placement": 3
         }
       ]
@@ -3767,23 +3478,6 @@
       ]
     },
     {
-      "eventId": 2855,
-      "name": "Grand Library Final",
-      "date": "2024-04-20",
-      "category": "regular",
-      "online": false,
-      "host": "Fayble International",
-      "entrants": 103,
-      "cutSize": 16,
-      "placement": 1,
-      "members": [
-        {
-          "omnidexId": 1226,
-          "placement": 1
-        }
-      ]
-    },
-    {
       "eventId": 1701,
       "name": "新莊貓GA店冠賽",
       "date": "2024-04-14",
@@ -3801,23 +3495,6 @@
         {
           "omnidexId": 1058,
           "placement": 2
-        }
-      ]
-    },
-    {
-      "eventId": 1832,
-      "name": "松江貓腳印 大圖書館盃",
-      "date": "2024-03-30",
-      "category": "regular",
-      "online": false,
-      "host": "貓腳印松江店 CFPSongChiang",
-      "entrants": 22,
-      "cutSize": 8,
-      "placement": 7,
-      "members": [
-        {
-          "omnidexId": 1226,
-          "placement": 7
         }
       ]
     },
