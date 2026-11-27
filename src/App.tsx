@@ -1,5 +1,7 @@
 import { MotionConfig } from 'framer-motion'
 import About from './components/About'
+import Achievements from './components/Achievements'
+import Events from './components/Events'
 import Footer from './components/Footer'
 import Hero from './components/Hero'
 import Navbar from './components/Navbar'
@@ -20,6 +22,10 @@ function App() {
         <About />
         <SectionDivider />
         <Roster />
+        <SectionDivider />
+        <Achievements />
+        <SectionDivider />
+        <Events />
         <SectionDivider />
       </main>
       <Footer />

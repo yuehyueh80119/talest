@@ -55,3 +55,39 @@ export interface ContactTopicOption {
   label: string
   description: string
 }
+
+/** Date written as 'YYYY-MM-DD' */
+export type DateString = `${number}-${number}-${number}`
+
+export type EventTier = 'ascent' | 'regional' | 'store' | 'online'
+
+export interface Achievement {
+  id: string
+  date: DateString
+  /** Tournament name */
+  event: string
+  tier: EventTier
+  location: string
+  /** Final rank: 1 = 冠軍, 2 = 亞軍 … */
+  placement: number
+  /** Number of entrants, if known */
+  entrants?: number
+  /** Handles of the TALEST players involved */
+  players: string[]
+}
+
+export type TeamEventType = 'tournament' | 'scrim' | 'community'
+
+export interface TeamEvent {
+  id: string
+  date: DateString
+  /** e.g. '13:00' */
+  time?: string
+  title: string
+  type: TeamEventType
+  location: string
+  /** Handles of the TALEST players taking part */
+  players?: string[]
+  /** Sign-up or details page */
+  link?: string
+}
