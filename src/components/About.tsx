@@ -8,7 +8,13 @@ function About() {
 
   return (
     <section id="about" className="relative scroll-mt-16 py-24">
-      <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
+      {/* Phones: heading, photos, text. Desktop: photos on the left spanning both rows,
+          heading and text on the right, meeting at the middle. */}
+      <div className="mx-auto grid max-w-7xl gap-8 px-6 lg:grid-cols-2 lg:gap-x-16 lg:gap-y-0 lg:px-8">
+        <div className="lg:col-start-2 lg:row-start-1 lg:self-end">
+          <SectionHeading eyebrow={eyebrow} title={title} align="left" />
+        </div>
+
         {/* Image: slides in from the fire side with a light sweep. Only opacity and transforms
             are animated, so the photos stay visible even if the animation doesn't run. */}
         <motion.div
@@ -16,7 +22,7 @@ function About() {
           whileInView={{ opacity: 1, x: 0, rotate: 0 }}
           viewport={{ once: true, amount: 0.1 }}
           transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-          className="relative"
+          className="relative lg:col-start-1 lg:row-span-2 lg:row-start-1 lg:self-center"
         >
           <div
             aria-hidden
@@ -35,19 +41,16 @@ function About() {
           </div>
         </motion.div>
 
-        {/* Text */}
-        <div>
-          <SectionHeading eyebrow={eyebrow} title={title} align="left" />
-          <motion.p
-            initial={{ opacity: 0, y: 24 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '0px 0px -40px 0px' }}
-            transition={{ duration: 0.5, delay: 0.2 }}
-            className="mt-8 text-lg leading-loose text-text-muted"
-          >
-            {body}
-          </motion.p>
-        </div>
+        {/* Body text: under the photos on phones, under the heading in the right column on desktop */}
+        <motion.p
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: '0px 0px -40px 0px' }}
+          transition={{ duration: 0.5, delay: 0.2 }}
+          className="text-lg leading-loose text-text-muted lg:col-start-2 lg:row-start-2 lg:mt-8 lg:self-start"
+        >
+          {body}
+        </motion.p>
       </div>
     </section>
   )
