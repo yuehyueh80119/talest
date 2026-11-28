@@ -1,8 +1,9 @@
 import { motion, useReducedMotion, type Variants } from 'framer-motion'
-import { RotateCw, Swords, TrendingUp, Trophy, UserRound } from 'lucide-react'
+import { Crown, Medal, RotateCw, Swords, Trophy, UserRound } from 'lucide-react'
 import { useState } from 'react'
 import type { Player } from '../types'
-import { playerSummary } from '../utils/results'
+import { ordinal, tierLabels } from '../utils/format'
+import { playerHighlights, playerSummary } from '../utils/results'
 import { ArtWindow, CardFrame, CornerBadge, NamePlate, TypeLine } from './CardParts'
 import { elementThemes } from './elementThemes'
 
@@ -21,6 +22,7 @@ function RosterCard({ player, number }: RosterCardProps) {
   const [isFlipped, setIsFlipped] = useState(false)
   const theme = elementThemes[player.element]
   const summary = playerSummary(player.omnidexId)
+  const highlights = playerHighlights(player.omnidexId, 3)
   const winRate = summary?.winRate ?? player.winRate
   const matches = summary?.matches ?? player.matches
   const badge = <CornerBadge top="No." bottom={String(number).padStart(2, '0')} />
@@ -118,7 +120,8 @@ function RosterCard({ player, number }: RosterCardProps) {
               {[
                 { label: 'Win Rate', icon: Trophy, value: formatStat(winRate, '%'), accent: true },
                 { label: 'Matches', icon: Swords, value: formatStat(matches), accent: false },
-                { label: 'Elo', icon: TrendingUp, value: formatStat(summary?.elo ?? null), accent: false },
+                // Global rank: no data source yet, so it shows a dash until the sync stores one
+                { label: 'Rank', icon: Medal, value: formatStat(null), accent: false },
               ].map((stat) => (
                 <div
                   key={stat.label}
@@ -144,12 +147,48 @@ function RosterCard({ player, number }: RosterCardProps) {
               </p>
             )}
 
-            {/* Bio */}
+            {/* Highlights from the results sync; falls back to the bio when there are none */}
             <div className="min-h-0 flex-1 overflow-hidden rounded-sm border border-frame-dark bg-parchment px-2.5 py-2 text-parchment-ink shadow-[inset_0_0_12px_rgb(120_100_70/0.18)]">
               <p className="font-serif text-[10px] font-semibold tracking-wider text-parchment-ink/60">
-                Profile
+                {highlights ? 'Highlights' : 'Profile'}
               </p>
-              <p className="mt-1 text-sm leading-relaxed">{player.bio ?? '—'}</p>
+              {highlights ? (
+                <>
+                  <p className="mt-1 flex items-center gap-3 font-display text-sm font-bold">
+                    <span className="inline-flex items-center gap-1">
+                      <Crown className="size-3.5 text-[#a07a2c]" />
+                      {highlights.titles}× Champion
+                    </span>
+                    <span className="inline-flex items-center gap-1">
+                      <Swords className="size-3.5 text-parchment-ink/60" />
+                      {highlights.topCuts} {highlights.topCuts === 1 ? 'Top Cut' : 'Top Cuts'}
+                    </span>
+                  </p>
+                  <ul className="mt-2 space-y-2 border-t border-parchment-ink/15 pt-2">
+                    {highlights.best.map((finish) => (
+                      <li key={`${finish.date}-${finish.event}`} className="flex items-start gap-2">
+                        <span
+                          className={`w-9 shrink-0 font-display text-base leading-tight font-bold ${
+                            finish.placement === 1 ? 'text-[#a07a2c]' : 'text-parchment-ink'
+                          }`}
+                        >
+                          {ordinal(finish.placement)}
+                        </span>
+                        <span className="min-w-0">
+                          <span className="block truncate font-serif text-xs leading-tight font-semibold">
+                            {finish.event}
+                          </span>
+                          <span className="block text-[10px] text-parchment-ink/60">
+                            {tierLabels[finish.tier]} · {finish.entrants} players
+                          </span>
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </>
+              ) : (
+                <p className="mt-1 text-sm leading-relaxed">{player.bio ?? '—'}</p>
+              )}
             </div>
 
             <p className="flex items-center justify-center gap-1.5 pb-0.5 font-serif text-[10px] tracking-[0.2em] text-frame/70">
