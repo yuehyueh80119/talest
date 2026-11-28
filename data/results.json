@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T19:57:18.139Z",
+  "updatedAt": "2026-11-28T19:49:07.313Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -6832,6 +6832,23 @@
       "country": "TW",
       "events": [
         {
+          "eventId": 70148,
+          "name": "1128",
+          "date": "2026-11-28",
+          "category": "regular",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 8,
+          "cutSize": 0,
+          "placement": 5,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1468
+        },
+        {
           "eventId": 67176,
           "name": "Ascent Osaka",
           "date": "2026-10-31",
@@ -9759,6 +9776,40 @@
       "username": "Yueh",
       "country": "TW",
       "events": [
+        {
+          "eventId": 70329,
+          "name": "8號積分",
+          "date": "2026-11-28",
+          "category": "regular",
+          "online": false,
+          "host": "Card House No. 8",
+          "country": "TW",
+          "entrants": 5,
+          "cutSize": 0,
+          "placement": 1,
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1482
+        },
+        {
+          "eventId": 70136,
+          "name": "進階挑戰賽(｡ì _ í｡)",
+          "date": "2026-11-28",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印松江店 CFPSongChiang",
+          "country": "TW",
+          "entrants": 11,
+          "cutSize": 4,
+          "placement": 1,
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1482
+        },
         {
           "eventId": 68718,
           "name": "放課後店冠賽",
