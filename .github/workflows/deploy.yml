@@ -1,0 +1,61 @@
+name: Deploy to GitHub Pages
+
+on:
+  # Any change merged or pushed to main
+  push:
+    branches: [main]
+  # The daily results sync pushes with GITHUB_TOKEN, which does not trigger `push` workflows,
+  # so redeploy whenever that sync finishes too.
+  workflow_run:
+    workflows: ['Sync tournament results']
+    types: [completed]
+    branches: [main]
+  # "Run workflow" button on the Actions tab
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+# One deployment at a time; a newer run replaces one that is still waiting.
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    # After a sync, only deploy if the sync itself succeeded
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Default branch head, so a deploy after a sync includes the sync's new commit
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
