@@ -6,14 +6,41 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Fonts load without blocking: the page (and its script) doesn't wait on Google's
+         stylesheet; text shows in a fallback font first and swaps when the fonts arrive. -->
     <link
       href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Noto+Sans:wght@400;500;700&family=Oxanium:wght@400;600;700&display=swap"
       rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
     />
+    <noscript>
+      <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Noto+Sans:wght@400;500;700&family=Oxanium:wght@400;600;700&display=swap"
+        rel="stylesheet"
+      />
+    </noscript>
+    <meta name="theme-color" content="#0b1320" />
     <title>TALEST</title>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- Splash shown until the app's script runs; React replaces it on its first render.
+         Inline styles only, so it shows even before the stylesheet arrives. -->
+    <div id="root">
+      <div
+        style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;background:#0b1320;font-family:Georgia,serif"
+      >
+        <div style="font-size:30px;font-weight:700;letter-spacing:0.2em">
+          <span style="color:#f97316">TAL</span><span style="color:#38bdf8">EST</span>
+        </div>
+        <div class="splash-bar"></div>
+      </div>
+      <style>
+        .splash-bar { width: 120px; height: 2px; background: linear-gradient(90deg, transparent, #c9a86a, transparent); background-size: 200% 100%; animation: splash 1.2s linear infinite; }
+        @keyframes splash { from { background-position: 100% 0 } to { background-position: -100% 0 } }
+        @media (prefers-reduced-motion: reduce) { .splash-bar { animation: none } }
+      </style>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
