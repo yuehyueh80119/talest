@@ -5,9 +5,6 @@ import type { Player } from '../types'
 import RosterCard from './RosterCard'
 import SectionHeading from './SectionHeading'
 
-/** Each player's No. badge: their place in roster.ts, the same at every screen width. */
-const rosterNumbers = new Map(roster.map((player, index) => [player.id, index + 1]))
-
 /** Cards per row at the current width, matching the list's Tailwind classes below. */
 const columnQueries = [
   { query: '(min-width: 1024px)', columns: 4 }, // lg
@@ -50,6 +47,12 @@ const checkerboard = (players: Player[], columns: number): Player[] => {
     return (preferred.shift() ?? other.shift()) as Player
   })
 }
+
+/**
+ * Each player's No. badge: their spot in the desktop (4-column) layout, read left to right,
+ * so the desktop grid counts 01, 02, 03 … The same numbers are used at every screen width.
+ */
+const rosterNumbers = new Map(checkerboard(roster, 4).map((player, index) => [player.id, index + 1]))
 
 function Roster() {
   const columns = useColumns()
