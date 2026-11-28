@@ -45,7 +45,7 @@ type Side = 'fire' | 'ice'
 const ORBIT: Side[] = Array.from({ length: 6 }, (_, i) => (i % 2 === 0 ? 'fire' : 'ice'))
 
 /** Orbit shape, in % of the emblem box: a tilted ellipse seen slightly from above. */
-const ORBIT_PERIOD = 24_000 // ms per lap
+const ORBIT_PERIOD = 32_000 // ms per lap
 const ORBIT_RX = 44 // horizontal radius
 const ORBIT_RY = 24 // vertical radius (the tilt)
 const ORBIT_CY = 52 // centre height
