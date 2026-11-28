@@ -1,14 +1,7 @@
 import { motion } from 'framer-motion'
-import { ImageIcon } from 'lucide-react'
 import { aboutContent } from '../data/about'
+import AboutCarousel from './AboutCarousel'
 import SectionHeading from './SectionHeading'
-
-// Loads src/assets/about.(jpg|jpeg|png|webp) if present; otherwise shows a placeholder frame.
-const imageModules = import.meta.glob<string>('../assets/about.{jpg,jpeg,png,webp}', {
-  eager: true,
-  import: 'default',
-})
-const aboutImage: string | undefined = Object.values(imageModules)[0]
 
 function About() {
   const { eyebrow, title, body, imageAlt } = aboutContent
@@ -16,29 +9,29 @@ function About() {
   return (
     <section id="about" className="relative scroll-mt-16 py-24">
       <div className="mx-auto grid max-w-7xl items-center gap-12 px-6 lg:grid-cols-2 lg:gap-16 lg:px-8">
-        {/* Image: diagonal wipe from the fire corner */}
+        {/* Image: slides in from the fire side with a light sweep. Only opacity and transforms
+            are animated, so the photos stay visible even if the animation doesn't run. */}
         <motion.div
-          initial={{ clipPath: 'polygon(0 0, 0 0, 0 0, 0 0)', scale: 1.05 }}
-          whileInView={{ clipPath: 'polygon(-20% -20%, 140% -20%, 120% 120%, -40% 120%)', scale: 1 }}
-          viewport={{ once: true, margin: '-80px' }}
-          transition={{ duration: 1.1, ease: [0.65, 0, 0.35, 1] }}
+          initial={{ opacity: 0, x: -48, rotate: -2 }}
+          whileInView={{ opacity: 1, x: 0, rotate: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
           className="relative"
         >
           <div
             aria-hidden
             className="absolute -inset-3 rounded-xl bg-linear-to-br from-accent-fire/25 via-gilt/10 to-accent-ice/25 blur-2xl"
           />
-          <div className="relative rounded-[12px] bg-linear-to-br from-frame-light via-frame to-frame-dark p-[5px] shadow-[inset_0_1px_0_rgb(255_255_255/0.6)]">
-            <div className="aspect-[4/3] overflow-hidden rounded-[8px] bg-bg-secondary ring-1 ring-gilt/70 ring-inset">
-              {aboutImage ? (
-                <img src={aboutImage} alt={imageAlt} className="size-full object-cover" />
-              ) : (
-                <div className="flex size-full flex-col items-center justify-center gap-3 text-text-muted">
-                  <ImageIcon className="size-12 opacity-50" />
-                  <span className="font-serif text-sm tracking-widest">戰隊照片</span>
-                </div>
-              )}
-            </div>
+          <div className="relative overflow-hidden rounded-[12px] bg-linear-to-br from-frame-light via-frame to-frame-dark p-[5px] shadow-[inset_0_1px_0_rgb(255_255_255/0.6)]">
+            <AboutCarousel alt={imageAlt} />
+            <motion.div
+              aria-hidden
+              initial={{ x: '-120%' }}
+              whileInView={{ x: '120%' }}
+              viewport={{ once: true, amount: 0.2 }}
+              transition={{ duration: 1.1, delay: 0.3, ease: 'easeOut' }}
+              className="pointer-events-none absolute inset-0 -skew-x-12 bg-linear-to-r from-transparent via-white/20 to-transparent"
+            />
           </div>
         </motion.div>
 
