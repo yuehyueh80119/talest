@@ -48,8 +48,8 @@ function RosterCard({ player, number }: RosterCardProps) {
       type="button"
       onClick={() => setIsFlipped((flipped) => !flipped)}
       aria-pressed={isFlipped}
-      aria-label={`${player.handle}，${theme.label}-${player.role}。${
-        isFlipped ? '點擊翻回正面' : '點擊翻面查看選手資料'
+      aria-label={`${player.handle}, ${theme.label} ${player.role}. ${
+        isFlipped ? 'Tap to flip back' : 'Tap to flip and see player stats'
       }`}
       variants={cardVariants}
       initial="rest"
@@ -93,7 +93,7 @@ function RosterCard({ player, number }: RosterCardProps) {
 
             <p className="flex items-center justify-center gap-1.5 pb-0.5 font-serif text-[10px] tracking-[0.2em] text-frame/70">
               <RotateCw className="size-3" />
-              點擊翻面
+              Tap to flip
             </p>
 
             {/* Light sweep on hover */}
@@ -116,8 +116,8 @@ function RosterCard({ player, number }: RosterCardProps) {
             {/* Record: from the Omnidex sync when the player has an omnidexId, else the roster fields */}
             <div className="grid grid-cols-3 gap-1.5">
               {[
-                { label: '勝率', icon: Trophy, value: formatStat(winRate, '%'), accent: true },
-                { label: '對戰場次', icon: Swords, value: formatStat(matches), accent: false },
+                { label: 'Win Rate', icon: Trophy, value: formatStat(winRate, '%'), accent: true },
+                { label: 'Matches', icon: Swords, value: formatStat(matches), accent: false },
                 { label: 'Elo', icon: TrendingUp, value: formatStat(summary?.elo ?? null), accent: false },
               ].map((stat) => (
                 <div
@@ -140,7 +140,7 @@ function RosterCard({ player, number }: RosterCardProps) {
             </div>
             {summary && (
               <p className="text-center font-display text-[10px] tracking-wide text-text-muted">
-                {summary.wins} 勝 {summary.losses} 敗 {summary.ties} 和 · {summary.events} 場賽事
+                {summary.wins}W {summary.losses}L {summary.ties}D · {summary.events} events
               </p>
             )}
 
@@ -154,7 +154,7 @@ function RosterCard({ player, number }: RosterCardProps) {
 
             <p className="flex items-center justify-center gap-1.5 pb-0.5 font-serif text-[10px] tracking-[0.2em] text-frame/70">
               <RotateCw className="size-3" />
-              點擊翻回
+              Tap to flip back
             </p>
           </CardFrame>
         </div>

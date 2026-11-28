@@ -53,7 +53,7 @@ export function allAchievements(): Achievement[] {
     date: result.date as DateString,
     event: result.name,
     tier: result.category,
-    location: result.online ? '線上' : result.host,
+    location: result.online ? 'Online' : result.host,
     placement: result.placement,
     entrants: result.entrants,
     players: result.members.map((m) => handleFor(m.omnidexId)),
@@ -81,7 +81,7 @@ export function allUpcomingEvents(): TeamEvent[] {
       time: `${pad(start.getHours())}:${pad(start.getMinutes())}`,
       title: event.name,
       type: 'tournament',
-      location: event.online ? '線上' : event.host,
+      location: event.online ? 'Online' : event.host,
       players: event.members.map(handleFor),
     }
   })

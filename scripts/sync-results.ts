@@ -152,7 +152,7 @@ const MAJOR_CATEGORIES = new Set<EventTier>(['regionals', 'ascent', 'nationals',
 /**
  * Categories left out of everything the site shows (totals, win rate, notable finishes, schedule).
  * They are still stored in data/results.json, so removing an entry here brings them back.
- * 'regular' = 一般賽: casual / practice events.
+ * 'regular' = casual events: / practice events.
  */
 const EXCLUDED_CATEGORIES = new Set<EventTier>(['regular'])
 

@@ -14,7 +14,7 @@ export interface ElementTheme {
 
 export const elementThemes: Record<CardElement, ElementTheme> = {
   fire: {
-    label: '火屬性',
+    label: 'Fire',
     english: 'Fire',
     icon: Flame,
     orb: 'from-amber-300 via-accent-fire to-accent-fire-deep',
@@ -23,7 +23,7 @@ export const elementThemes: Record<CardElement, ElementTheme> = {
     glow: '249 115 22',
   },
   ice: {
-    label: '冰屬性',
+    label: 'Ice',
     english: 'Ice',
     icon: Snowflake,
     orb: 'from-sky-100 via-accent-ice to-accent-ice-deep',

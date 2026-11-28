@@ -28,7 +28,7 @@ export interface Player {
   /** In-game handle shown on the card */
   handle: string
   element: CardElement
-  /** e.g. 快攻手, 控制大師 */
+  /** e.g. Aggro Specialist, Control Master */
   role: string
   /** Path to the player's photo; leave undefined to show the placeholder frame */
   photo?: string
@@ -80,7 +80,7 @@ export interface Achievement {
   event: string
   tier: EventTier
   location: string
-  /** Final rank: 1 = 冠軍, 2 = 亞軍 … */
+  /** Final rank: 1 = Champion, 2 = Runner-up … */
   placement: number
   /** Number of entrants, if known */
   entrants?: number

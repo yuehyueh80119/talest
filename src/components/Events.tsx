@@ -28,7 +28,7 @@ const typeStyles: Record<TeamEventType, { icon: LucideIcon; tag: string; accent:
   },
 }
 
-const countdownLabel = (days: number) => (days === 0 ? '今天' : days === 1 ? '明天' : `${days} 天後`)
+const countdownLabel = (days: number) => (days === 0 ? 'Today' : days === 1 ? 'Tomorrow' : `In ${days} days`)
 
 function EventCard({ event, isNext }: { event: TeamEvent; isNext: boolean }) {
   const { month, day, weekday, year } = dateParts(event.date)
@@ -107,7 +107,7 @@ function EventCard({ event, isNext }: { event: TeamEvent; isNext: boolean }) {
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 font-serif text-xs font-semibold text-gilt transition hover:text-text-main"
                 >
-                  賽事資訊
+                  Event Info
                   <ArrowUpRight className="size-3.5" />
                 </a>
               )}
@@ -123,12 +123,12 @@ function Events() {
   return (
     <section id="events" className="relative scroll-mt-16 py-24">
       <div className="mx-auto max-w-6xl px-6 lg:px-8">
-        <SectionHeading eyebrow="SCHEDULE" title="近期賽程與活動" />
+        <SectionHeading eyebrow="SCHEDULE" title="Upcoming Events" />
 
         {upcoming.length === 0 ? (
           <div className="mx-auto mt-12 flex max-w-md flex-col items-center gap-3 rounded-sm border border-dashed border-frame/25 px-6 py-12 text-center text-text-muted">
             <CalendarX className="size-8 opacity-60" />
-            <p className="font-serif">目前沒有排定的賽程，敬請期待。</p>
+            <p className="font-serif">No events scheduled yet. Stay tuned.</p>
           </div>
         ) : (
           <ul className="mt-12 grid gap-5 md:grid-cols-2">

@@ -13,11 +13,11 @@ const sorted = [...achievements].sort(
 )
 
 const stats: { label: string; value: number; icon: LucideIcon }[] = [
-  { label: '冠軍', value: achievements.filter((a) => a.placement === 1).length, icon: Crown },
-  { label: '進入決賽', value: achievements.filter((a) => a.madeCut).length, icon: Swords },
-  { label: '入賞紀錄', value: achievements.length, icon: Trophy },
+  { label: 'Titles', value: achievements.filter((a) => a.placement === 1).length, icon: Crown },
+  { label: 'Top Cuts', value: achievements.filter((a) => a.madeCut).length, icon: Swords },
+  { label: 'Top Finishes', value: achievements.length, icon: Trophy },
   {
-    label: '入賞選手',
+    label: 'Placing Players',
     value: new Set(achievements.flatMap((a) => a.players)).size,
     icon: Users,
   },
@@ -29,11 +29,11 @@ interface MedalStyle {
   glow: string
 }
 
-/** How many timeline entries show before "顯示全部". */
+/** How many timeline entries show before "Show all". */
 const INITIAL_COUNT = 8
 
 const updatedLabel = resultsUpdatedAt
-  ? new Date(resultsUpdatedAt).toLocaleDateString('zh-TW', { year: 'numeric', month: 'long', day: 'numeric' })
+  ? new Date(resultsUpdatedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
   : null
 
 const medalStyle = (placement: number): MedalStyle => {
@@ -87,14 +87,14 @@ function AchievementCard({ item }: { item: Achievement }) {
           <div className="min-w-0 flex-1">
             <div className="flex flex-wrap items-center gap-2">
               <span className={`font-serif text-lg font-bold ${style.text}`}>
-                {item.placement > 16 ? `第 ${item.placement} 名` : placementLabel(item.placement)}
+                {placementLabel(item.placement)}
               </span>
               <span className="rounded-sm border border-gilt/40 px-1.5 py-0.5 font-serif text-[10px] tracking-wider text-gilt">
                 {tierLabels[item.tier]}
               </span>
               {item.madeCut && item.placement !== 1 && (
                 <span className="rounded-sm bg-accent-fire/15 px-1.5 py-0.5 font-serif text-[10px] font-semibold tracking-wider text-accent-fire">
-                  進入決賽
+                  Top Cut
                 </span>
               )}
             </div>
@@ -104,7 +104,7 @@ function AchievementCard({ item }: { item: Achievement }) {
             <p className="mt-1 font-display text-xs tracking-wide text-text-muted">
               <span className="md:hidden">{formatDate(item.date)} · </span>
               {item.location}
-              {item.entrants ? ` · ${item.entrants} 人參賽` : ''}
+              {item.entrants ? ` · ${item.entrants} players` : ''}
             </p>
           </div>
         </div>
@@ -120,7 +120,7 @@ function AchievementCard({ item }: { item: Achievement }) {
                 {player}
                 {own !== undefined && (
                   <span className={`font-serif ${own === item.placement ? style.text : 'text-text-muted'}`}>
-                    · {own > 16 ? `第 ${own} 名` : placementLabel(own)}
+                    · {placementLabel(own)}
                   </span>
                 )}
               </span>
@@ -144,7 +144,7 @@ function Achievements() {
   return (
     <section id="achievements" className="relative scroll-mt-16 overflow-x-clip py-24">
       <div className="mx-auto max-w-5xl px-6 lg:px-8">
-        <SectionHeading eyebrow="ACHIEVEMENTS" title="戰隊戰績" />
+        <SectionHeading eyebrow="ACHIEVEMENTS" title="Team Results" />
 
         {/* Stats strip, counted from the records below */}
         <ul className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4">
@@ -171,12 +171,12 @@ function Achievements() {
         <p className="mt-4 flex items-center justify-center gap-1.5 text-xs text-text-muted">
           <RefreshCw className="size-3" />
           {updatedLabel
-            ? `賽事結果來自 Grand Archive Omnidex，每日自動更新（最後更新：${updatedLabel}）`
-            : '賽事結果來自 Grand Archive Omnidex，每日自動更新'}
+            ? `Results from Grand Archive Omnidex, updated daily (last updated ${updatedLabel})`
+            : 'Results from Grand Archive Omnidex, updated daily'}
         </p>
 
         {sorted.length === 0 && (
-          <p className="mt-16 text-center font-serif text-text-muted">尚無入賞紀錄。</p>
+          <p className="mt-16 text-center font-serif text-text-muted">No top finishes yet.</p>
         )}
 
         {/* Timeline: line on the left on phones, centred with alternating cards on desktop */}
@@ -237,7 +237,7 @@ function Achievements() {
               onClick={() => setShowAll((value) => !value)}
               className="inline-flex items-center gap-1.5 rounded-sm border border-frame/40 bg-linear-to-b from-[#3a3d46] to-[#23252c] px-5 py-2 font-serif text-sm font-semibold text-text-main transition hover:border-frame"
             >
-              {showAll ? '收合' : `顯示全部 ${sorted.length} 筆`}
+              {showAll ? 'Show less' : `Show all ${sorted.length}`}
               <ChevronDown className={`size-4 transition-transform ${showAll ? 'rotate-180' : ''}`} />
             </button>
           </div>

@@ -30,7 +30,7 @@ function Navbar() {
       }`}
     >
       <nav className="mx-auto flex h-16 max-w-7xl items-center justify-between px-6 lg:px-8">
-        <a href="#top" aria-label="TALEST 首頁" onClick={close}>
+        <a href="#top" aria-label="TALEST home" onClick={close}>
           <Logo className="h-11 sm:h-12" />
         </a>
 
@@ -75,7 +75,7 @@ function Navbar() {
         <button
           type="button"
           className="rounded-md p-2 text-text-main md:hidden"
-          aria-label={isOpen ? '關閉選單' : '開啟選單'}
+          aria-label={isOpen ? 'Close menu' : 'Open menu'}
           aria-expanded={isOpen}
           onClick={() => setIsOpen((open) => !open)}
         >
