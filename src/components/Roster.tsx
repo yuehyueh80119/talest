@@ -1,24 +1,57 @@
 import { motion } from 'framer-motion'
+import { useEffect, useMemo, useState } from 'react'
 import { roster } from '../data/roster'
 import type { Player } from '../types'
 import RosterCard from './RosterCard'
 import SectionHeading from './SectionHeading'
 
-/**
- * Fire, ice, fire, ice … Each element keeps its order from roster.ts; if one side runs
- * out, the rest of the other side follows at the end.
- */
-const alternateElements = (players: Player[]): Player[] => {
-  const fire = players.filter((player) => player.element === 'fire')
-  const ice = players.filter((player) => player.element === 'ice')
-  return Array.from({ length: Math.max(fire.length, ice.length) }, (_, i) => [fire[i], ice[i]])
-    .flat()
-    .filter((player): player is Player => player !== undefined)
+/** Cards per row at the current width, matching the list's Tailwind classes below. */
+const columnQueries = [
+  { query: '(min-width: 1024px)', columns: 4 }, // lg
+  { query: '(min-width: 640px)', columns: 2 }, // sm
+]
+const readColumns = () =>
+  typeof window === 'undefined'
+    ? 4
+    : (columnQueries.find(({ query }) => window.matchMedia(query).matches)?.columns ?? 1)
+
+function useColumns() {
+  const [columns, setColumns] = useState(readColumns)
+  useEffect(() => {
+    const lists = columnQueries.map(({ query }) => window.matchMedia(query))
+    const update = () => setColumns(readColumns())
+    lists.forEach((list) => list.addEventListener('change', update))
+    return () => lists.forEach((list) => list.removeEventListener('change', update))
+  }, [])
+  return columns
 }
 
-const orderedRoster = alternateElements(roster)
+/**
+ * Lays fire and ice out as a checkerboard for the given number of columns (on a single
+ * swipe row that is simply fire, ice, fire …). Each element keeps its order from roster.ts;
+ * if one side runs out, the other fills the remaining spots. The last row is centred on the
+ * page, so its cells are shifted by the empty space on either side.
+ */
+const checkerboard = (players: Player[], columns: number): Player[] => {
+  const fire = players.filter((player) => player.element === 'fire')
+  const ice = players.filter((player) => player.element === 'ice')
+  const lastRow = Math.floor((players.length - 1) / columns)
+  const lastRowCount = players.length - lastRow * columns
+  const lastRowOffset = Math.floor((columns - lastRowCount) / 2)
+
+  return players.map((_, index) => {
+    const row = Math.floor(index / columns)
+    const column = (index % columns) + (row === lastRow ? lastRowOffset : 0)
+    const wantFire = columns === 1 ? index % 2 === 0 : (row + column) % 2 === 0
+    const [preferred, other] = wantFire ? [fire, ice] : [ice, fire]
+    return (preferred.shift() ?? other.shift()) as Player
+  })
+}
 
 function Roster() {
+  const columns = useColumns()
+  const orderedRoster = useMemo(() => checkerboard(roster, columns), [columns])
+
   return (
     <section id="members" className="relative scroll-mt-16 py-24">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
