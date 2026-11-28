@@ -3,11 +3,11 @@ import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
-export default defineConfig(({ command }) => ({
-  // GitHub Pages serves the site from https://yuehyueh80119.github.io/talest/, so production
-  // builds load their files from /talest/. The dev server stays at /. With a custom domain,
-  // set this back to '/'.
-  base: command === 'build' ? '/talest/' : '/',
+export default defineConfig({
+  // The site is served from the root of its custom domain (set in Settings → Pages), so files
+  // load from '/'. Without a custom domain, GitHub Pages serves it from /talest/ instead and
+  // this would need to be '/talest/' for production builds.
+  base: '/',
   plugins: [react(), tailwindcss()],
   build: {
     rolldownOptions: {
@@ -20,4 +20,4 @@ export default defineConfig(({ command }) => ({
       },
     },
   },
-}))
+})
