@@ -2,7 +2,7 @@ import { motion, useScroll, useTransform, type MotionValue } from 'framer-motion
 import { ArrowRight, Users } from 'lucide-react'
 import { useRef } from 'react'
 import { heroContent } from '../data/hero'
-import HonorCard from './HonorCard'
+import HeroEmblem from './HeroEmblem'
 
 function HeroBackground({ glowY }: { glowY: MotionValue<number> }) {
   return (
@@ -28,10 +28,6 @@ function HeroBackground({ glowY }: { glowY: MotionValue<number> }) {
             'radial-gradient(ellipse 70% 60% at 50% 45%, black 40%, transparent 100%)',
         }}
       />
-      {/* Arcane rings behind the card */}
-      <div className="absolute right-[8%] top-1/2 hidden size-[34rem] -translate-y-1/2 rounded-full border border-gilt/15 lg:block" />
-      <div className="absolute right-[12%] top-1/2 hidden size-[26rem] -translate-y-1/2 rounded-full border border-dashed border-frame/15 lg:block" />
-      <div className="absolute right-[15.5%] top-1/2 hidden size-[20rem] -translate-y-1/2 rotate-45 border border-gilt/10 lg:block" />
       {/* Fade into the next section */}
       <div className="absolute inset-x-0 bottom-0 h-40 bg-linear-to-b from-transparent to-bg-primary" />
     </div>
@@ -129,7 +125,7 @@ function Hero() {
           className="flex justify-center"
         >
           <motion.div style={{ y: cardY, rotate: cardRotate, opacity: fade }}>
-            <HonorCard />
+            <HeroEmblem />
           </motion.div>
         </motion.div>
       </div>
