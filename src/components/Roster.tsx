@@ -27,10 +27,11 @@ function Roster() {
               // position; the flip-in runs on the inner div through variants.
               <motion.li
                 key={player.id}
+                id={`member-${player.id}`}
                 initial="hidden"
                 whileInView="shown"
                 viewport={{ once: true, margin: '-40px 0px' }}
-                className="w-[72vw] max-w-[300px] shrink-0 snap-center [perspective:1400px] sm:w-[calc(50%-12px)] sm:max-w-none lg:w-[calc(25%-18px)]"
+                className="w-[72vw] max-w-[300px] shrink-0 scroll-mt-24 snap-center [perspective:1400px] sm:w-[calc(50%-12px)] sm:max-w-none lg:w-[calc(25%-18px)]"
               >
                 <motion.div
                   variants={{

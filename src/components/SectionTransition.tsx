@@ -60,7 +60,10 @@ function SectionTransition() {
     return () => document.removeEventListener('click', onClick)
   }, [reduceMotion])
 
-  const label = target ? (sectionLabels[target] ?? '') : ''
+  // Links to one member's card (#member-…) land inside 核心成員
+  const label = target
+    ? (sectionLabels[target] ?? (target.startsWith('member-') ? sectionLabels.members : ''))
+    : ''
 
   return (
     <AnimatePresence onExitComplete={() => (isBusy.current = false)}>

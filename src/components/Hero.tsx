@@ -2,7 +2,7 @@ import { motion, useScroll, useTransform, type MotionValue } from 'framer-motion
 import { ArrowRight, Users } from 'lucide-react'
 import { useRef } from 'react'
 import { heroContent } from '../data/hero'
-import HonorCard from './HonorCard'
+import HeroDeck from './HeroDeck'
 
 function HeroBackground({ glowY }: { glowY: MotionValue<number> }) {
   return (
@@ -129,7 +129,7 @@ function Hero() {
           className="flex justify-center"
         >
           <motion.div style={{ y: cardY, rotate: cardRotate, opacity: fade }}>
-            <HonorCard />
+            <HeroDeck />
           </motion.div>
         </motion.div>
       </div>
