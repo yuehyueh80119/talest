@@ -13,7 +13,7 @@ const sorted = [...achievements].sort(
 )
 
 const stats: { label: string; value: number; icon: LucideIcon }[] = [
-  { label: 'Titles', value: achievements.filter((a) => a.placement === 1).length, icon: Crown },
+  { label: 'Champion', value: achievements.filter((a) => a.placement === 1).length, icon: Crown },
   { label: 'Top Cuts', value: achievements.filter((a) => a.madeCut).length, icon: Swords },
   { label: 'Top Finishes', value: achievements.length, icon: Trophy },
 ]

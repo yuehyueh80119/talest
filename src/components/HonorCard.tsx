@@ -56,7 +56,7 @@ function HonorCard() {
   const team = teamSummary()
   const stats = honorCard.stats.map((stat) => {
     if (team.matches === 0) return stat
-    if (stat.label === 'Titles') return { ...stat, value: String(team.titles) }
+    if (stat.label === 'Champion') return { ...stat, value: String(team.titles) }
     if (stat.label === 'Win Rate') return { ...stat, value: `${team.winRate}%` }
     return stat
   })

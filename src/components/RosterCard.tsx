@@ -157,7 +157,7 @@ function RosterCard({ player, number }: RosterCardProps) {
                   <p className="mt-1 flex items-center gap-3 font-display text-sm font-bold">
                     <span className="inline-flex items-center gap-1">
                       <Crown className="size-3.5 text-[#a07a2c]" />
-                      {highlights.titles} {highlights.titles === 1 ? 'Title' : 'Titles'}
+                      {highlights.titles}× Champion
                     </span>
                     <span className="inline-flex items-center gap-1">
                       <Swords className="size-3.5 text-parchment-ink/60" />
