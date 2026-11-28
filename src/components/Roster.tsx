@@ -1,7 +1,22 @@
 import { motion } from 'framer-motion'
 import { roster } from '../data/roster'
+import type { Player } from '../types'
 import RosterCard from './RosterCard'
 import SectionHeading from './SectionHeading'
+
+/**
+ * Fire, ice, fire, ice … Each element keeps its order from roster.ts; if one side runs
+ * out, the rest of the other side follows at the end.
+ */
+const alternateElements = (players: Player[]): Player[] => {
+  const fire = players.filter((player) => player.element === 'fire')
+  const ice = players.filter((player) => player.element === 'ice')
+  return Array.from({ length: Math.max(fire.length, ice.length) }, (_, i) => [fire[i], ice[i]])
+    .flat()
+    .filter((player): player is Player => player !== undefined)
+}
+
+const orderedRoster = alternateElements(roster)
 
 function Roster() {
   return (
@@ -21,7 +36,7 @@ function Roster() {
         <ul
           className="-mx-6 mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-8 pt-6 [scrollbar-width:none] sm:mx-0 sm:mt-10 sm:snap-none sm:flex-wrap sm:justify-center sm:gap-6 sm:overflow-visible sm:px-0 [&::-webkit-scrollbar]:hidden"
         >
-          {roster.map((player, index) => (
+          {orderedRoster.map((player, index) => (
               // The li is never rotated, so its on-screen check uses the card's real
               // position; the flip-in runs on the inner div through variants.
               <motion.li
