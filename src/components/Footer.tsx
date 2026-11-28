@@ -1,5 +1,4 @@
-import { ArrowUp, Mail } from 'lucide-react'
-import { contactEmail } from '../data/contact'
+import { ArrowUp } from 'lucide-react'
 import { navLinks } from '../data/navigation'
 import { socialLinks } from '../data/social'
 import type { SocialPlatform } from '../types'
@@ -74,14 +73,6 @@ function Footer() {
                 )
               })}
             </ul>
-
-            <a
-              href={`mailto:${contactEmail}`}
-              className="inline-flex items-center gap-2 text-sm text-text-muted transition hover:text-text-main"
-            >
-              <Mail className="size-4" />
-              {contactEmail}
-            </a>
           </div>
         </div>
 
