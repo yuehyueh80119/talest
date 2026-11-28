@@ -1,5 +1,5 @@
 import { motion, useScroll } from 'framer-motion'
-import { ChevronDown, Crown, Medal, RefreshCw, Swords, Trophy, Users, type LucideIcon } from 'lucide-react'
+import { ChevronDown, Crown, Medal, RefreshCw, Swords, Trophy, type LucideIcon } from 'lucide-react'
 import { useRef, useState } from 'react'
 import type { Achievement } from '../types'
 import { formatDate, parseDate, placementLabel, tierLabels } from '../utils/format'
@@ -16,11 +16,6 @@ const stats: { label: string; value: number; icon: LucideIcon }[] = [
   { label: 'Titles', value: achievements.filter((a) => a.placement === 1).length, icon: Crown },
   { label: 'Top Cuts', value: achievements.filter((a) => a.madeCut).length, icon: Swords },
   { label: 'Top Finishes', value: achievements.length, icon: Trophy },
-  {
-    label: 'Placing Players',
-    value: new Set(achievements.flatMap((a) => a.players)).size,
-    icon: Users,
-  },
 ]
 
 interface MedalStyle {
@@ -147,7 +142,7 @@ function Achievements() {
         <SectionHeading eyebrow="ACHIEVEMENTS" title="Team Results" />
 
         {/* Stats strip, counted from the records below */}
-        <ul className="mt-12 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        <ul className="mt-12 grid grid-cols-3 gap-3">
           {stats.map((stat, index) => (
             <motion.li
               key={stat.label}
