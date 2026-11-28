@@ -151,7 +151,7 @@ function HeroEmblem() {
   }, [intro])
 
   return (
-    <div aria-hidden className="relative aspect-square w-[min(28rem,82vw)] select-none">
+    <div aria-hidden className="relative aspect-square w-[min(28rem,72vw)] select-none">
       {/* Dark backing so the emblem stands out from the cards around it */}
       <div className="absolute inset-[16%] rounded-full bg-bg-primary/85 shadow-[0_0_60px_20px_rgb(11_19_32/0.8)]" />
 

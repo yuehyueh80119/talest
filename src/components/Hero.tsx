@@ -68,7 +68,7 @@ function Hero() {
     >
       <HeroBackground glowY={glowY} />
 
-      <div className="relative mx-auto grid w-full max-w-7xl items-center gap-16 px-6 py-20 lg:grid-cols-2 lg:px-8">
+      <div className="relative mx-auto grid w-full max-w-7xl items-center gap-6 px-6 py-10 sm:gap-10 lg:grid-cols-2 lg:gap-16 lg:py-20 lg:px-8">
         <motion.div
           initial="hidden"
           animate="show"
@@ -128,7 +128,8 @@ function Hero() {
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
           transition={{ duration: 0.6, delay: 0.1, ease: 'easeOut' }}
-          className="flex justify-center"
+          // On phones the emblem sits above the text; side by side (emblem right) on wide screens
+          className="order-first flex justify-center lg:order-none"
         >
           <motion.div style={{ y: cardY, rotate: cardRotate, opacity: fade }}>
             <HeroEmblem />
