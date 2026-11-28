@@ -18,7 +18,7 @@ export const daysFromToday = (value: DateString) =>
   Math.round((parseDate(value).getTime() - startOfToday.getTime()) / DAY_MS)
 
 const monthsShort = ['JAN', 'FEB', 'MAR', 'APR', 'MAY', 'JUN', 'JUL', 'AUG', 'SEP', 'OCT', 'NOV', 'DEC']
-const weekdays = ['週日', '週一', '週二', '週三', '週四', '週五', '週六']
+const weekdays = ['SUN', 'MON', 'TUE', 'WED', 'THU', 'FRI', 'SAT']
 
 export const dateParts = (value: DateString) => {
   const date = parseDate(value)
@@ -33,27 +33,34 @@ export const dateParts = (value: DateString) => {
 /** '2026.10.18' */
 export const formatDate = (value: DateString) => value.replaceAll('-', '.')
 
+/** 1 → '1st', 22 → '22nd', 13 → '13th' */
+const ordinal = (n: number) => {
+  const suffixes = ['th', 'st', 'nd', 'rd']
+  const v = n % 100
+  return `${n}${suffixes[(v - 20) % 10] ?? suffixes[v] ?? suffixes[0]}`
+}
+
 export const placementLabel = (placement: number) => {
-  if (placement === 1) return '冠軍'
-  if (placement === 2) return '亞軍'
-  if (placement === 3) return '季軍'
-  if (placement <= 4) return '四強'
-  if (placement <= 8) return '八強'
-  if (placement <= 16) return '十六強'
-  return `第 ${placement} 名`
+  if (placement === 1) return 'Champion'
+  if (placement === 2) return 'Runner-up'
+  if (placement === 3) return '3rd Place'
+  if (placement <= 4) return 'Top 4'
+  if (placement <= 8) return 'Top 8'
+  if (placement <= 16) return 'Top 16'
+  return `${ordinal(placement)} Place`
 }
 
 export const tierLabels: Record<EventTier, string> = {
-  worlds: '世界賽',
-  nationals: '全國賽',
+  worlds: 'Worlds',
+  nationals: 'Nationals',
   ascent: 'Ascent',
-  regionals: '地區賽',
-  'store-championships': '店家冠軍賽',
-  regular: '一般賽',
+  regionals: 'Regionals',
+  'store-championships': 'Store Championship',
+  regular: 'Casual',
 }
 
 export const eventTypeLabels: Record<TeamEventType, string> = {
-  tournament: '正式賽事',
-  scrim: '練習賽',
-  community: '社群活動',
+  tournament: 'Tournament',
+  scrim: 'Scrim',
+  community: 'Community',
 }

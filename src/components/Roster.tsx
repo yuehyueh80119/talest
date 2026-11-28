@@ -7,13 +7,12 @@ function Roster() {
   return (
     <section id="members" className="relative scroll-mt-16 py-24">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <SectionHeading eyebrow="ROSTER" title="核心成員" />
+        <SectionHeading eyebrow="ROSTER" title="Core Members" />
         <p className="mt-4 text-center text-sm text-text-muted">
-          共 <span className="font-display text-base font-bold text-text-main">{roster.length}</span>{' '}
-          位選手
+          <span className="font-display text-base font-bold text-text-main">{roster.length}</span> players
         </p>
 
-        <p className="mt-6 text-center text-xs text-text-muted sm:hidden">← 左右滑動查看更多 →</p>
+        <p className="mt-6 text-center text-xs text-text-muted sm:hidden">← Swipe to see more →</p>
 
         {/*
           Phone: a horizontal swipe row. sm and up: wrapped rows, last row centred.

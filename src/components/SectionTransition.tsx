@@ -3,7 +3,7 @@ import { useEffect, useRef, useState } from 'react'
 import { contactLink, navLinks } from '../data/navigation'
 
 const sectionLabels: Record<string, string> = {
-  top: '首頁',
+  top: 'Home',
   ...Object.fromEntries([...navLinks, contactLink].map((link) => [link.href.slice(1), link.label])),
 }
 

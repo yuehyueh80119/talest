@@ -98,12 +98,12 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
   // No backend yet: hand the message to the visitor's mail app.
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
-    const subject = `【${topicLabel}】${organization || name}`
+    const subject = `[${topicLabel}] ${organization || name}`
     const body = [
-      `類型：${topicLabel}`,
-      `姓名：${name}`,
-      `Email：${email}`,
-      organization ? `單位 / 戰隊：${organization}` : null,
+      `Type: ${topicLabel}`,
+      `Name: ${name}`,
+      `Email: ${email}`,
+      organization ? `Organization / Team: ${organization}` : null,
       '',
       message,
     ]
@@ -148,13 +148,13 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
               CONTACT
             </p>
             <h2 id="contact-modal-title" className="mt-1 font-serif text-2xl font-bold">
-              聯絡 TALEST
+              Contact TALEST
             </h2>
           </div>
           <button
             type="button"
             onClick={onClose}
-            aria-label="關閉"
+            aria-label="Close"
             className="rounded-sm p-1.5 text-text-muted transition hover:bg-white/5 hover:text-text-main"
           >
             <X className="size-5" />
@@ -166,9 +166,9 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
             <div className="mx-auto flex size-14 items-center justify-center rounded-full bg-accent-ice/10 text-accent-ice">
               <Mail className="size-7" />
             </div>
-            <p className="mt-4 font-semibold">已為你開啟郵件程式</p>
+            <p className="mt-4 font-semibold">Your mail app is open</p>
             <p className="mt-2 text-sm text-text-muted">
-              確認內容後寄出即可。若沒有自動開啟，請直接寄信至
+              Check the message and send it. If nothing opened, email us directly at
             </p>
             <p className="mt-1 font-display text-accent-ice">{contactEmail}</p>
             <button
@@ -176,14 +176,14 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
               onClick={onClose}
               className="mt-8 rounded-sm border border-white/10 px-5 py-2 text-sm transition hover:bg-white/5"
             >
-              關閉
+              Close
             </button>
           </div>
         ) : (
           <form onSubmit={handleSubmit} className="mt-6 space-y-5">
             {/* Topic */}
             <fieldset>
-              <legend className="mb-2 text-sm text-text-muted">聯絡類型</legend>
+              <legend className="mb-2 text-sm text-text-muted">Topic</legend>
               <div className="grid grid-cols-2 gap-3">
                 {contactTopics.map((option) => {
                   const Icon = topicIcons[option.value]
@@ -222,7 +222,7 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
 
             <div className="grid gap-4 sm:grid-cols-2">
               <label className="block">
-                <span className="mb-1.5 block text-sm text-text-muted">姓名 *</span>
+                <span className="mb-1.5 block text-sm text-text-muted">Name *</span>
                 <input
                   ref={firstFieldRef}
                   required
@@ -247,7 +247,7 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
 
             <label className="block">
               <span className="mb-1.5 block text-sm text-text-muted">
-                {topic === 'sponsor' ? '公司 / 品牌' : '戰隊名稱'}
+                {topic === 'sponsor' ? 'Company / Brand' : 'Team Name'}
               </span>
               <input
                 value={organization}
@@ -258,7 +258,7 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
             </label>
 
             <label className="block">
-              <span className="mb-1.5 block text-sm text-text-muted">訊息內容 *</span>
+              <span className="mb-1.5 block text-sm text-text-muted">Message *</span>
               <textarea
                 required
                 rows={4}
@@ -266,8 +266,8 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
                 onChange={(event) => setMessage(event.target.value)}
                 placeholder={
                   topic === 'sponsor'
-                    ? '請簡述合作內容、預算或時程'
-                    : '請提供希望的日期時間、賽制與使用環境'
+                    ? 'Tell us about the partnership, budget or timeline'
+                    : 'Preferred date and time, format and play setup'
                 }
                 className={`${inputClass} resize-none`}
               />
@@ -278,11 +278,11 @@ function ModalPanel({ initialTopic, onClose }: ModalPanelProps) {
               className="flex w-full items-center justify-center gap-2 rounded-sm bg-linear-to-r from-accent-fire to-accent-fire-deep py-3 font-semibold text-white shadow-[0_0_24px_-6px] shadow-accent-fire/70 transition hover:brightness-110"
             >
               <Send className="size-4" />
-              送出
+              Send
             </button>
 
             <div className="flex items-center justify-center gap-2 text-sm text-text-muted">
-              <span>或直接來信</span>
+              <span>Or email us directly</span>
               <button
                 type="button"
                 onClick={copyEmail}

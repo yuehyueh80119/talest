@@ -39,7 +39,7 @@ function Footer() {
           <div className="lg:col-span-5">
             <Logo className="h-14" />
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-text-muted">
-              以烈焰進攻，以寒冰掌控。TALEST 集換式卡牌競技戰隊。
+              Attack with fire, control with ice. TALEST, a competitive trading card game team.
             </p>
 
             <ul className="mt-6 flex gap-3">
@@ -63,7 +63,7 @@ function Footer() {
           </div>
 
           {/* Quick links */}
-          <nav aria-label="頁尾導覽" className="lg:col-span-2">
+          <nav aria-label="Footer navigation" className="lg:col-span-2">
             <h3 className="font-serif text-xs font-semibold tracking-[0.3em] text-gilt">
               NAVIGATE
             </h3>
@@ -93,7 +93,7 @@ function Footer() {
                 className="flex items-center justify-center gap-2 rounded-sm border border-accent-fire/40 bg-accent-fire/10 px-4 py-3 text-sm font-semibold text-accent-fire transition hover:border-accent-fire hover:bg-accent-fire/20"
               >
                 <Handshake className="size-4" />
-                贊助合作
+                Sponsorships
               </button>
               <button
                 type="button"
@@ -101,7 +101,7 @@ function Footer() {
                 className="flex items-center justify-center gap-2 rounded-sm border border-accent-ice/40 bg-accent-ice/10 px-4 py-3 text-sm font-semibold text-accent-ice transition hover:border-accent-ice hover:bg-accent-ice/20"
               >
                 <Swords className="size-4" />
-                約戰邀請
+                Scrim Requests
               </button>
             </div>
 
@@ -121,7 +121,7 @@ function Footer() {
             href="#top"
             className="inline-flex items-center gap-1 transition hover:text-text-main"
           >
-            回到頂端
+            Back to top
             <ArrowUp className="size-3.5" />
           </a>
         </div>

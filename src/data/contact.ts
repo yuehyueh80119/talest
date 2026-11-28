@@ -4,6 +4,6 @@ import type { ContactTopicOption } from '../types'
 export const contactEmail = 'contact@example.com'
 
 export const contactTopics: ContactTopicOption[] = [
-  { value: 'sponsor', label: '贊助合作', description: '品牌贊助、商品合作、活動邀約' },
-  { value: 'scrim', label: '約戰邀請', description: '練習賽、友誼賽、戰隊交流' },
+  { value: 'sponsor', label: 'Sponsorship', description: 'Brand sponsorship, product collaborations, event invitations' },
+  { value: 'scrim', label: 'Scrim Request', description: 'Practice matches, friendlies, team meetups' },
 ]

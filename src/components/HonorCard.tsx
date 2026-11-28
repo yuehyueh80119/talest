@@ -56,8 +56,8 @@ function HonorCard() {
   const team = teamSummary()
   const stats = honorCard.stats.map((stat) => {
     if (team.matches === 0) return stat
-    if (stat.label === '冠軍') return { ...stat, value: String(team.titles) }
-    if (stat.label === '勝率') return { ...stat, value: `${team.winRate}%` }
+    if (stat.label === 'Titles') return { ...stat, value: String(team.titles) }
+    if (stat.label === 'Win Rate') return { ...stat, value: `${team.winRate}%` }
     return stat
   })
 
@@ -82,7 +82,7 @@ function HonorCard() {
           }}
           className="relative aspect-[5/7] w-72 rounded-[12px] cursor-pointer select-none sm:w-80"
           role="img"
-          aria-label={`${name} ${title}，稀有度 ${rarity}`}
+          aria-label={`${name} ${title}, rarity ${rarity}`}
         >
           {/* Glow behind the card */}
           <div
@@ -118,7 +118,7 @@ function HonorCard() {
               </div>
             </ArtWindow>
 
-            <TypeLine element="ice">Team — Fire · Ice ｜ {title}</TypeLine>
+            <TypeLine element="ice">Team — Fire · Ice | {title}</TypeLine>
 
             <div style={{ transform: 'translateZ(15px)' }}>
               <RulesBox>

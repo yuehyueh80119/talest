@@ -13,7 +13,7 @@ export const roster: Player[] = [
     role: 'Lorraine',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 9134,
   },
   {
@@ -23,7 +23,7 @@ export const roster: Player[] = [
     role: 'Guo Jia',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 12302,
   },
   {
@@ -33,7 +33,7 @@ export const roster: Player[] = [
     role: 'Lorraine',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 1226,
   },
   {
@@ -43,7 +43,7 @@ export const roster: Player[] = [
     role: 'Lorraine',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 2455,
   },
   {
@@ -53,7 +53,7 @@ export const roster: Player[] = [
     role: 'Lorraine',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 4101,
   },
   {
@@ -63,7 +63,7 @@ export const roster: Player[] = [
     role: 'Zander',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 1058,
   },
   {
@@ -73,7 +73,7 @@ export const roster: Player[] = [
     role: 'Diana',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 7086,
   },
   {
@@ -83,7 +83,7 @@ export const roster: Player[] = [
     role: 'Lorraine',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 13534,
   },
   {
@@ -93,7 +93,7 @@ export const roster: Player[] = [
     role: 'Guo Jia',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 9669,
   },
   {
@@ -103,7 +103,7 @@ export const roster: Player[] = [
     role: 'Lorraine',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 15191,
   },
   {
@@ -113,7 +113,7 @@ export const roster: Player[] = [
     role: 'Lorraine',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 7352,
   },
   {
@@ -123,7 +123,7 @@ export const roster: Player[] = [
     role: 'Lorraine',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 839,
   },
   {
@@ -133,7 +133,7 @@ export const roster: Player[] = [
     role: 'Lorraine',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 8054,
   },
   {
@@ -143,7 +143,7 @@ export const roster: Player[] = [
     role: 'Guo Jia',
     winRate: null,
     matches: null,
-    bio: '選手介紹待填寫：打法風格、參賽心得或一句宣言。',
+    bio: 'Player bio coming soon: play style, tournament notes or a motto.',
     omnidexId: 3547,
   },
 ]

@@ -55,7 +55,7 @@ function AboutCarousel({ alt }: AboutCarouselProps) {
     <div
       role="region"
       aria-roledescription="carousel"
-      aria-label="戰隊照片"
+      aria-label="Team photos"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -90,7 +90,7 @@ function AboutCarousel({ alt }: AboutCarouselProps) {
           {images.length > 0 ? (
             <img
               src={images[index]}
-              alt={`${alt}（${index + 1}）`}
+              alt={`${alt} (${index + 1})`}
               draggable={false}
               className="size-full select-none object-cover"
             />
@@ -103,7 +103,7 @@ function AboutCarousel({ alt }: AboutCarouselProps) {
               </span>
               <span className="flex items-center gap-2 font-serif text-sm tracking-widest text-white/75">
                 <ImageIcon className="size-4" />
-                戰隊照片 {index + 1}
+                Team photo {index + 1}
               </span>
             </div>
           )}
@@ -116,8 +116,8 @@ function AboutCarousel({ alt }: AboutCarouselProps) {
       {count > 1 && (
         <>
           {[
-            { step: -1, label: '上一張', Icon: ChevronLeft, side: 'left-3' },
-            { step: 1, label: '下一張', Icon: ChevronRight, side: 'right-3' },
+            { step: -1, label: 'Previous', Icon: ChevronLeft, side: 'left-3' },
+            { step: 1, label: 'Next', Icon: ChevronRight, side: 'right-3' },
           ].map(({ step, label, Icon, side }) => (
             <button
               key={label}
@@ -137,7 +137,7 @@ function AboutCarousel({ alt }: AboutCarouselProps) {
                 key={dot}
                 type="button"
                 onClick={() => setSlide(([current]) => [dot, dot >= current ? 1 : -1])}
-                aria-label={`第 ${dot + 1} 張`}
+                aria-label={`Photo ${dot + 1}`}
                 aria-current={dot === index}
                 className={`size-2.5 rotate-45 border border-gilt transition ${
                   dot === index ? 'scale-110 bg-gilt' : 'bg-bg-primary/60 hover:bg-gilt/50'
