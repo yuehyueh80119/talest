@@ -40,11 +40,12 @@ export default {
         },
       },
       fontFamily: {
-        // Cinzel + Noto Serif TC for headings and card names (fantasy-archive feel)
-        serif: ['Cinzel', 'Noto Serif TC', 'serif'],
-        // Oxanium for numbers and stats, Noto Sans TC for Chinese
-        display: ['Oxanium', 'Noto Sans TC', 'sans-serif'],
-        sans: ['Noto Sans TC', 'system-ui', 'sans-serif'],
+        // Cinzel for headings and card names (fantasy-archive feel). Latin-only fonts: the
+        // site is in English, and the Chinese Noto fonts made the font stylesheet ~175 KB.
+        serif: ['Cinzel', 'serif'],
+        // Oxanium for numbers and stats
+        display: ['Oxanium', 'Noto Sans', 'sans-serif'],
+        sans: ['Noto Sans', 'system-ui', 'sans-serif'],
       },
     },
   },
