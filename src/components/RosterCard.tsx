@@ -1,5 +1,5 @@
 import { motion, useReducedMotion, type Variants } from 'framer-motion'
-import { RotateCw, Swords, TrendingUp, Trophy, UserRound } from 'lucide-react'
+import { Medal, RotateCw, Swords, Trophy, UserRound } from 'lucide-react'
 import { useState } from 'react'
 import type { Player } from '../types'
 import { playerSummary } from '../utils/results'
@@ -118,7 +118,8 @@ function RosterCard({ player, number }: RosterCardProps) {
               {[
                 { label: 'Win Rate', icon: Trophy, value: formatStat(winRate, '%'), accent: true },
                 { label: 'Matches', icon: Swords, value: formatStat(matches), accent: false },
-                { label: 'Elo', icon: TrendingUp, value: formatStat(summary?.elo ?? null), accent: false },
+                // Global rank: no data source yet, so it shows a dash until the sync stores one
+                { label: 'Rank', icon: Medal, value: formatStat(null), accent: false },
               ].map((stat) => (
                 <div
                   key={stat.label}
