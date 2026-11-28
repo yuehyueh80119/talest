@@ -7,15 +7,21 @@ import HeroEmblem from './HeroEmblem'
 function HeroBackground({ glowY }: { glowY: MotionValue<number> }) {
   return (
     <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
-      {/* Fire glow (left) */}
+      {/* Fire glow (left) and ice glow (right). Soft radial gradients rather than blur filters:
+          a 140px blur on an element that moves with the scroll is very slow on iPhones. */}
       <motion.div
-        style={{ y: glowY }}
-        className="absolute -left-40 top-1/4 size-[36rem] rounded-full bg-accent-fire/20 blur-[140px]"
+        style={{
+          y: glowY,
+          background: 'radial-gradient(circle, rgb(249 115 22 / 0.2) 0%, transparent 70%)',
+        }}
+        className="absolute -left-80 top-1/4 -mt-40 size-[54rem] will-change-transform"
       />
-      {/* Ice glow (right) */}
       <motion.div
-        style={{ y: glowY }}
-        className="absolute -right-40 top-1/3 size-[36rem] rounded-full bg-accent-ice/20 blur-[140px]"
+        style={{
+          y: glowY,
+          background: 'radial-gradient(circle, rgb(56 189 248 / 0.2) 0%, transparent 70%)',
+        }}
+        className="absolute -right-80 top-1/3 -mt-40 size-[54rem] will-change-transform"
       />
       {/* Diamond lattice, like the filigree on a card back, faded toward the edges */}
       <div
@@ -36,7 +42,7 @@ function HeroBackground({ glowY }: { glowY: MotionValue<number> }) {
 
 const fadeUp = {
   hidden: { opacity: 0, y: 24 },
-  show: { opacity: 1, y: 0 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.45 } },
 }
 
 function Hero() {
@@ -66,7 +72,7 @@ function Hero() {
         <motion.div
           initial="hidden"
           animate="show"
-          transition={{ staggerChildren: 0.12 }}
+          transition={{ staggerChildren: 0.06 }}
           style={{ y: textY, opacity: fade }}
           className="text-center lg:text-left"
         >
@@ -121,7 +127,7 @@ function Hero() {
         <motion.div
           initial={{ opacity: 0, scale: 0.9 }}
           animate={{ opacity: 1, scale: 1 }}
-          transition={{ duration: 0.7, delay: 0.3, ease: 'easeOut' }}
+          transition={{ duration: 0.6, delay: 0.1, ease: 'easeOut' }}
           className="flex justify-center"
         >
           <motion.div style={{ y: cardY, rotate: cardRotate, opacity: fade }}>

@@ -148,7 +148,7 @@ function Achievements() {
               key={stat.label}
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: '-40px' }}
+              viewport={{ once: true, margin: '0px 0px -20px 0px' }}
               transition={{ duration: 0.5, delay: index * 0.08 }}
               className="rounded-sm border border-frame/20 bg-bg-secondary/70 px-4 py-5 text-center shadow-[inset_0_1px_0_rgb(255_255_255/0.05)]"
             >
@@ -195,7 +195,7 @@ function Achievements() {
                 key={item.id}
                 initial="hidden"
                 whileInView="shown"
-                viewport={{ once: true, margin: '-80px 0px' }}
+                viewport={{ once: true, margin: '0px 0px -20px 0px' }}
                 className="relative pb-10 pl-16 last:pb-0 md:grid md:grid-cols-2 md:pl-0"
               >
                 {/* Node */}

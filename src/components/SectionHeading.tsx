@@ -8,19 +8,19 @@ interface SectionHeadingProps {
 
 const container: Variants = {
   hidden: {},
-  show: { transition: { staggerChildren: 0.04 } },
+  show: { transition: { staggerChildren: 0.025 } },
 }
 
 const letter: Variants = {
-  hidden: { opacity: 0, y: 12, filter: 'blur(4px)' },
-  show: { opacity: 1, y: 0, filter: 'blur(0px)', transition: { duration: 0.4 } },
+  hidden: { opacity: 0, y: 12 },
+  show: { opacity: 1, y: 0, transition: { duration: 0.3 } },
 }
 
 const title: Variants = {
   hidden: { clipPath: 'inset(0 100% 0 0)' },
   show: {
     clipPath: 'inset(0 0% 0 0)',
-    transition: { duration: 0.8, delay: 0.25, ease: [0.65, 0, 0.35, 1] },
+    transition: { duration: 0.6, delay: 0.1, ease: [0.65, 0, 0.35, 1] },
   },
 }
 
@@ -29,13 +29,13 @@ const sweep: Variants = {
   show: {
     x: '320%',
     opacity: [0, 1, 1, 0],
-    transition: { duration: 1, delay: 0.25, ease: [0.65, 0, 0.35, 1] },
+    transition: { duration: 0.8, delay: 0.1, ease: [0.65, 0, 0.35, 1] },
   },
 }
 
 const underline: Variants = {
   hidden: { scaleX: 0 },
-  show: { scaleX: 1, transition: { duration: 0.6, delay: 0.9, ease: 'easeOut' } },
+  show: { scaleX: 1, transition: { duration: 0.5, delay: 0.5, ease: 'easeOut' } },
 }
 
 // Eyebrow types in letter by letter, the title is wiped in behind a light sweep.
@@ -46,7 +46,7 @@ function SectionHeading({ eyebrow, title: heading, align = 'center' }: SectionHe
     <motion.div
       initial="hidden"
       whileInView="show"
-      viewport={{ once: true, margin: '-80px' }}
+      viewport={{ once: true, margin: '0px 0px -40px 0px' }}
       className={isCenter ? 'text-center' : ''}
     >
       <motion.p
