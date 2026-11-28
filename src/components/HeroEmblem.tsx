@@ -29,11 +29,81 @@ const SHARDS = Array.from({ length: 12 }, (_, i) => ({
   delay: seeded(i + 221) * 7,
 }))
 
+type Side = 'fire' | 'ice'
+
+/** Fanned hand of card backs behind the emblem: fire cards on the left, ice on the right. */
+const FAN: { side: Side; rotate: number; lift: number }[] = [
+  { side: 'fire', rotate: -42, lift: 0 },
+  { side: 'fire', rotate: -21, lift: 8 },
+  { side: 'ice', rotate: 21, lift: 8 },
+  { side: 'ice', rotate: 42, lift: 0 },
+]
+
+const SIDE_STYLE: Record<Side, { tint: string; glow: string }> = {
+  fire: { tint: 'from-[#3a1a0c] via-[#1d1410] to-[#120e10]', glow: 'rgb(249 115 22 / 0.35)' },
+  ice: { tint: 'from-[#0b2236] via-[#101826] to-[#0e1119]', glow: 'rgb(56 189 248 / 0.35)' },
+}
+
+/** Card back in the site's frame style: brushed-silver frame, gilt trim, diamond lattice. */
+function CardBack({ side }: { side: Side }) {
+  const { tint, glow } = SIDE_STYLE[side]
+  return (
+    <div
+      className="size-full rounded-[10px] bg-linear-to-br from-frame-light via-frame to-frame-dark p-[4px]"
+      style={{ boxShadow: `0 10px 30px -8px rgb(0 0 0 / 0.7), 0 0 24px -6px ${glow}` }}
+    >
+      <div
+        className={`relative size-full overflow-hidden rounded-[7px] bg-linear-to-b ${tint} ring-1 ring-gilt/70 ring-inset`}
+      >
+        {/* Diamond lattice */}
+        <div
+          className="absolute inset-0 opacity-30"
+          style={{
+            backgroundImage:
+              'linear-gradient(45deg, rgb(201 168 106 / 0.5) 1px, transparent 1px), linear-gradient(-45deg, rgb(201 168 106 / 0.5) 1px, transparent 1px)',
+            backgroundSize: '14px 14px',
+          }}
+        />
+        {/* Inner gilt border and centre diamond */}
+        <div className="absolute inset-[7%] rounded-[4px] border border-gilt/50" />
+        <div className="absolute left-1/2 top-1/2 size-[34%] -translate-x-1/2 -translate-y-1/2 rotate-45 border border-gilt/60 bg-bg-primary/60" />
+        <div className="absolute left-1/2 top-1/2 size-[18%] -translate-x-1/2 -translate-y-1/2 rotate-45 border border-gilt/40" />
+        {/* Foil sheen */}
+        <div className="absolute inset-0 bg-linear-to-tr from-transparent via-white/8 to-transparent" />
+      </div>
+    </div>
+  )
+}
+
 function HeroEmblem() {
   const reduceMotion = useReducedMotion()
 
   return (
     <div aria-hidden className="relative aspect-square w-[min(28rem,82vw)] select-none">
+      {/* Hand of card backs fanned out behind everything, swaying gently */}
+      <motion.div
+        animate={reduceMotion ? undefined : { rotate: [-1.5, 1.5, -1.5] }}
+        transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
+        className="absolute inset-0"
+        style={{ transformOrigin: '50% 50%' }}
+      >
+        {FAN.map((card, i) => (
+          <motion.div
+            key={`card-${i}`}
+            className="absolute left-1/2 top-[6%] aspect-[5/7] w-[26%] -ml-[13%]"
+            style={{ transformOrigin: '50% 125%' }}
+            initial={{ rotate: 0, opacity: 0 }}
+            animate={{ rotate: card.rotate, y: -card.lift, opacity: 0.7 }}
+            transition={{ duration: 0.9, delay: 0.3 + i * 0.08, ease: [0.22, 1, 0.36, 1] }}
+          >
+            <CardBack side={card.side} />
+          </motion.div>
+        ))}
+      </motion.div>
+
+      {/* Dark backing so the emblem stays the focus over the cards */}
+      <div className="absolute inset-[16%] rounded-full bg-bg-primary/85 shadow-[0_0_60px_20px_rgb(11_19_32/0.8)]" />
+
       {/* Fire / ice split disc, turning slowly */}
       <motion.div
         animate={reduceMotion ? undefined : { rotate: 360 }}
