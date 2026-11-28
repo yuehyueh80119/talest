@@ -1,12 +1,8 @@
 import { motion, useReducedMotion } from 'framer-motion'
-import { useState } from 'react'
-import type { CardElement } from '../types'
-import { elementThemes } from './elementThemes'
 import Logo from './Logo'
 
 // Fire & ice emblem for the hero: the TALEST mark over a slowly turning fire/ice split,
-// with embers rising on the fire side, ice shards drifting down on the ice side, and a fanned
-// hand of champion-style cards behind it.
+// with embers rising on the fire side and ice shards drifting down on the ice side.
 // Purely decorative, so it carries no team data and needs no updates.
 
 /** Small deterministic pseudo-random sequence, so particle layout is stable between renders. */
@@ -33,103 +29,47 @@ const SHARDS = Array.from({ length: 12 }, (_, i) => ({
   delay: seeded(i + 221) * 7,
 }))
 
-/** Fanned hand of face-up cards behind the emblem: fire cards on the left, ice on the right. */
-const FAN: { element: CardElement; name: string; rarity: string; cost: string; rotate: number; lift: number }[] = [
-  { element: 'fire', name: '灰燼守望', rarity: 'R', cost: '3', rotate: -42, lift: 0 },
-  { element: 'fire', name: '烈焰之刃', rarity: 'SR', cost: '5', rotate: -21, lift: 8 },
-  { element: 'ice', name: '霜晶之盾', rarity: 'SR', cost: '4', rotate: 21, lift: 8 },
-  { element: 'ice', name: '寒冰誓約', rarity: 'R', cost: '2', rotate: 42, lift: 0 },
+type Side = 'fire' | 'ice'
+
+/** Fanned hand of card backs behind the emblem: fire cards on the left, ice on the right. */
+const FAN: { side: Side; rotate: number; lift: number }[] = [
+  { side: 'fire', rotate: -42, lift: 0 },
+  { side: 'fire', rotate: -21, lift: 8 },
+  { side: 'ice', rotate: 21, lift: 8 },
+  { side: 'ice', rotate: 42, lift: 0 },
 ]
 
-/**
- * Small champion-style card face in the same frame language as CardParts (silver frame, gilt
- * trim, name plate + element orb, art window, type line, parchment rules box, stat gem).
- * Sized in container units so it scales with the emblem instead of CardParts' fixed sizes.
- */
-function MiniCard({
-  element,
-  name,
-  rarity,
-  cost,
-  sheenDelay,
-  animateSheen,
-}: (typeof FAN)[number] & { sheenDelay: number; animateSheen: boolean }) {
-  const theme = elementThemes[element]
-  const Icon = theme.icon
+const SIDE_STYLE: Record<Side, { tint: string; glow: string }> = {
+  fire: { tint: 'from-[#3a1a0c] via-[#1d1410] to-[#120e10]', glow: 'rgb(249 115 22 / 0.35)' },
+  ice: { tint: 'from-[#0b2236] via-[#101826] to-[#0e1119]', glow: 'rgb(56 189 248 / 0.35)' },
+}
+
+/** Card back in the site's frame style: brushed-silver frame, gilt trim, diamond lattice. */
+function CardBack({ side }: { side: Side }) {
+  const { tint, glow } = SIDE_STYLE[side]
   return (
     <div
-      className="size-full rounded-[7cqw] bg-linear-to-br from-frame-light via-frame to-frame-dark p-[3cqw]"
-      style={{ boxShadow: `0 10px 30px -8px rgb(0 0 0 / 0.7), 0 0 24px -6px rgb(${theme.glow} / 0.45)` }}
+      className="size-full rounded-[10px] bg-linear-to-br from-frame-light via-frame to-frame-dark p-[4px]"
+      style={{ boxShadow: `0 10px 30px -8px rgb(0 0 0 / 0.7), 0 0 24px -6px ${glow}` }}
     >
-      <div className="relative flex size-full flex-col gap-[3cqw] overflow-hidden rounded-[5cqw] bg-[#16181f] p-[4cqw] ring-1 ring-gilt/70 ring-inset">
-        {/* Name plate: rarity badge, name, element orb */}
-        <div className="flex items-center gap-[3cqw]">
-          <div className="flex size-[17cqw] shrink-0 items-center justify-center rounded-full border-[1.5cqw] border-frame bg-linear-to-b from-[#2a2d36] to-[#111318] font-display text-[6cqw] font-bold text-text-main">
-            {rarity}
-          </div>
-          <div className="min-w-0 flex-1 rounded-[1.5cqw] border border-frame-dark bg-linear-to-b from-[#e9ebef] to-[#c3c7cf] px-[3cqw] py-[1.5cqw]">
-            <p className="truncate font-serif text-[8cqw] leading-tight font-bold text-parchment-ink">{name}</p>
-          </div>
-          <div
-            className={`flex size-[14cqw] shrink-0 items-center justify-center rounded-full border-[1.5cqw] border-frame bg-linear-to-br ${theme.orb}`}
-          >
-            <Icon className="size-[8cqw] text-white" />
-          </div>
-        </div>
-
-        {/* Art window */}
-        <div className="relative min-h-0 flex-1 overflow-hidden rounded-[1.5cqw] border border-frame-dark bg-bg-primary">
-          <div className={`absolute inset-0 bg-linear-to-br ${theme.artTint}`} />
-          <div
-            className="absolute inset-0 opacity-25"
-            style={{
-              backgroundImage:
-                'linear-gradient(45deg, rgb(201 168 106 / 0.5) 1px, transparent 1px), linear-gradient(-45deg, rgb(201 168 106 / 0.5) 1px, transparent 1px)',
-              backgroundSize: '12px 12px',
-            }}
-          />
-          <div className="absolute inset-0 flex items-center justify-center">
-            <Icon
-              className="size-[40cqw] text-white/80"
-              style={{ filter: `drop-shadow(0 0 10px rgb(${theme.glow} / 0.9))` }}
-            />
-          </div>
-        </div>
-
-        {/* Type line */}
-        <div className="flex items-center gap-[2cqw] rounded-[1.5cqw] border border-frame-dark bg-linear-to-b from-[#e9ebef] to-[#c3c7cf] px-[3cqw] py-[1cqw]">
-          <Icon className={`size-[5cqw] shrink-0 ${theme.text}`} />
-          <p className="truncate font-serif text-[5.5cqw] font-semibold text-parchment-ink">
-            Spell — {theme.english}
-          </p>
-        </div>
-
-        {/* Rules box with faux text lines and a stat gem */}
-        <div className="relative h-[22%] shrink-0 rounded-[1.5cqw] border border-frame-dark bg-parchment px-[4cqw] py-[3cqw]">
-          <div className="space-y-[2.5cqw]">
-            <div className="h-[2cqw] w-[85%] rounded-full bg-parchment-ink/25" />
-            <div className="h-[2cqw] w-[70%] rounded-full bg-parchment-ink/25" />
-            <div className="h-[2cqw] w-[50%] rounded-full bg-parchment-ink/25" />
-          </div>
-          <div
-            className={`absolute -right-[1.5cqw] -bottom-[1.5cqw] flex size-[15cqw] items-center justify-center rounded-[2.5cqw] border-[1.5cqw] border-frame bg-linear-to-br ${theme.orb}`}
-          >
-            <span className="font-display text-[8cqw] font-bold text-white drop-shadow">{cost}</span>
-          </div>
-        </div>
-
-        {/* Holographic foil sheen sweeping across now and then */}
-        {animateSheen && (
-          <motion.div
-            className="pointer-events-none absolute inset-y-0 -left-full w-[70%] mix-blend-screen"
-            style={{
-              background:
-                'linear-gradient(105deg, transparent 20%, rgb(255 255 255 / 0.15) 40%, rgb(253 186 116 / 0.35) 47%, rgb(186 230 253 / 0.4) 53%, rgb(255 255 255 / 0.15) 60%, transparent 80%)',
-            }}
-            animate={{ x: ['0%', '320%'] }}
-            transition={{ duration: 1.6, delay: sheenDelay, repeat: Infinity, repeatDelay: 5, ease: 'easeInOut' }}
-          />
-        )}
+      <div
+        className={`relative size-full overflow-hidden rounded-[7px] bg-linear-to-b ${tint} ring-1 ring-gilt/70 ring-inset`}
+      >
+        {/* Diamond lattice */}
+        <div
+          className="absolute inset-0 opacity-30"
+          style={{
+            backgroundImage:
+              'linear-gradient(45deg, rgb(201 168 106 / 0.5) 1px, transparent 1px), linear-gradient(-45deg, rgb(201 168 106 / 0.5) 1px, transparent 1px)',
+            backgroundSize: '14px 14px',
+          }}
+        />
+        {/* Inner gilt border and centre diamond */}
+        <div className="absolute inset-[7%] rounded-[4px] border border-gilt/50" />
+        <div className="absolute left-1/2 top-1/2 size-[34%] -translate-x-1/2 -translate-y-1/2 rotate-45 border border-gilt/60 bg-bg-primary/60" />
+        <div className="absolute left-1/2 top-1/2 size-[18%] -translate-x-1/2 -translate-y-1/2 rotate-45 border border-gilt/40" />
+        {/* Foil sheen */}
+        <div className="absolute inset-0 bg-linear-to-tr from-transparent via-white/8 to-transparent" />
       </div>
     </div>
   )
@@ -137,17 +77,10 @@ function MiniCard({
 
 function HeroEmblem() {
   const reduceMotion = useReducedMotion()
-  // Hovering the emblem spreads the hand a little wider, like picking it up
-  const [spread, setSpread] = useState(false)
 
   return (
-    <div
-      aria-hidden
-      onPointerEnter={() => setSpread(true)}
-      onPointerLeave={() => setSpread(false)}
-      className="relative aspect-square w-[min(28rem,82vw)] select-none"
-    >
-      {/* Hand of cards fanned out behind everything, swaying gently */}
+    <div aria-hidden className="relative aspect-square w-[min(28rem,82vw)] select-none">
+      {/* Hand of card backs fanned out behind everything, swaying gently */}
       <motion.div
         animate={reduceMotion ? undefined : { rotate: [-1.5, 1.5, -1.5] }}
         transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
@@ -157,17 +90,13 @@ function HeroEmblem() {
         {FAN.map((card, i) => (
           <motion.div
             key={`card-${i}`}
-            className="@container absolute left-1/2 top-[6%] aspect-[5/7] w-[26%] -ml-[13%]"
+            className="absolute left-1/2 top-[6%] aspect-[5/7] w-[26%] -ml-[13%]"
             style={{ transformOrigin: '50% 125%' }}
             initial={{ rotate: 0, opacity: 0 }}
-            animate={{
-              rotate: card.rotate * (spread ? 1.12 : 1),
-              y: -card.lift - (spread ? 14 : 0),
-              opacity: 0.9,
-            }}
-            transition={{ duration: spread ? 0.5 : 0.9, delay: spread ? 0 : 0.3 + i * 0.08, ease: [0.22, 1, 0.36, 1] }}
+            animate={{ rotate: card.rotate, y: -card.lift, opacity: 0.7 }}
+            transition={{ duration: 0.9, delay: 0.3 + i * 0.08, ease: [0.22, 1, 0.36, 1] }}
           >
-            <MiniCard {...card} sheenDelay={1.5 + i * 0.25} animateSheen={!reduceMotion} />
+            <CardBack side={card.side} />
           </motion.div>
         ))}
       </motion.div>
