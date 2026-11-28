@@ -14,8 +14,8 @@ function About() {
         <motion.div
           initial={{ opacity: 0, x: -48, rotate: -2 }}
           whileInView={{ opacity: 1, x: 0, rotate: 0 }}
-          viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
+          viewport={{ once: true, amount: 0.1 }}
+          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
           className="relative"
         >
           <div
@@ -41,8 +41,8 @@ function About() {
           <motion.p
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true, margin: '-80px' }}
-            transition={{ duration: 0.6, delay: 0.6 }}
+            viewport={{ once: true, margin: '0px 0px -40px 0px' }}
+            transition={{ duration: 0.5, delay: 0.2 }}
             className="mt-8 text-lg leading-loose text-text-muted"
           >
             {body}

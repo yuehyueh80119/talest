@@ -1,7 +1,6 @@
 import {
   animate,
   motion,
-  useMotionTemplate,
   useMotionValue,
   useReducedMotion,
   useTime,
@@ -77,8 +76,9 @@ function OrbitingCard({
   const rotateY = useTransform(angle, (a) => (a * 180) / Math.PI)
   const scale = useTransform(depth, [-1, 1], [0.65, 1.05])
   const opacity = useTransform(() => intro.get() * (0.45 + 0.55 * ((depth.get() + 1) / 2)))
-  const brightness = useTransform(depth, [-1, 1], [0.55, 1.1])
-  const filter = useMotionTemplate`brightness(${brightness})`
+  // Dimming at the back is a dark overlay's opacity, not a brightness() filter: a filter that
+  // changes every frame is redrawn every frame, which is slow on iPhones.
+  const shade = useTransform(depth, [-1, 1], [0.45, 0])
   const zIndex = useTransform(depth, (d) => (d > 0 ? 30 : 0))
 
   return (
@@ -93,11 +93,11 @@ function OrbitingCard({
         rotateY,
         transformPerspective: 700,
         opacity,
-        filter,
         zIndex,
       }}
     >
       <CardBack side={side} />
+      <motion.div className="absolute inset-0 rounded-[10px] bg-black" style={{ opacity: shade }} />
     </motion.div>
   )
 }
@@ -146,7 +146,7 @@ function HeroEmblem() {
   const orbitTime = reduceMotion ? stillTime : time
   const intro = useMotionValue(0)
   useEffect(() => {
-    const controls = animate(intro, 1, { duration: 1, delay: 0.3, ease: 'easeOut' })
+    const controls = animate(intro, 1, { duration: 0.8, delay: 0.2, ease: 'easeOut' })
     return () => controls.stop()
   }, [intro])
 
@@ -159,7 +159,7 @@ function HeroEmblem() {
       <motion.div
         animate={reduceMotion ? undefined : { rotate: 360 }}
         transition={{ duration: 60, repeat: Infinity, ease: 'linear' }}
-        className="absolute inset-[6%] rounded-full opacity-90 blur-[2px]"
+        className="absolute inset-[6%] rounded-full opacity-90 blur-[2px] will-change-transform"
         style={{
           background:
             'linear-gradient(135deg, rgb(249 115 22 / 0.42) 0%, rgb(234 88 12 / 0.1) 49.4%, rgb(201 168 106 / 0.85) 50%, rgb(2 132 199 / 0.1) 50.6%, rgb(56 189 248 / 0.42) 100%)',
@@ -224,7 +224,7 @@ function HeroEmblem() {
       <motion.div
         animate={reduceMotion ? undefined : { y: [0, -12, 0] }}
         transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute inset-0 z-10 flex items-center justify-center"
+        className="absolute inset-0 z-10 flex items-center justify-center will-change-transform"
       >
         <div
           style={{
