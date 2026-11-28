@@ -31,13 +31,11 @@ const SHARDS = Array.from({ length: 12 }, (_, i) => ({
 
 type Side = 'fire' | 'ice'
 
-/** Fanned hand of card backs behind the emblem: fire cards on the left, ice on the right. */
-const FAN: { side: Side; rotate: number; lift: number }[] = [
-  { side: 'fire', rotate: -42, lift: 0 },
-  { side: 'fire', rotate: -21, lift: 8 },
-  { side: 'ice', rotate: 21, lift: 8 },
-  { side: 'ice', rotate: 42, lift: 0 },
-]
+/** Card backs evenly spaced on a ring around the emblem, alternating fire and ice. */
+const ORBIT: { side: Side; angle: number }[] = Array.from({ length: 6 }, (_, i) => ({
+  side: i % 2 === 0 ? 'fire' : 'ice',
+  angle: i * 60,
+}))
 
 const SIDE_STYLE: Record<Side, { tint: string; glow: string }> = {
   fire: { tint: 'from-[#3a1a0c] via-[#1d1410] to-[#120e10]', glow: 'rgb(249 115 22 / 0.35)' },
@@ -80,29 +78,28 @@ function HeroEmblem() {
 
   return (
     <div aria-hidden className="relative aspect-square w-[min(28rem,82vw)] select-none">
-      {/* Hand of card backs fanned out behind everything, swaying gently */}
+      {/* Dark backing so the emblem stands out from the cards around it */}
+      <div className="absolute inset-[16%] rounded-full bg-bg-primary/85 shadow-[0_0_60px_20px_rgb(11_19_32/0.8)]" />
+
+      {/* Card backs circling the emblem, tops pointing outward */}
       <motion.div
-        animate={reduceMotion ? undefined : { rotate: [-1.5, 1.5, -1.5] }}
-        transition={{ duration: 10, repeat: Infinity, ease: 'easeInOut' }}
+        animate={reduceMotion ? undefined : { rotate: 360 }}
+        transition={{ duration: 40, repeat: Infinity, ease: 'linear' }}
         className="absolute inset-0"
-        style={{ transformOrigin: '50% 50%' }}
       >
-        {FAN.map((card, i) => (
-          <motion.div
-            key={`card-${i}`}
-            className="absolute left-1/2 top-[6%] aspect-[5/7] w-[26%] -ml-[13%]"
-            style={{ transformOrigin: '50% 125%' }}
-            initial={{ rotate: 0, opacity: 0 }}
-            animate={{ rotate: card.rotate, y: -card.lift, opacity: 0.7 }}
-            transition={{ duration: 0.9, delay: 0.3 + i * 0.08, ease: [0.22, 1, 0.36, 1] }}
-          >
-            <CardBack side={card.side} />
-          </motion.div>
+        {ORBIT.map((card, i) => (
+          <div key={`card-${i}`} className="absolute inset-0" style={{ transform: `rotate(${card.angle}deg)` }}>
+            <motion.div
+              className="absolute left-1/2 top-[1%] aspect-[5/7] w-[15%] -ml-[7.5%]"
+              initial={{ opacity: 0, scale: 0.6, y: 40 }}
+              animate={{ opacity: 0.85, scale: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.3 + i * 0.08, ease: [0.22, 1, 0.36, 1] }}
+            >
+              <CardBack side={card.side} />
+            </motion.div>
+          </div>
         ))}
       </motion.div>
-
-      {/* Dark backing so the emblem stays the focus over the cards */}
-      <div className="absolute inset-[16%] rounded-full bg-bg-primary/85 shadow-[0_0_60px_20px_rgb(11_19_32/0.8)]" />
 
       {/* Fire / ice split disc, turning slowly */}
       <motion.div
