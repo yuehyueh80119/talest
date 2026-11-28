@@ -2,7 +2,7 @@ import { achievements as manualAchievements } from '../data/achievements'
 import { events as manualEvents } from '../data/events'
 import siteJson from '../data/generated/site-results.json'
 import { roster } from '../data/roster'
-import type { Achievement, DateString, SiteResults, TeamEvent } from '../types'
+import type { Achievement, DateString, EventTier, SiteResults, TeamEvent } from '../types'
 
 // Small summary written by scripts/sync-results.ts (daily GitHub Action). The full per-event
 // data lives in data/results.json and is not bundled into the site.
@@ -43,6 +43,64 @@ export function playerSummary(omnidexId: number | undefined): PlayerSummary | nu
     ties: player.ties,
     winRate: winRateOf(player.wins, matches),
     elo: player.elo,
+  }
+}
+
+/** Breaks ties between equally strong finishes: bigger events first. */
+const tierWeight: Record<EventTier, number> = {
+  worlds: 5,
+  nationals: 4,
+  ascent: 3,
+  regionals: 2,
+  'store-championships': 1,
+  regular: 0,
+}
+
+export interface HighlightFinish {
+  placement: number
+  event: string
+  tier: EventTier
+  entrants: number
+  date: string
+}
+
+export interface PlayerHighlights {
+  titles: number
+  topCuts: number
+  /** Best finishes: highest share of the field beaten first (placement ÷ players) */
+  best: HighlightFinish[]
+}
+
+/** A member's own notable finishes (from the sync), summarised for the back of their card. */
+export function playerHighlights(omnidexId: number | undefined, limit = 2): PlayerHighlights | null {
+  if (omnidexId === undefined) return null
+  const finishes = synced.notable.flatMap((result) => {
+    const own = result.members.find((m) => m.omnidexId === omnidexId)
+    return own ? [{ result, placement: own.placement }] : []
+  })
+  if (finishes.length === 0) return null
+  const best = [...finishes]
+    .sort(
+      (a, b) =>
+        a.placement / a.result.entrants - b.placement / b.result.entrants ||
+        tierWeight[b.result.category] - tierWeight[a.result.category] ||
+        b.result.date.localeCompare(a.result.date),
+    )
+    .slice(0, limit)
+    .map(({ result, placement }) => ({
+      placement,
+      event: result.name,
+      tier: result.category,
+      entrants: result.entrants,
+      date: result.date,
+    }))
+  return {
+    titles: finishes.filter((f) => f.placement === 1).length,
+    topCuts: finishes.filter(
+      ({ result, placement }) =>
+        result.cutSize > 0 && result.cutSize < result.entrants && placement <= result.cutSize,
+    ).length,
+    best,
   }
 }
 

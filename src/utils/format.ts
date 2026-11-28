@@ -34,7 +34,7 @@ export const dateParts = (value: DateString) => {
 export const formatDate = (value: DateString) => value.replaceAll('-', '.')
 
 /** 1 → '1st', 22 → '22nd', 13 → '13th' */
-const ordinal = (n: number) => {
+export const ordinal = (n: number) => {
   const suffixes = ['th', 'st', 'nd', 'rd']
   const v = n % 100
   return `${n}${suffixes[(v - 20) % 10] ?? suffixes[v] ?? suffixes[0]}`
