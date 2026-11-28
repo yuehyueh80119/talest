@@ -1,4 +1,14 @@
-import { motion, useReducedMotion } from 'framer-motion'
+import {
+  animate,
+  motion,
+  useMotionTemplate,
+  useMotionValue,
+  useReducedMotion,
+  useTime,
+  useTransform,
+  type MotionValue,
+} from 'framer-motion'
+import { useEffect } from 'react'
 import Logo from './Logo'
 
 // Fire & ice emblem for the hero: the TALEST mark over a slowly turning fire/ice split,
@@ -32,10 +42,65 @@ const SHARDS = Array.from({ length: 12 }, (_, i) => ({
 type Side = 'fire' | 'ice'
 
 /** Card backs evenly spaced on a ring around the emblem, alternating fire and ice. */
-const ORBIT: { side: Side; angle: number }[] = Array.from({ length: 6 }, (_, i) => ({
-  side: i % 2 === 0 ? 'fire' : 'ice',
-  angle: i * 60,
-}))
+const ORBIT: Side[] = Array.from({ length: 6 }, (_, i) => (i % 2 === 0 ? 'fire' : 'ice'))
+
+/** Orbit shape, in % of the emblem box: a tilted ellipse seen slightly from above. */
+const ORBIT_PERIOD = 24_000 // ms per lap
+const ORBIT_RX = 44 // horizontal radius
+const ORBIT_RY = 24 // vertical radius (the tilt)
+const ORBIT_CY = 52 // centre height
+
+/**
+ * One card on the 3D orbit. Position, size, facing and brightness all follow the card's angle:
+ * at the front (bottom) it is large, bright and drawn over the emblem; at the back (top) it is
+ * small, dim and drawn behind it; at the sides it turns edge-on.
+ */
+function OrbitingCard({
+  side,
+  index,
+  time,
+  intro,
+}: {
+  side: Side
+  index: number
+  time: MotionValue<number>
+  /** 0 → 1 as the cards fade in on load */
+  intro: MotionValue<number>
+}) {
+  const offset = (index / ORBIT.length) * Math.PI * 2
+  const angle = useTransform(time, (t) => (t / ORBIT_PERIOD) * Math.PI * 2 + offset)
+  // depth: 1 = closest to the viewer, -1 = furthest away
+  const depth = useTransform(angle, Math.cos)
+
+  const left = useTransform(angle, (a) => `${50 + ORBIT_RX * Math.sin(a)}%`)
+  const top = useTransform(angle, (a) => `${ORBIT_CY + ORBIT_RY * Math.cos(a)}%`)
+  const rotateY = useTransform(angle, (a) => (a * 180) / Math.PI)
+  const scale = useTransform(depth, [-1, 1], [0.65, 1.05])
+  const opacity = useTransform(() => intro.get() * (0.45 + 0.55 * ((depth.get() + 1) / 2)))
+  const brightness = useTransform(depth, [-1, 1], [0.55, 1.1])
+  const filter = useMotionTemplate`brightness(${brightness})`
+  const zIndex = useTransform(depth, (d) => (d > 0 ? 30 : 0))
+
+  return (
+    <motion.div
+      className="absolute aspect-[5/7] w-[15%]"
+      style={{
+        left,
+        top,
+        x: '-50%',
+        y: '-50%',
+        scale,
+        rotateY,
+        transformPerspective: 700,
+        opacity,
+        filter,
+        zIndex,
+      }}
+    >
+      <CardBack side={side} />
+    </motion.div>
+  )
+}
 
 const SIDE_STYLE: Record<Side, { tint: string; glow: string }> = {
   fire: { tint: 'from-[#3a1a0c] via-[#1d1410] to-[#120e10]', glow: 'rgb(249 115 22 / 0.35)' },
@@ -75,31 +140,20 @@ function CardBack({ side }: { side: Side }) {
 
 function HeroEmblem() {
   const reduceMotion = useReducedMotion()
+  const time = useTime()
+  // Hold the orbit still for people who ask for reduced motion
+  const stillTime = useMotionValue(ORBIT_PERIOD * 0.04)
+  const orbitTime = reduceMotion ? stillTime : time
+  const intro = useMotionValue(0)
+  useEffect(() => {
+    const controls = animate(intro, 1, { duration: 1, delay: 0.3, ease: 'easeOut' })
+    return () => controls.stop()
+  }, [intro])
 
   return (
     <div aria-hidden className="relative aspect-square w-[min(28rem,82vw)] select-none">
       {/* Dark backing so the emblem stands out from the cards around it */}
       <div className="absolute inset-[16%] rounded-full bg-bg-primary/85 shadow-[0_0_60px_20px_rgb(11_19_32/0.8)]" />
-
-      {/* Card backs circling the emblem, tops pointing outward */}
-      <motion.div
-        animate={reduceMotion ? undefined : { rotate: 360 }}
-        transition={{ duration: 40, repeat: Infinity, ease: 'linear' }}
-        className="absolute inset-0"
-      >
-        {ORBIT.map((card, i) => (
-          <div key={`card-${i}`} className="absolute inset-0" style={{ transform: `rotate(${card.angle}deg)` }}>
-            <motion.div
-              className="absolute left-1/2 top-[1%] aspect-[5/7] w-[15%] -ml-[7.5%]"
-              initial={{ opacity: 0, scale: 0.6, y: 40 }}
-              animate={{ opacity: 0.85, scale: 1, y: 0 }}
-              transition={{ duration: 0.8, delay: 0.3 + i * 0.08, ease: [0.22, 1, 0.36, 1] }}
-            >
-              <CardBack side={card.side} />
-            </motion.div>
-          </div>
-        ))}
-      </motion.div>
 
       {/* Fire / ice split disc, turning slowly */}
       <motion.div
@@ -160,11 +214,17 @@ function HeroEmblem() {
           />
         ))}
 
+      {/* Card backs orbiting the emblem in 3D: behind it at the top, in front of it at the bottom */}
+      {/* (No wrapper element: the cards' z-index must share a stacking context with the emblem.) */}
+      {ORBIT.map((side, i) => (
+        <OrbitingCard key={`card-${i}`} side={side} index={i} time={orbitTime} intro={intro} />
+      ))}
+
       {/* Emblem, floating, lit orange from the left and cyan from the right */}
       <motion.div
         animate={reduceMotion ? undefined : { y: [0, -12, 0] }}
         transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
-        className="absolute inset-0 flex items-center justify-center"
+        className="absolute inset-0 z-10 flex items-center justify-center"
       >
         <div
           style={{
