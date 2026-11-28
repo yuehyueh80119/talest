@@ -1,11 +1,9 @@
-import { ArrowUp, Handshake, Mail, Swords } from 'lucide-react'
-import { useState } from 'react'
+import { ArrowUp, Mail } from 'lucide-react'
 import { contactEmail } from '../data/contact'
 import { navLinks } from '../data/navigation'
 import { socialLinks } from '../data/social'
-import type { ContactTopic, SocialPlatform } from '../types'
+import type { SocialPlatform } from '../types'
 import BrandIcon from './BrandIcons'
-import ContactModal from './ContactModal'
 import Logo from './Logo'
 
 const currentYear = new Date().getFullYear()
@@ -16,15 +14,6 @@ const socialHover: Record<SocialPlatform, string> = {
 }
 
 function Footer() {
-  const [modalTopic, setModalTopic] = useState<ContactTopic>('sponsor')
-  const [isModalOpen, setIsModalOpen] = useState(false)
-
-  const openModal = (topic: ContactTopic) => {
-    setModalTopic(topic)
-    setIsModalOpen(true)
-  }
-
-
   return (
     <footer id="contact" className="relative scroll-mt-16 border-t border-white/5 bg-bg-primary">
       <div className="h-px bg-linear-to-r from-transparent via-gilt/60 to-transparent" />
@@ -41,25 +30,6 @@ function Footer() {
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-text-muted">
               Attack with fire, control with ice. TALEST, a competitive trading card game team.
             </p>
-
-            <ul className="mt-6 flex gap-3">
-              {socialLinks.map((link) => {
-                return (
-                  <li key={link.platform}>
-                    <a
-                      href={link.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label={link.label}
-                      title={link.label}
-                      className={`flex size-11 items-center justify-center rounded-sm border border-white/10 bg-bg-secondary text-text-muted transition ${socialHover[link.platform]}`}
-                    >
-                      <BrandIcon platform={link.platform} className="size-5" />
-                    </a>
-                  </li>
-                )
-              })}
-            </ul>
           </div>
 
           {/* Quick links */}
@@ -86,24 +56,24 @@ function Footer() {
             <h3 className="font-serif text-xs font-semibold tracking-[0.3em] text-gilt">
               CONTACT
             </h3>
-            <div className="grid grid-cols-2 gap-3">
-              <button
-                type="button"
-                onClick={() => openModal('sponsor')}
-                className="flex items-center justify-center gap-2 rounded-sm border border-accent-fire/40 bg-accent-fire/10 px-4 py-3 text-sm font-semibold text-accent-fire transition hover:border-accent-fire hover:bg-accent-fire/20"
-              >
-                <Handshake className="size-4" />
-                Sponsorships
-              </button>
-              <button
-                type="button"
-                onClick={() => openModal('scrim')}
-                className="flex items-center justify-center gap-2 rounded-sm border border-accent-ice/40 bg-accent-ice/10 px-4 py-3 text-sm font-semibold text-accent-ice transition hover:border-accent-ice hover:bg-accent-ice/20"
-              >
-                <Swords className="size-4" />
-                Scrim Requests
-              </button>
-            </div>
+            <ul className="flex gap-3">
+              {socialLinks.map((link) => {
+                return (
+                  <li key={link.platform}>
+                    <a
+                      href={link.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label={link.label}
+                      title={link.label}
+                      className={`flex size-11 items-center justify-center rounded-sm border border-white/10 bg-bg-secondary text-text-muted transition ${socialHover[link.platform]}`}
+                    >
+                      <BrandIcon platform={link.platform} className="size-5" />
+                    </a>
+                  </li>
+                )
+              })}
+            </ul>
 
             <a
               href={`mailto:${contactEmail}`}
@@ -126,12 +96,6 @@ function Footer() {
           </a>
         </div>
       </div>
-
-      <ContactModal
-        isOpen={isModalOpen}
-        initialTopic={modalTopic}
-        onClose={() => setIsModalOpen(false)}
-      />
     </footer>
   )
 }
