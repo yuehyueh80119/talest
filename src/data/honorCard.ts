@@ -12,5 +12,5 @@ export const honorCard: HonorCard = {
     { label: '勝率', value: '--' },
     { label: '賽季', value: '2026' },
   ],
-  flavor: '每一場都是練習，每一場都算數。',
+  flavor: '輸贏都是下一副牌的養分。',
 }
