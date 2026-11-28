@@ -1,7 +1,7 @@
 import type { Player } from '../types'
 
 // TALEST members. The page lays fire and ice out as a checkerboard (src/components/Roster.tsx),
-// keeping this order within each element; the page order sets each card's No. badge.
+// keeping this order within each element. Each card's No. badge is its place in this list.
 // omnidexId: the player's Grand Archive Omnidex ID (fractalofin.site/player/<id>.html);
 //   win rate, matches, Elo and results are filled in by the daily sync (scripts/sync-results.ts).
 // element: main element from the player's decks (Fire vs Water + Wind). role: most-played champion.

@@ -5,6 +5,9 @@ import type { Player } from '../types'
 import RosterCard from './RosterCard'
 import SectionHeading from './SectionHeading'
 
+/** Each player's No. badge: their place in roster.ts, the same at every screen width. */
+const rosterNumbers = new Map(roster.map((player, index) => [player.id, index + 1]))
+
 /** Cards per row at the current width, matching the list's Tailwind classes below. */
 const columnQueries = [
   { query: '(min-width: 1024px)', columns: 4 }, // lg
@@ -91,7 +94,7 @@ function Roster() {
                     delay: 0.15 + (index % 4) * 0.1,
                   }}
                 >
-                  <RosterCard player={player} number={index + 1} />
+                  <RosterCard player={player} number={rosterNumbers.get(player.id) ?? index + 1} />
                 </motion.div>
               </motion.li>
             ))}
