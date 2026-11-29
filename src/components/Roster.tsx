@@ -73,12 +73,14 @@ function Roster() {
         <p className="mt-6 text-center text-xs text-text-muted sm:hidden">← Swipe to see more →</p>
 
         {/*
-          Phone: a horizontal swipe row. sm and up: wrapped rows, last row centred.
+          Phone: a horizontal swipe row (overflow-y hidden: a sideways row would otherwise also
+          scroll up and down inside itself, cutting off the cards). sm and up: wrapped rows,
+          last row centred.
           Cards are dealt in: flipped from their back, fanned, then squared up.
         */}
         <ul
           ref={rowRef}
-          className="-mx-6 mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto px-6 pb-8 pt-6 [scrollbar-width:none] sm:mx-0 sm:mt-10 sm:snap-none sm:flex-wrap sm:justify-center sm:gap-6 sm:overflow-visible sm:px-0 [&::-webkit-scrollbar]:hidden"
+          className="-mx-6 mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto overflow-y-hidden px-6 pb-8 pt-6 [scrollbar-width:none] sm:mx-0 sm:mt-10 sm:snap-none sm:flex-wrap sm:justify-center sm:gap-6 sm:overflow-visible sm:px-0 [&::-webkit-scrollbar]:hidden"
         >
           {orderedRoster.map((player, index) => (
               // The li is never rotated, so its on-screen check uses the card's real
