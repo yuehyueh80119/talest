@@ -19,6 +19,7 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <SectionDivider />
         <About />
         <SectionDivider />
         <Roster />
@@ -26,7 +27,6 @@ function App() {
         <Achievements />
         <SectionDivider />
         <Events />
-        <SectionDivider />
       </main>
       <Footer />
     </MotionConfig>
