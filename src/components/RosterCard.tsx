@@ -3,6 +3,7 @@ import { Crown, Medal, RotateCw, Swords, Trophy, UserRound } from 'lucide-react'
 import { useState } from 'react'
 import type { Player } from '../types'
 import { ordinal, tierLabels } from '../utils/format'
+import { photoFor } from '../utils/playerPhotos'
 import { playerHighlights, playerSummary } from '../utils/results'
 import { ArtWindow, CardFrame, CornerBadge, NamePlate } from './CardParts'
 import { elementThemes } from './elementThemes'
@@ -22,6 +23,7 @@ function RosterCard({ player, number }: RosterCardProps) {
   const [isFlipped, setIsFlipped] = useState(false)
   const theme = elementThemes[player.element]
   const summary = playerSummary(player.omnidexId)
+  const photo = photoFor(player)
   const highlights = playerHighlights(player.omnidexId, 3)
   const winRate = summary?.winRate ?? player.winRate
   const matches = summary?.matches ?? player.matches
@@ -72,9 +74,10 @@ function RosterCard({ player, number }: RosterCardProps) {
             <NamePlate badge={badge} name={player.handle} element={player.element} />
 
             <ArtWindow>
-              {player.photo ? (
+              {photo ? (
                 <img
-                  src={player.photo}
+                  src={photo}
+                  loading="lazy"
                   alt={player.handle}
                   className="size-full object-cover object-top"
                 />
@@ -116,8 +119,8 @@ function RosterCard({ player, number }: RosterCardProps) {
               {[
                 { label: 'Win Rate', icon: Trophy, value: formatStat(winRate, '%'), accent: true },
                 { label: 'Matches', icon: Swords, value: formatStat(matches), accent: false },
-                // Global rank: no data source yet, so it shows a dash until the sync stores one
-                { label: 'Rank', icon: Medal, value: formatStat(null), accent: false },
+                // Global rank (by CP) from the member's latest event in the Omnidex sync
+                { label: 'Rank', icon: Medal, value: summary?.rank ? `#${summary.rank}` : '--', accent: false },
               ].map((stat) => (
                 <div
                   key={stat.label}

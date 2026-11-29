@@ -5,7 +5,7 @@ import type { Player } from '../types'
 // omnidexId: the player's Grand Archive Omnidex ID (fractalofin.site/player/<id>.html);
 //   win rate, matches, Elo and results are filled in by the daily sync (scripts/sync-results.ts).
 // element: main element from the player's decks (Fire vs Water + Wind). role: most-played champion.
-// To add a photo, put it in src/assets/players/ and import it here.
+// Photos: src/assets/players/<handle in lowercase>.jpg (e.g. yueh.jpg), matched in src/utils/playerPhotos.ts.
 export const roster: Player[] = [
   {
     id: 'p1',
