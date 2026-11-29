@@ -3,7 +3,8 @@ import { ChevronDown, Crown, Medal, RefreshCw, Swords, Trophy, type LucideIcon }
 import { useRef, useState } from 'react'
 import type { Achievement } from '../types'
 import { formatDate, parseDate, placementLabel, tierLabels } from '../utils/format'
-import { allAchievements, resultsUpdatedAt } from '../utils/results'
+import { roster } from '../data/roster'
+import { allAchievements, playerSummary, resultsUpdatedAt } from '../utils/results'
 import CountUp from './CountUp'
 import SectionHeading from './SectionHeading'
 
@@ -12,10 +13,17 @@ const sorted = [...achievements].sort(
   (a, b) => parseDate(b.date).getTime() - parseDate(a.date).getTime(),
 )
 
+/** Members whose current global rank (from the Omnidex sync) is in the top 100 */
+const TOP_RANK = 100
+const topRankedMembers = roster.filter((player) => {
+  const rank = playerSummary(player.omnidexId)?.rank
+  return rank != null && rank <= TOP_RANK
+}).length
+
 const stats: { label: string; value: number; icon: LucideIcon }[] = [
   { label: 'Champion', value: achievements.filter((a) => a.placement === 1).length, icon: Crown },
   { label: 'Top Cuts', value: achievements.filter((a) => a.madeCut).length, icon: Swords },
-  { label: 'Top Finishes', value: achievements.length, icon: Trophy },
+  { label: `Top ${TOP_RANK} Players`, value: topRankedMembers, icon: Medal },
 ]
 
 interface MedalStyle {

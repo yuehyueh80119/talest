@@ -132,6 +132,8 @@ export interface SyncedEventResult {
   byes: number
   /** Season-scoped Elo after the event, if reported */
   elo: number | null
+  /** Global ranking (by CP) after the event; missing on results synced before ranks were stored */
+  rank?: number | null
 }
 
 export interface SyncedPlayer {
@@ -171,6 +173,8 @@ export interface SitePlayerSummary {
   ties: number
   /** Most recent Elo reported by Omnidex */
   elo: number | null
+  /** Most recent global ranking reported by Omnidex */
+  rank: number | null
 }
 
 export interface SiteNotableResult {

@@ -80,6 +80,8 @@ interface ApiEventPlayer {
   id: number
   username: string
   country: string
+  /** Global ranking (by CP) as of this event */
+  rank?: number
   scores?: { elo?: { value?: number } }
 }
 
@@ -187,8 +189,9 @@ function buildSiteResults(results: SyncedResults): SiteResults {
       wins: sum((e) => e.wins),
       losses: sum((e) => e.losses),
       ties: sum((e) => e.ties),
-      // Elo is one current rating, so take the latest from any event
+      // Elo and rank are current values, so take the latest from any event
       elo: player.events.find((e) => e.elo !== null)?.elo ?? null,
+      rank: player.events.find((e) => e.rank != null)?.rank ?? null,
     }
     for (const result of counted) {
       if (!isNotable(result)) continue
@@ -289,8 +292,22 @@ async function recordFinishedEvent(event: ApiEvent, membersHere: number[], resul
       ties: standing?.statsTies ?? 0,
       byes: standing?.statsByes ?? 0,
       elo: score?.scores?.elo?.value ?? null,
+      rank: score?.rank ?? null,
     }
     player.events = player.events.filter((e) => e.eventId !== event.id).concat(result)
+  }
+}
+
+/**
+ * Rank moves as other players play, so refresh it every run from each member's latest
+ * event (one request per member). This also fills results stored before ranks were synced.
+ */
+async function refreshRanks(results: SyncedResults) {
+  for (const player of Object.values(results.players)) {
+    const latest = player.events[0]
+    if (!latest) continue
+    const scores = (await fetchJson<ApiEventPlayer[]>(`${API}/${latest.eventId}/players`)) ?? []
+    latest.rank = scores.find((p) => p.id === player.omnidexId)?.rank ?? null
   }
 }
 
@@ -420,6 +437,7 @@ async function main() {
   for (const player of Object.values(results.players)) {
     player.events.sort((a, b) => b.date.localeCompare(a.date) || b.eventId - a.eventId)
   }
+  await refreshRanks(results)
   results.upcoming = [...upcoming.values()].sort((a, b) => a.startsAt.localeCompare(b.startsAt))
   results.updatedAt = new Date().toISOString()
   await writeJson(RESULTS_PATH, results)

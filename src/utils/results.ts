@@ -25,6 +25,8 @@ export interface PlayerSummary {
   winRate: number | null
   /** Most recent Elo reported by Omnidex */
   elo: number | null
+  /** Most recent global ranking reported by Omnidex */
+  rank: number | null
 }
 
 const winRateOf = (wins: number, matches: number) =>
@@ -43,6 +45,7 @@ export function playerSummary(omnidexId: number | undefined): PlayerSummary | nu
     ties: player.ties,
     winRate: winRateOf(player.wins, matches),
     elo: player.elo,
+    rank: player.rank ?? null,
   }
 }
 
