@@ -4,7 +4,7 @@ import { useState } from 'react'
 import type { Player } from '../types'
 import { ordinal, tierLabels } from '../utils/format'
 import { playerHighlights, playerSummary } from '../utils/results'
-import { ArtWindow, CardFrame, CornerBadge, NamePlate, TypeLine } from './CardParts'
+import { ArtWindow, CardFrame, CornerBadge, NamePlate } from './CardParts'
 import { elementThemes } from './elementThemes'
 
 const formatStat = (value: number | null, suffix = '') =>
@@ -88,10 +88,6 @@ function RosterCard({ player, number }: RosterCardProps) {
                 </>
               )}
             </ArtWindow>
-
-            <TypeLine element={player.element}>
-              Champion — {theme.label} · {player.role}
-            </TypeLine>
 
             <p className="flex items-center justify-center gap-1.5 pb-0.5 font-serif text-[10px] tracking-[0.2em] text-frame/70">
               <RotateCw className="size-3" />
