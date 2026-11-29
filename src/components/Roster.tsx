@@ -1,7 +1,6 @@
 import { motion } from 'framer-motion'
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { roster } from '../data/roster'
-import { useSwipeRow } from '../hooks/useSwipeRow'
 import type { Player } from '../types'
 import RosterCard from './RosterCard'
 import SectionHeading from './SectionHeading'
@@ -58,9 +57,6 @@ const rosterNumbers = new Map(checkerboard(roster, 4).map((player, index) => [pl
 function Roster() {
   const columns = useColumns()
   const orderedRoster = useMemo(() => checkerboard(roster, columns), [columns])
-  // Phone swipe row: sideways swipes move the cards without also scrolling the page
-  const rowRef = useRef<HTMLUListElement>(null)
-  useSwipeRow(rowRef, columns === 1)
 
   return (
     <section id="members" className="relative scroll-mt-16 py-24">
@@ -79,8 +75,7 @@ function Roster() {
           Cards are dealt in: flipped from their back, fanned, then squared up.
         */}
         <ul
-          ref={rowRef}
-          className="-mx-6 mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto overflow-y-hidden px-6 pb-8 pt-6 [scrollbar-width:none] sm:mx-0 sm:mt-10 sm:snap-none sm:flex-wrap sm:justify-center sm:gap-6 sm:overflow-visible sm:px-0 [&::-webkit-scrollbar]:hidden"
+          className="-mx-6 mt-4 flex snap-x snap-mandatory gap-4 overflow-x-auto overflow-y-hidden overscroll-x-contain px-6 pb-8 pt-6 [scrollbar-width:none] sm:mx-0 sm:mt-10 sm:snap-none sm:flex-wrap sm:justify-center sm:gap-6 sm:overflow-visible sm:px-0 [&::-webkit-scrollbar]:hidden"
         >
           {orderedRoster.map((player, index) => (
               // The li is never rotated, so its on-screen check uses the card's real
