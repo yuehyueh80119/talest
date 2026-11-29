@@ -24,8 +24,9 @@ interface MedalStyle {
   glow: string
 }
 
-/** How many timeline entries show before "Show all". */
+/** How many timeline entries show at first, and how many more each "Show more" adds. */
 const INITIAL_COUNT = 8
+const STEP = 10
 
 const updatedLabel = resultsUpdatedAt
   ? new Date(resultsUpdatedAt).toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' })
@@ -128,9 +129,18 @@ function AchievementCard({ item }: { item: Achievement }) {
 }
 
 function Achievements() {
-  const [showAll, setShowAll] = useState(false)
-  const visible = showAll ? sorted : sorted.slice(0, INITIAL_COUNT)
+  const [count, setCount] = useState(INITIAL_COUNT)
+  const visible = sorted.slice(0, count)
+  const remaining = sorted.length - visible.length
   const timelineRef = useRef<HTMLOListElement>(null)
+
+  const showMore = () => setCount((current) => current + STEP)
+  // Collapse back to the first entries and bring the top of the list back on screen,
+  // since the button the visitor just pressed moves far up the page
+  const showLess = () => {
+    setCount(INITIAL_COUNT)
+    timelineRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+  }
   const { scrollYProgress } = useScroll({
     target: timelineRef,
     offset: ['start 75%', 'end 60%'],
@@ -229,11 +239,13 @@ function Achievements() {
           <div className="mt-10 text-center">
             <button
               type="button"
-              onClick={() => setShowAll((value) => !value)}
+              onClick={remaining > 0 ? showMore : showLess}
               className="inline-flex items-center gap-1.5 rounded-sm border border-frame/40 bg-linear-to-b from-[#3a3d46] to-[#23252c] px-5 py-2 font-serif text-sm font-semibold text-text-main transition hover:border-frame"
             >
-              {showAll ? 'Show less' : `Show all ${sorted.length}`}
-              <ChevronDown className={`size-4 transition-transform ${showAll ? 'rotate-180' : ''}`} />
+              {remaining > 0 ? `Show ${Math.min(STEP, remaining)} more` : 'Show less'}
+              <ChevronDown
+                className={`size-4 transition-transform ${remaining > 0 ? '' : 'rotate-180'}`}
+              />
             </button>
           </div>
         )}
