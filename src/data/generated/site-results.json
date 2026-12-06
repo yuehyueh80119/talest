@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:51:12.221Z",
+  "updatedAt": "2026-12-06T19:47:49.867Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -19,7 +19,7 @@
       "losses": 105,
       "ties": 27,
       "elo": 1375,
-      "rank": 1537
+      "rank": 1550
     },
     "1226": {
       "omnidexId": 1226,
@@ -39,7 +39,7 @@
       "losses": 129,
       "ties": 48,
       "elo": 1423,
-      "rank": 67
+      "rank": 68
     },
     "3547": {
       "omnidexId": 3547,
@@ -48,7 +48,7 @@
       "wins": 246,
       "losses": 136,
       "ties": 42,
-      "elo": 1442,
+      "elo": 1443,
       "rank": 30
     },
     "4101": {
@@ -58,8 +58,8 @@
       "wins": 123,
       "losses": 119,
       "ties": 16,
-      "elo": 1327,
-      "rank": 365
+      "elo": 1319,
+      "rank": 367
     },
     "7086": {
       "omnidexId": 7086,
@@ -68,8 +68,8 @@
       "wins": 299,
       "losses": 130,
       "ties": 65,
-      "elo": 1468,
-      "rank": 299
+      "elo": 1462,
+      "rank": 292
     },
     "7352": {
       "omnidexId": 7352,
@@ -79,7 +79,7 @@
       "losses": 70,
       "ties": 26,
       "elo": 1451,
-      "rank": 570
+      "rank": 576
     },
     "8054": {
       "omnidexId": 8054,
@@ -89,7 +89,7 @@
       "losses": 120,
       "ties": 37,
       "elo": 1422,
-      "rank": 1008
+      "rank": 1014
     },
     "9134": {
       "omnidexId": 9134,
@@ -99,7 +99,7 @@
       "losses": 111,
       "ties": 32,
       "elo": 1489,
-      "rank": 68
+      "rank": 69
     },
     "9669": {
       "omnidexId": 9669,
@@ -108,8 +108,8 @@
       "wins": 146,
       "losses": 85,
       "ties": 19,
-      "elo": 1514,
-      "rank": 744
+      "elo": 1518,
+      "rank": 574
     },
     "12302": {
       "omnidexId": 12302,
@@ -129,7 +129,7 @@
       "losses": 111,
       "ties": 49,
       "elo": 1452,
-      "rank": 342
+      "rank": 343
     },
     "15191": {
       "omnidexId": 15191,
@@ -139,7 +139,7 @@
       "losses": 106,
       "ties": 31,
       "elo": 1440,
-      "rank": 110
+      "rank": 109
     }
   },
   "notable": [
