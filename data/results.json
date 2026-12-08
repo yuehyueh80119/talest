@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-07T20:29:38.393Z",
+  "updatedAt": "2026-12-08T20:01:08.709Z",
   "players": {
     "839": {
       "omnidexId": 839,
       "username": "Tora",
       "country": "TW",
       "events": [
+        {
+          "eventId": 73088,
+          "name": "【GA】漫果子大直店週二 GrandArchive交流賽",
+          "date": "2026-12-08",
+          "category": "regular",
+          "online": false,
+          "host": "MGZDazhi",
+          "country": "TW",
+          "entrants": 6,
+          "cutSize": 0,
+          "placement": 3,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1417,
+          "rank": 443
+        },
         {
           "eventId": 69625,
           "name": "【GA】漫果子大直店週二 GrandArchive交流賽",
@@ -1306,7 +1324,7 @@
           "ties": 1,
           "byes": 0,
           "elo": 1375,
-          "rank": 1616
+          "rank": 1637
         },
         {
           "eventId": 64770,
@@ -6151,7 +6169,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1319,
-          "rank": 456
+          "rank": 458
         },
         {
           "eventId": 69114,
@@ -6942,7 +6960,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1462,
-          "rank": 381
+          "rank": 383
         },
         {
           "eventId": 70148,
@@ -8260,7 +8278,7 @@
           "ties": 1,
           "byes": 0,
           "elo": 1451,
-          "rank": 681
+          "rank": 691
         },
         {
           "eventId": 59730,
@@ -8863,7 +8881,7 @@
           "ties": 1,
           "byes": 0,
           "elo": 1422,
-          "rank": 1091
+          "rank": 1097
         },
         {
           "eventId": 63274,
@@ -10835,7 +10853,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1518,
-          "rank": 678
+          "rank": 687
         },
         {
           "eventId": 66319,
@@ -12638,7 +12656,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1452,
-          "rank": 430
+          "rank": 432
         },
         {
           "eventId": 68718,
