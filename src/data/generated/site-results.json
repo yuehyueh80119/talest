@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T20:01:08.709Z",
+  "updatedAt": "2026-12-09T20:10:51.881Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -9,7 +9,7 @@
       "losses": 148,
       "ties": 42,
       "elo": 1417,
-      "rank": 443
+      "rank": 446
     },
     "1058": {
       "omnidexId": 1058,
@@ -19,7 +19,7 @@
       "losses": 105,
       "ties": 27,
       "elo": 1375,
-      "rank": 1637
+      "rank": 1649
     },
     "1226": {
       "omnidexId": 1226,
@@ -39,7 +39,7 @@
       "losses": 129,
       "ties": 48,
       "elo": 1423,
-      "rank": 91
+      "rank": 93
     },
     "3547": {
       "omnidexId": 3547,
@@ -59,7 +59,7 @@
       "losses": 119,
       "ties": 16,
       "elo": 1319,
-      "rank": 458
+      "rank": 460
     },
     "7086": {
       "omnidexId": 7086,
@@ -69,7 +69,7 @@
       "losses": 130,
       "ties": 65,
       "elo": 1462,
-      "rank": 383
+      "rank": 384
     },
     "7352": {
       "omnidexId": 7352,
@@ -79,7 +79,7 @@
       "losses": 70,
       "ties": 26,
       "elo": 1451,
-      "rank": 691
+      "rank": 693
     },
     "8054": {
       "omnidexId": 8054,
@@ -89,7 +89,7 @@
       "losses": 120,
       "ties": 37,
       "elo": 1422,
-      "rank": 1097
+      "rank": 1103
     },
     "9134": {
       "omnidexId": 9134,
@@ -99,7 +99,7 @@
       "losses": 111,
       "ties": 32,
       "elo": 1489,
-      "rank": 93
+      "rank": 95
     },
     "9669": {
       "omnidexId": 9669,
@@ -109,7 +109,7 @@
       "losses": 85,
       "ties": 19,
       "elo": 1518,
-      "rank": 687
+      "rank": 689
     },
     "12302": {
       "omnidexId": 12302,
