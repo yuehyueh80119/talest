@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T20:10:51.881Z",
+  "updatedAt": "2026-12-10T20:23:03.018Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1417,
-          "rank": 446
+          "rank": 447
         },
         {
           "eventId": 69625,
@@ -1324,7 +1324,7 @@
           "ties": 1,
           "byes": 0,
           "elo": 1375,
-          "rank": 1649
+          "rank": 1675
         },
         {
           "eventId": 64770,
@@ -2064,6 +2064,24 @@
       "username": "Egg",
       "country": "TW",
       "events": [
+        {
+          "eventId": 73412,
+          "name": "BO1練習賽",
+          "date": "2026-12-10",
+          "category": "regular",
+          "online": false,
+          "host": "KYD遊樂園",
+          "country": "TW",
+          "entrants": 4,
+          "cutSize": 0,
+          "placement": 4,
+          "wins": 0,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1517,
+          "rank": 19
+        },
         {
           "eventId": 69981,
           "name": "BO1練習賽",
@@ -3533,7 +3551,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1423,
-          "rank": 93
+          "rank": 96
         },
         {
           "eventId": 67176,
@@ -4850,7 +4868,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1443,
-          "rank": 40
+          "rank": 41
         },
         {
           "eventId": 73012,
@@ -6169,7 +6187,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1319,
-          "rank": 460
+          "rank": 462
         },
         {
           "eventId": 69114,
@@ -6960,7 +6978,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1462,
-          "rank": 384
+          "rank": 386
         },
         {
           "eventId": 70148,
@@ -8278,7 +8296,7 @@
           "ties": 1,
           "byes": 0,
           "elo": 1451,
-          "rank": 693
+          "rank": 707
         },
         {
           "eventId": 59730,
@@ -8881,7 +8899,7 @@
           "ties": 1,
           "byes": 0,
           "elo": 1422,
-          "rank": 1103
+          "rank": 1113
         },
         {
           "eventId": 63274,
@@ -9926,7 +9944,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1489,
-          "rank": 95
+          "rank": 100
         },
         {
           "eventId": 72909,
@@ -10871,7 +10889,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1518,
-          "rank": 689
+          "rank": 704
         },
         {
           "eventId": 66319,
@@ -11560,7 +11578,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1467,
-          "rank": 23
+          "rank": 24
         },
         {
           "eventId": 67278,
@@ -12674,7 +12692,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1452,
-          "rank": 432
+          "rank": 434
         },
         {
           "eventId": 68718,
@@ -13804,7 +13822,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1440,
-          "rank": 139
+          "rank": 140
         },
         {
           "eventId": 67955,
@@ -14796,5 +14814,17 @@
       ]
     }
   },
-  "upcoming": []
+  "upcoming": [
+    {
+      "eventId": 73434,
+      "name": "nameless champion Draft",
+      "startsAt": "2026-12-10T11:50:00.000Z",
+      "category": "regular",
+      "online": false,
+      "host": "CFP Taichung",
+      "members": [
+        3547
+      ]
+    }
+  ]
 }
