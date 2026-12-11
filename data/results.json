@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:23:03.018Z",
+  "updatedAt": "2026-12-11T20:20:27.616Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1417,
-          "rank": 447
+          "rank": 448
         },
         {
           "eventId": 69625,
@@ -1324,7 +1324,7 @@
           "ties": 1,
           "byes": 0,
           "elo": 1375,
-          "rank": 1675
+          "rank": 1693
         },
         {
           "eventId": 64770,
@@ -2064,6 +2064,24 @@
       "username": "Egg",
       "country": "TW",
       "events": [
+        {
+          "eventId": 73558,
+          "name": "BO1練習賽",
+          "date": "2026-12-11",
+          "category": "regular",
+          "online": false,
+          "host": "KYD遊樂園",
+          "country": "TW",
+          "entrants": 4,
+          "cutSize": 0,
+          "placement": 3,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1517.18408328352,
+          "rank": -1
+        },
         {
           "eventId": 73412,
           "name": "BO1練習賽",
@@ -3551,7 +3569,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1423,
-          "rank": 96
+          "rank": 98
         },
         {
           "eventId": 67176,
@@ -4852,6 +4870,42 @@
       "username": "Mushroom",
       "country": "TW",
       "events": [
+        {
+          "eventId": 73561,
+          "name": "1211",
+          "date": "2026-12-11",
+          "category": "regular",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 10,
+          "cutSize": 0,
+          "placement": 9,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1443.42728321792,
+          "rank": -1
+        },
+        {
+          "eventId": 73434,
+          "name": "nameless champion Draft",
+          "date": "2026-12-10",
+          "category": "regular",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 10,
+          "cutSize": 0,
+          "placement": 5,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1443.42728321792,
+          "rank": -1
+        },
         {
           "eventId": 73035,
           "name": "1206加倍",
@@ -6187,7 +6241,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1319,
-          "rank": 462
+          "rank": 463
         },
         {
           "eventId": 69114,
@@ -6978,7 +7032,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1462,
-          "rank": 386
+          "rank": 387
         },
         {
           "eventId": 70148,
@@ -8296,7 +8350,7 @@
           "ties": 1,
           "byes": 0,
           "elo": 1451,
-          "rank": 707
+          "rank": 715
         },
         {
           "eventId": 59730,
@@ -8899,7 +8953,7 @@
           "ties": 1,
           "byes": 0,
           "elo": 1422,
-          "rank": 1113
+          "rank": 1122
         },
         {
           "eventId": 63274,
@@ -9944,7 +9998,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1489,
-          "rank": 100
+          "rank": 101
         },
         {
           "eventId": 72909,
@@ -10889,7 +10943,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1518,
-          "rank": 704
+          "rank": 711
         },
         {
           "eventId": 66319,
@@ -13822,7 +13876,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1440,
-          "rank": 140
+          "rank": 141
         },
         {
           "eventId": 67955,
@@ -14814,17 +14868,5 @@
       ]
     }
   },
-  "upcoming": [
-    {
-      "eventId": 73434,
-      "name": "nameless champion Draft",
-      "startsAt": "2026-12-10T11:50:00.000Z",
-      "category": "regular",
-      "online": false,
-      "host": "CFP Taichung",
-      "members": [
-        3547
-      ]
-    }
-  ]
+  "upcoming": []
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:23:03.018Z",
+  "updatedAt": "2026-12-11T20:20:27.616Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -9,7 +9,7 @@
       "losses": 148,
       "ties": 42,
       "elo": 1417,
-      "rank": 447
+      "rank": 448
     },
     "1058": {
       "omnidexId": 1058,
@@ -19,7 +19,7 @@
       "losses": 105,
       "ties": 27,
       "elo": 1375,
-      "rank": 1675
+      "rank": 1693
     },
     "1226": {
       "omnidexId": 1226,
@@ -28,8 +28,8 @@
       "wins": 334,
       "losses": 143,
       "ties": 49,
-      "elo": 1517,
-      "rank": 19
+      "elo": 1517.18408328352,
+      "rank": -1
     },
     "2455": {
       "omnidexId": 2455,
@@ -39,7 +39,7 @@
       "losses": 129,
       "ties": 48,
       "elo": 1423,
-      "rank": 96
+      "rank": 98
     },
     "3547": {
       "omnidexId": 3547,
@@ -48,8 +48,8 @@
       "wins": 246,
       "losses": 136,
       "ties": 42,
-      "elo": 1443,
-      "rank": 41
+      "elo": 1443.42728321792,
+      "rank": -1
     },
     "4101": {
       "omnidexId": 4101,
@@ -59,7 +59,7 @@
       "losses": 119,
       "ties": 16,
       "elo": 1319,
-      "rank": 462
+      "rank": 463
     },
     "7086": {
       "omnidexId": 7086,
@@ -69,7 +69,7 @@
       "losses": 130,
       "ties": 65,
       "elo": 1462,
-      "rank": 386
+      "rank": 387
     },
     "7352": {
       "omnidexId": 7352,
@@ -79,7 +79,7 @@
       "losses": 70,
       "ties": 26,
       "elo": 1451,
-      "rank": 707
+      "rank": 715
     },
     "8054": {
       "omnidexId": 8054,
@@ -89,7 +89,7 @@
       "losses": 120,
       "ties": 37,
       "elo": 1422,
-      "rank": 1113
+      "rank": 1122
     },
     "9134": {
       "omnidexId": 9134,
@@ -99,7 +99,7 @@
       "losses": 111,
       "ties": 32,
       "elo": 1489,
-      "rank": 100
+      "rank": 101
     },
     "9669": {
       "omnidexId": 9669,
@@ -109,7 +109,7 @@
       "losses": 85,
       "ties": 19,
       "elo": 1518,
-      "rank": 704
+      "rank": 711
     },
     "12302": {
       "omnidexId": 12302,
@@ -139,7 +139,7 @@
       "losses": 106,
       "ties": 31,
       "elo": 1440,
-      "rank": 140
+      "rank": 141
     }
   },
   "notable": [
