@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-11T20:20:27.616Z",
+  "updatedAt": "2026-12-12T20:17:45.084Z",
   "players": {
     "839": {
       "omnidexId": 839,
       "username": "Tora",
       "country": "TW",
       "events": [
+        {
+          "eventId": 73626,
+          "name": "進階挑戰賽( º﹃º )",
+          "date": "2026-12-12",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印松江店 CFPSongChiang",
+          "country": "TW",
+          "entrants": 12,
+          "cutSize": 4,
+          "placement": 10,
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1417.29016025238,
+          "rank": -1
+        },
         {
           "eventId": 73088,
           "name": "【GA】漫果子大直店週二 GrandArchive交流賽",
@@ -6225,6 +6243,24 @@
       "username": "Tetsu",
       "country": "TW",
       "events": [
+        {
+          "eventId": 73626,
+          "name": "進階挑戰賽( º﹃º )",
+          "date": "2026-12-12",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印松江店 CFPSongChiang",
+          "country": "TW",
+          "entrants": 12,
+          "cutSize": 4,
+          "placement": 4,
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1319.29172918752,
+          "rank": -1
+        },
         {
           "eventId": 73044,
           "name": "慶典加倍周",
