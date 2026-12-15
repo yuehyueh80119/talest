@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-14T20:13:22.800Z",
+  "updatedAt": "2026-12-15T20:14:46.917Z",
   "players": {
     "839": {
       "omnidexId": 839,
       "username": "Tora",
       "country": "TW",
       "events": [
+        {
+          "eventId": 73090,
+          "name": "【GA】漫果子大直店週二 GrandArchive交流賽",
+          "date": "2026-12-15",
+          "category": "regular",
+          "online": false,
+          "host": "MGZDazhi",
+          "country": "TW",
+          "entrants": 8,
+          "cutSize": 0,
+          "placement": 4,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1414,
+          "rank": 46
+        },
         {
           "eventId": 73626,
           "name": "進階挑戰賽( º﹃º )",
@@ -1326,6 +1344,24 @@
       "username": "Bob",
       "country": "TW",
       "events": [
+        {
+          "eventId": 73871,
+          "name": "20261215 先鋒戰",
+          "date": "2026-12-15",
+          "category": "regular",
+          "online": false,
+          "host": "Cat Footprints Amusement Park",
+          "country": "TW",
+          "entrants": 6,
+          "cutSize": 0,
+          "placement": 4,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1376,
+          "rank": 128
+        },
         {
           "eventId": 65134,
           "name": "店冠賽",
@@ -4904,7 +4940,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1450,
-          "rank": 4
+          "rank": 9
         },
         {
           "eventId": 73561,
@@ -14922,5 +14958,17 @@
       ]
     }
   },
-  "upcoming": []
+  "upcoming": [
+    {
+      "eventId": 73866,
+      "name": "1215",
+      "startsAt": "2026-12-15T11:00:00.000Z",
+      "category": "regular",
+      "online": false,
+      "host": "CFP Taichung",
+      "members": [
+        3547
+      ]
+    }
+  ]
 }
