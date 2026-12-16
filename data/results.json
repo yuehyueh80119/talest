@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T20:14:46.917Z",
+  "updatedAt": "2026-12-16T19:33:00.703Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1414,
-          "rank": 46
+          "rank": 76
         },
         {
           "eventId": 73626,
@@ -1360,7 +1360,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1376,
-          "rank": 128
+          "rank": 189
         },
         {
           "eventId": 65134,
@@ -4924,6 +4924,24 @@
       "username": "Mushroom",
       "country": "TW",
       "events": [
+        {
+          "eventId": 73866,
+          "name": "1215",
+          "date": "2026-12-15",
+          "category": "regular",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 8,
+          "cutSize": 0,
+          "placement": 5,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1444,
+          "rank": 10
+        },
         {
           "eventId": 73708,
           "name": "1213",
@@ -14958,17 +14976,5 @@
       ]
     }
   },
-  "upcoming": [
-    {
-      "eventId": 73866,
-      "name": "1215",
-      "startsAt": "2026-12-15T11:00:00.000Z",
-      "category": "regular",
-      "online": false,
-      "host": "CFP Taichung",
-      "members": [
-        3547
-      ]
-    }
-  ]
+  "upcoming": []
 }
