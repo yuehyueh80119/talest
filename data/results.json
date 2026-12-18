@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:38:07.614Z",
+  "updatedAt": "2026-12-18T19:38:53.822Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1414,
-          "rank": 99
+          "rank": 125
         },
         {
           "eventId": 73626,
@@ -1360,7 +1360,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1376,
-          "rank": 247
+          "rank": 314
         },
         {
           "eventId": 65134,
@@ -4940,7 +4940,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1441,
-          "rank": 11
+          "rank": 19
         },
         {
           "eventId": 73866,
