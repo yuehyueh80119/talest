@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:38:53.822Z",
+  "updatedAt": "2026-12-19T19:30:47.378Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1414,
-          "rank": 125
+          "rank": 163
         },
         {
           "eventId": 73626,
@@ -1344,6 +1344,24 @@
       "username": "Bob",
       "country": "TW",
       "events": [
+        {
+          "eventId": 74202,
+          "name": "20261219 GA週賽",
+          "date": "2026-12-19",
+          "category": "regular",
+          "online": false,
+          "host": "Cat Footprints Amusement Park",
+          "country": "TW",
+          "entrants": 10,
+          "cutSize": 0,
+          "placement": 2,
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1382,
+          "rank": 169
+        },
         {
           "eventId": 73871,
           "name": "20261215 先鋒戰",
@@ -4940,7 +4958,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1441,
-          "rank": 19
+          "rank": 25
         },
         {
           "eventId": 73866,
@@ -14994,5 +15012,20 @@
       ]
     }
   },
-  "upcoming": []
+  "upcoming": [
+    {
+      "eventId": 74201,
+      "name": "進階挑戰",
+      "startsAt": "2026-12-19T06:05:00.000Z",
+      "category": "regular",
+      "online": false,
+      "host": "貓腳印松江店 CFPSongChiang",
+      "members": [
+        3547,
+        4101,
+        9134,
+        12302
+      ]
+    }
+  ]
 }

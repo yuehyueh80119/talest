@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:38:53.822Z",
+  "updatedAt": "2026-12-19T19:30:47.378Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -9,7 +9,7 @@
       "losses": 148,
       "ties": 42,
       "elo": 1414,
-      "rank": 125
+      "rank": 163
     },
     "1058": {
       "omnidexId": 1058,
@@ -18,8 +18,8 @@
       "wins": 158,
       "losses": 105,
       "ties": 27,
-      "elo": 1376,
-      "rank": 314
+      "elo": 1382,
+      "rank": 169
     },
     "1226": {
       "omnidexId": 1226,
@@ -49,7 +49,7 @@
       "losses": 136,
       "ties": 42,
       "elo": 1441,
-      "rank": 19
+      "rank": 25
     },
     "4101": {
       "omnidexId": 4101,
