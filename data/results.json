@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T22:10:43.419Z",
+  "updatedAt": "2026-12-22T01:15:12.977Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1407,
-          "rank": 180
+          "rank": 199
         },
         {
           "eventId": 73090,
@@ -1378,7 +1378,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1382,
-          "rank": 206
+          "rank": 227
         },
         {
           "eventId": 73871,
@@ -3644,6 +3644,24 @@
       "country": "TW",
       "events": [
         {
+          "eventId": 74458,
+          "name": "淡水 貓腳印 週一 新人鬥技場",
+          "date": "2026-12-21",
+          "category": "regular",
+          "online": false,
+          "host": "Cat Footprints Tamsui Gameshop",
+          "country": "TW",
+          "entrants": 8,
+          "cutSize": 0,
+          "placement": 1,
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1426,
+          "rank": 102
+        },
+        {
           "eventId": 67424,
           "name": "Ascent Osaka Sunday Triple Constructed",
           "date": "2026-11-01",
@@ -4976,7 +4994,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1435,
-          "rank": 30
+          "rank": 41
         },
         {
           "eventId": 74049,
@@ -6387,6 +6405,24 @@
       "username": "Tetsu",
       "country": "TW",
       "events": [
+        {
+          "eventId": 74459,
+          "name": "輕鬆交流賽₍₍◝(･'ω'･)◟⁾⁾",
+          "date": "2026-12-21",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印松江店 CFPSongChiang",
+          "country": "TW",
+          "entrants": 13,
+          "cutSize": 0,
+          "placement": 9,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1324,
+          "rank": 160
+        },
         {
           "eventId": 74201,
           "name": "進階挑戰",
@@ -10196,7 +10232,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1478,
-          "rank": 349
+          "rank": 371
         },
         {
           "eventId": 73277,
@@ -11848,7 +11884,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1456,
-          "rank": 290
+          "rank": 311
         },
         {
           "eventId": 72909,
@@ -14094,6 +14130,24 @@
       "username": "Kafit5566",
       "country": "TW",
       "events": [
+        {
+          "eventId": 74459,
+          "name": "輕鬆交流賽₍₍◝(･'ω'･)◟⁾⁾",
+          "date": "2026-12-21",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印松江店 CFPSongChiang",
+          "country": "TW",
+          "entrants": 13,
+          "cutSize": 0,
+          "placement": 8,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1436,
+          "rank": 352
+        },
         {
           "eventId": 73044,
           "name": "慶典加倍周",
