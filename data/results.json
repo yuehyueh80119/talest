@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:42:58.478Z",
+  "updatedAt": "2026-12-23T23:44:51.344Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1407,
-          "rank": 218
+          "rank": 250
         },
         {
           "eventId": 73090,
@@ -1378,7 +1378,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1382,
-          "rank": 245
+          "rank": 280
         },
         {
           "eventId": 73871,
@@ -3659,7 +3659,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1426,
-          "rank": 116
+          "rank": 134
         },
         {
           "eventId": 67424,
@@ -4994,7 +4994,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1435,
-          "rank": 50
+          "rank": 66
         },
         {
           "eventId": 74049,
@@ -6405,6 +6405,24 @@
       "username": "Tetsu",
       "country": "TW",
       "events": [
+        {
+          "eventId": 75147,
+          "name": "東門貓交流 12/23",
+          "date": "2026-12-23",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印-東門店 CFP Dongmen",
+          "country": "TW",
+          "entrants": 16,
+          "cutSize": 0,
+          "placement": 7,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1327,
+          "rank": 139
+        },
         {
           "eventId": 74459,
           "name": "輕鬆交流賽₍₍◝(･'ω'･)◟⁾⁾",
@@ -10232,7 +10250,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1478,
-          "rank": 387
+          "rank": 423
         },
         {
           "eventId": 73277,
@@ -11884,7 +11902,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1456,
-          "rank": 333
+          "rank": 368
         },
         {
           "eventId": 72909,
@@ -14130,6 +14148,24 @@
       "username": "Kafit5566",
       "country": "TW",
       "events": [
+        {
+          "eventId": 75147,
+          "name": "東門貓交流 12/23",
+          "date": "2026-12-23",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印-東門店 CFP Dongmen",
+          "country": "TW",
+          "entrants": 16,
+          "cutSize": 0,
+          "placement": 3,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1437,
+          "rank": 194
+        },
         {
           "eventId": 74459,
           "name": "輕鬆交流賽₍₍◝(･'ω'･)◟⁾⁾",
