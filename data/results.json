@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T23:44:51.344Z",
+  "updatedAt": "2026-12-24T23:25:11.361Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1407,
-          "rank": 250
+          "rank": 271
         },
         {
           "eventId": 73090,
@@ -1378,7 +1378,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1382,
-          "rank": 280
+          "rank": 297
         },
         {
           "eventId": 73871,
@@ -2154,6 +2154,24 @@
       "username": "Egg",
       "country": "TW",
       "events": [
+        {
+          "eventId": 75522,
+          "name": "BO1練習賽",
+          "date": "2026-12-24",
+          "category": "regular",
+          "online": false,
+          "host": "KYD遊樂園",
+          "country": "TW",
+          "entrants": 4,
+          "cutSize": 0,
+          "placement": 2,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1521,
+          "rank": 180
+        },
         {
           "eventId": 73558,
           "name": "BO1練習賽",
@@ -3659,7 +3677,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1426,
-          "rank": 134
+          "rank": 149
         },
         {
           "eventId": 67424,
@@ -4978,6 +4996,24 @@
       "username": "Mushroom",
       "country": "TW",
       "events": [
+        {
+          "eventId": 74982,
+          "name": "1224",
+          "date": "2026-12-24",
+          "category": "regular",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 12,
+          "cutSize": 0,
+          "placement": 10,
+          "wins": 1,
+          "losses": 2,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1432,
+          "rank": 72
+        },
         {
           "eventId": 74201,
           "name": "進階挑戰",
@@ -6421,7 +6457,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1327,
-          "rank": 139
+          "rank": 156
         },
         {
           "eventId": 74459,
@@ -10250,7 +10286,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1478,
-          "rank": 423
+          "rank": 441
         },
         {
           "eventId": 73277,
@@ -11902,7 +11938,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1456,
-          "rank": 368
+          "rank": 382
         },
         {
           "eventId": 72909,
@@ -14164,7 +14200,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1437,
-          "rank": 194
+          "rank": 215
         },
         {
           "eventId": 74459,
