@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T23:25:11.361Z",
+  "updatedAt": "2026-12-25T23:21:30.355Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1407,
-          "rank": 271
+          "rank": 282
         },
         {
           "eventId": 73090,
@@ -1378,7 +1378,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1382,
-          "rank": 297
+          "rank": 308
         },
         {
           "eventId": 73871,
@@ -2170,7 +2170,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1521,
-          "rank": 180
+          "rank": 188
         },
         {
           "eventId": 73558,
@@ -3677,7 +3677,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1426,
-          "rank": 149
+          "rank": 159
         },
         {
           "eventId": 67424,
@@ -4996,6 +4996,24 @@
       "username": "Mushroom",
       "country": "TW",
       "events": [
+        {
+          "eventId": 74983,
+          "name": "1225",
+          "date": "2026-12-25",
+          "category": "regular",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 12,
+          "cutSize": 0,
+          "placement": 4,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1428,
+          "rank": 37
+        },
         {
           "eventId": 74982,
           "name": "1224",
@@ -6457,7 +6475,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1327,
-          "rank": 156
+          "rank": 164
         },
         {
           "eventId": 74459,
@@ -10286,7 +10304,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1478,
-          "rank": 441
+          "rank": 456
         },
         {
           "eventId": 73277,
@@ -11922,6 +11940,24 @@
       "username": "Apaul",
       "country": "TW",
       "events": [
+        {
+          "eventId": 74952,
+          "name": "突然發現聖誕節沒事做奪盒賽",
+          "date": "2026-12-25",
+          "category": "regular",
+          "online": false,
+          "host": "AKMIGAMES",
+          "country": "TW",
+          "entrants": 11,
+          "cutSize": 4,
+          "placement": 5,
+          "wins": 2,
+          "losses": 2,
+          "ties": 0,
+          "byes": 1,
+          "elo": 1450,
+          "rank": 278
+        },
         {
           "eventId": 74201,
           "name": "進階挑戰",
@@ -14200,7 +14236,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1437,
-          "rank": 215
+          "rank": 222
         },
         {
           "eventId": 74459,
