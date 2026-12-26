@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T23:21:30.355Z",
+  "updatedAt": "2026-12-26T22:40:34.917Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1407,
-          "rank": 282
+          "rank": 299
         },
         {
           "eventId": 73090,
@@ -1378,7 +1378,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1382,
-          "rank": 308
+          "rank": 325
         },
         {
           "eventId": 73871,
@@ -2170,7 +2170,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1521,
-          "rank": 188
+          "rank": 202
         },
         {
           "eventId": 73558,
@@ -3677,7 +3677,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1426,
-          "rank": 159
+          "rank": 170
         },
         {
           "eventId": 67424,
@@ -5012,7 +5012,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1428,
-          "rank": 37
+          "rank": 41
         },
         {
           "eventId": 74982,
@@ -6459,6 +6459,24 @@
       "username": "Tetsu",
       "country": "TW",
       "events": [
+        {
+          "eventId": 76117,
+          "name": "進階跳站賽",
+          "date": "2026-12-26",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印松江店 CFPSongChiang",
+          "country": "TW",
+          "entrants": 14,
+          "cutSize": 8,
+          "placement": 2,
+          "wins": 3,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1340,
+          "rank": 58
+        },
         {
           "eventId": 75147,
           "name": "東門貓交流 12/23",
@@ -10304,7 +10322,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1478,
-          "rank": 456
+          "rank": 471
         },
         {
           "eventId": 73277,
@@ -11940,6 +11958,24 @@
       "username": "Apaul",
       "country": "TW",
       "events": [
+        {
+          "eventId": 76117,
+          "name": "進階跳站賽",
+          "date": "2026-12-26",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印松江店 CFPSongChiang",
+          "country": "TW",
+          "entrants": 14,
+          "cutSize": 8,
+          "placement": 12,
+          "wins": 1,
+          "losses": 3,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1442,
+          "rank": 283
+        },
         {
           "eventId": 74952,
           "name": "突然發現聖誕節沒事做奪盒賽",
@@ -14236,7 +14272,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1437,
-          "rank": 222
+          "rank": 238
         },
         {
           "eventId": 74459,
