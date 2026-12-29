@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-27T22:50:24.786Z",
+  "updatedAt": "2026-12-29T02:15:36.567Z",
   "players": {
     "839": {
       "omnidexId": 839,
       "username": "Tora",
       "country": "TW",
       "events": [
+        {
+          "eventId": 77028,
+          "name": "輕鬆交流",
+          "date": "2026-12-28",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印松江店 CFPSongChiang",
+          "country": "TW",
+          "entrants": 10,
+          "cutSize": 0,
+          "placement": 6,
+          "wins": 1,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1403,
+          "rank": 269
+        },
         {
           "eventId": 74290,
           "name": "推廣週賽",
@@ -1378,7 +1396,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1382,
-          "rank": 349
+          "rank": 366
         },
         {
           "eventId": 73871,
@@ -2170,7 +2188,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1521,
-          "rank": 228
+          "rank": 239
         },
         {
           "eventId": 73558,
@@ -3677,7 +3695,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1426,
-          "rank": 191
+          "rank": 203
         },
         {
           "eventId": 67424,
@@ -5012,7 +5030,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1428,
-          "rank": 52
+          "rank": 60
         },
         {
           "eventId": 74982,
@@ -6459,6 +6477,24 @@
       "username": "Tetsu",
       "country": "TW",
       "events": [
+        {
+          "eventId": 77028,
+          "name": "輕鬆交流",
+          "date": "2026-12-28",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印松江店 CFPSongChiang",
+          "country": "TW",
+          "entrants": 10,
+          "cutSize": 0,
+          "placement": 1,
+          "wins": 3,
+          "losses": 0,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1345,
+          "rank": 27
+        },
         {
           "eventId": 76117,
           "name": "進階跳站賽",
@@ -10322,7 +10358,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1478,
-          "rank": 496
+          "rank": 521
         },
         {
           "eventId": 73277,
@@ -11974,7 +12010,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1442,
-          "rank": 305
+          "rank": 319
         },
         {
           "eventId": 74952,
@@ -14272,7 +14308,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1437,
-          "rank": 259
+          "rank": 270
         },
         {
           "eventId": 74459,
@@ -15300,5 +15336,17 @@
       ]
     }
   },
-  "upcoming": []
+  "upcoming": [
+    {
+      "eventId": 75015,
+      "name": "1228",
+      "startsAt": "2026-12-28T11:00:00.000Z",
+      "category": "regular",
+      "online": false,
+      "host": "CFP Taichung",
+      "members": [
+        3547
+      ]
+    }
+  ]
 }
