@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-29T02:15:36.567Z",
+  "updatedAt": "2026-12-30T00:08:56.691Z",
   "players": {
     "839": {
       "omnidexId": 839,
       "username": "Tora",
       "country": "TW",
       "events": [
+        {
+          "eventId": 77195,
+          "name": "【GA】漫果子大直店週二 GrandArchive交流賽",
+          "date": "2026-12-29",
+          "category": "regular",
+          "online": false,
+          "host": "MGZDazhi",
+          "country": "TW",
+          "entrants": 7,
+          "cutSize": 0,
+          "placement": 3,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1404,
+          "rank": 220
+        },
         {
           "eventId": 77028,
           "name": "輕鬆交流",
@@ -1396,7 +1414,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1382,
-          "rank": 366
+          "rank": 383
         },
         {
           "eventId": 73871,
@@ -2188,7 +2206,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1521,
-          "rank": 239
+          "rank": 256
         },
         {
           "eventId": 73558,
@@ -3695,7 +3713,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1426,
-          "rank": 203
+          "rank": 221
         },
         {
           "eventId": 67424,
@@ -5014,6 +5032,42 @@
       "username": "Mushroom",
       "country": "TW",
       "events": [
+        {
+          "eventId": 75016,
+          "name": "1229",
+          "date": "2026-12-29",
+          "category": "regular",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 8,
+          "cutSize": 0,
+          "placement": 3,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1429,
+          "rank": 33
+        },
+        {
+          "eventId": 75015,
+          "name": "1228",
+          "date": "2026-12-28",
+          "category": "regular",
+          "online": false,
+          "host": "CFP Taichung",
+          "country": "TW",
+          "entrants": 6,
+          "cutSize": 0,
+          "placement": 3,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1429,
+          "rank": 33
+        },
         {
           "eventId": 74983,
           "name": "1225",
@@ -6493,7 +6547,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1345,
-          "rank": 27
+          "rank": 30
         },
         {
           "eventId": 76117,
@@ -10358,7 +10412,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1478,
-          "rank": 521
+          "rank": 540
         },
         {
           "eventId": 73277,
@@ -12010,7 +12064,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1442,
-          "rank": 319
+          "rank": 337
         },
         {
           "eventId": 74952,
@@ -14308,7 +14362,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1437,
-          "rank": 270
+          "rank": 287
         },
         {
           "eventId": 74459,
@@ -15336,17 +15390,5 @@
       ]
     }
   },
-  "upcoming": [
-    {
-      "eventId": 75015,
-      "name": "1228",
-      "startsAt": "2026-12-28T11:00:00.000Z",
-      "category": "regular",
-      "online": false,
-      "host": "CFP Taichung",
-      "members": [
-        3547
-      ]
-    }
-  ]
+  "upcoming": []
 }
