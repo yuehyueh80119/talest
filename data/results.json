@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:08:56.691Z",
+  "updatedAt": "2026-12-31T00:23:06.284Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1404,
-          "rank": 220
+          "rank": 235
         },
         {
           "eventId": 77028,
@@ -1414,7 +1414,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1382,
-          "rank": 383
+          "rank": 409
         },
         {
           "eventId": 73871,
@@ -2206,7 +2206,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1521,
-          "rank": 256
+          "rank": 271
         },
         {
           "eventId": 73558,
@@ -3713,7 +3713,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1426,
-          "rank": 221
+          "rank": 236
         },
         {
           "eventId": 67424,
@@ -5048,7 +5048,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1429,
-          "rank": 33
+          "rank": 41
         },
         {
           "eventId": 75015,
@@ -6531,6 +6531,24 @@
       "username": "Tetsu",
       "country": "TW",
       "events": [
+        {
+          "eventId": 77568,
+          "name": "東門貓交流賽 12/30",
+          "date": "2026-12-30",
+          "category": "regular",
+          "online": false,
+          "host": "貓腳印-東門店 CFP Dongmen",
+          "country": "TW",
+          "entrants": 20,
+          "cutSize": 0,
+          "placement": 6,
+          "wins": 2,
+          "losses": 1,
+          "ties": 0,
+          "byes": 0,
+          "elo": 1346,
+          "rank": 20
+        },
         {
           "eventId": 77028,
           "name": "輕鬆交流",
@@ -10412,7 +10430,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1478,
-          "rank": 540
+          "rank": 570
         },
         {
           "eventId": 73277,
@@ -12064,7 +12082,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1442,
-          "rank": 337
+          "rank": 362
         },
         {
           "eventId": 74952,
@@ -14362,7 +14380,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1437,
-          "rank": 287
+          "rank": 310
         },
         {
           "eventId": 74459,
