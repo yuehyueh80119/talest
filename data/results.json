@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T00:02:57.271Z",
+  "updatedAt": "2027-01-02T00:30:03.001Z",
   "players": {
     "839": {
       "omnidexId": 839,
@@ -22,7 +22,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1404,
-          "rank": 246
+          "rank": 261
         },
         {
           "eventId": 77028,
@@ -1414,7 +1414,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1382,
-          "rank": 431
+          "rank": 445
         },
         {
           "eventId": 73871,
@@ -2206,7 +2206,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1526,
-          "rank": 133
+          "rank": 139
         },
         {
           "eventId": 75522,
@@ -3731,7 +3731,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1426,
-          "rank": 247
+          "rank": 263
         },
         {
           "eventId": 67424,
@@ -5066,7 +5066,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1429,
-          "rank": 23
+          "rank": 27
         },
         {
           "eventId": 75016,
@@ -6583,7 +6583,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1346,
-          "rank": 25
+          "rank": 30
         },
         {
           "eventId": 77028,
@@ -10466,7 +10466,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1474,
-          "rank": 494
+          "rank": 507
         },
         {
           "eventId": 74201,
@@ -12136,7 +12136,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1442,
-          "rank": 381
+          "rank": 397
         },
         {
           "eventId": 74952,
@@ -14434,7 +14434,7 @@
           "ties": 0,
           "byes": 0,
           "elo": 1437,
-          "rank": 326
+          "rank": 343
         },
         {
           "eventId": 74459,
@@ -15462,5 +15462,17 @@
       ]
     }
   },
-  "upcoming": []
+  "upcoming": [
+    {
+      "eventId": 78386,
+      "name": "淡水 貓腳印 EVENT PACK爭奪賽",
+      "startsAt": "2027-01-01T11:00:00.000Z",
+      "category": "regular",
+      "online": false,
+      "host": "Cat Footprints Tamsui Gameshop",
+      "members": [
+        2455
+      ]
+    }
+  ]
 }
